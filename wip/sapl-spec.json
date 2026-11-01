@@ -1,0 +1,11 @@
+{
+ "folder": "brazil-vilhena-city-law",
+ "host": "sapl.vilhena.ro.leg.br",
+ "city": "Vilhena",
+ "uf": "RO",
+ "code": "BR-RO-VILHENA",
+ "slug": "brazil-vilhena-city",
+ "tz": "America/Porto_Velho",
+ "email_domain": "vilhena.ro.leg.br",
+ "laws": true
+}
