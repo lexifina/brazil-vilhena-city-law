@@ -22,7 +22,7 @@
    "url": "https://sapl.vilhena.ro.leg.br/norma/pesquisar",
    "retrieved": "2026-11-02",
    "licence": "Texts: Câmara Municipal de Vilhena, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.vilhena.ro.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
-   "notes": "39 acts in this part."
+   "notes": "35 acts in this part."
   }
  ],
  "laws": {
@@ -312,17 +312,6 @@
    "restores": null,
    "note": null
   },
-  "lei-2026-06768": {
-   "label": "Lei nº 6.768, de 20 de maio de 2026",
-   "title": "Dispõe sobre autorização para Transferência no valor de R$ 3.162.255,00 (três milhões cento e sessenta e dois mil duzentos e cinquenta e cinco reais), no vigente Orçamento-Programa da Secretaria Municipal de Trânsito - Semtran, para instalação de guard rail (barreira de proteção) em vias públicas.",
-   "kind": "law",
-   "enacted": "2026-05-20",
-   "published": "2026-05-20",
-   "url": "https://sapl.vilhena.ro.leg.br/norma/1866",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
   "lei-2026-06767": {
    "label": "Lei nº 6.767, de 20 de maio de 2026",
    "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar no valor de R$ 1.685.000,00 (um milhão seiscentos e oitenta e cinco mil reais), no vigente Orçamento-Programa da Secretaria Municipal de Educação - Semed, para pagamento de vencimentos e vantagens fixas, obrigações patronais, auxílio-alimentação e auxílio-transporte dos servidores lotados na Secretaria.",
@@ -367,28 +356,6 @@
    "restores": null,
    "note": null
   },
-  "lei-2026-06762": {
-   "label": "Lei nº 6.762, de 20 de maio de 2026",
-   "title": "Dispõe sobre a autorização para Transferência no valor de R$ 130.000,00 (cento e trinta mil reais), no vigente Orçamento-Programa da Secretaria Municipal de Saúde - Semus, para adequação orçamentária da Emenda Impositiva nº 268/2025, para aquisição de material permanente com a finalidade de atender as necessidades do Centro de Atenção Psicossocial - CAPS.",
-   "kind": "law",
-   "enacted": "2026-05-20",
-   "published": "2026-05-20",
-   "url": "https://sapl.vilhena.ro.leg.br/norma/1860",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
-  "lei-2026-06761": {
-   "label": "Lei nº 6.761, de 20 de maio de 2026",
-   "title": "Dispõe sobre a autorização para Transferência no valor de R$ 20.000,00 (vinte mil reais), no vigente Orçamento-Programa da Secretaria Municipal de Saúde - Semus, para adequação orçamentária da Emenda Impositiva nº 51/2025, para aquisição de material permanente a fim de atender às necessidades do Centro de Atenção Psicossocial - CAPS.",
-   "kind": "law",
-   "enacted": "2026-05-20",
-   "published": "2026-05-20",
-   "url": "https://sapl.vilhena.ro.leg.br/norma/1859",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
   "lei-2026-06760": {
    "label": "Lei nº 6.760, de 20 de maio de 2026",
    "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar no valor de R$ 729.000,00 (setecentos e vinte e nove mil reais), no vigente Orçamento-Programa da Secretaria Municipal de Saúde - Semus, para pagamento de vencimentos e vantagens fixas, encargos patronais, auxílio-alimentanção e auxílio-transporte dos servidores.",
@@ -396,17 +363,6 @@
    "enacted": "2026-05-20",
    "published": "2026-05-20",
    "url": "https://sapl.vilhena.ro.leg.br/norma/1858",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
-  "lei-2026-06759": {
-   "label": "Lei nº 6.759, de 19 de maio de 2026",
-   "title": "Altera a Lei nº 6.639, de 16 de dezembro de 2025, que dispõe sobre a Estrutura Administrativa Básica do Poder Executivo do Município de Vilhena. Reestrutura os cargos comissionados na Secretaria Municipal de Agricultura - Semagri e da Secretaria Municipal de Obras e Serviços Públicos - Semosp.",
-   "kind": "law",
-   "enacted": "2026-05-19",
-   "published": "2026-05-19",
-   "url": "https://sapl.vilhena.ro.leg.br/norma/1867",
    "temporary_until": null,
    "restores": null,
    "note": null
@@ -1496,44 +1452,6 @@
    ]
   },
   {
-   "slug": "lei-2026-06768",
-   "short": "Lei 6768/2026",
-   "title": "Lei nº 6.768, de 20 de maio de 2026",
-   "url": "https://sapl.vilhena.ro.leg.br/norma/1866",
-   "first_law": "lei-2026-06768",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2026-05-20",
-     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1866/lei_no_6.768.pdf",
-     "sha256": "8fade12beabf992fedb0945d69926aa04802458b123614ae34055d863fa8b0d7",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI No 6.768, DE 20 DE MAIO DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA TRANSFERÊNCIA NO VALOR DE R$ 3.162.255,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1o",
-       "kind": "article",
-       "text": "Art. 1o Autoriza o Poder Executivo a Transferir, no vigente Orçamento-Programa, a importância de R$ 3.162.255,00 (três milhões, cento e sessenta e dois mil e duzentos e cinquenta e cinco reais), a seguir discriminada:\nÓrgão: 10000 - Secretaria Municipal de Transportes e Trânsito Unidade Orçamentária: 10001 - Secretaria Municipal de Transportes e Trânsito 2645200582.235 - Sinalização Viária Urbana 4490.51.00.00 15010000 Obras e Instalações R$ 22.555,00 4490.51.00.00 25000000 Obras e Instalações R$ 3.139.700,00 TOTAL......................................................................................\nR$ 3.162.255,00\n"
-      },
-      "art-0002": {
-       "label": "Art. 2o",
-       "kind": "article",
-       "text": "Art. 2o Para dar cobertura a Transferência prevista no artigo 1o será utilizado o recurso proveniente da anulação total/parcial da dotação orçamentária consignada no vigente Orçamento-Programa a seguir discriminada:\nÓrgão: 10000 - Secretaria Municipal de Transportes e Trânsito Unidade Orçamentária: 10001 - Secretaria Municipal de Transportes e Trânsito 2645200582.235 - Sinalização Viária Urbana 3390.39.00.00 15010000 Outros Serviços de Terceiros - Pessoa Jurídica R$ 22.555,00 3390.39.00.00 25000000 Outros Serviços de Terceiros - Pessoa Jurídica R$ 3.139.700,00 TOTAL......................................................................................\nR$ 3.162.255,00\n"
-      },
-      "art-0003": {
-       "label": "Art. 3o",
-       "kind": "article",
-       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 20 de maio de 2026.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.768, de 20 de maio de 2026; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
    "slug": "lei-2026-06767",
    "short": "Lei 6767/2026",
    "title": "Lei nº 6.767, de 20 de maio de 2026",
@@ -1686,82 +1604,6 @@
    ]
   },
   {
-   "slug": "lei-2026-06762",
-   "short": "Lei 6762/2026",
-   "title": "Lei nº 6.762, de 20 de maio de 2026",
-   "url": "https://sapl.vilhena.ro.leg.br/norma/1860",
-   "first_law": "lei-2026-06762",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2026-05-20",
-     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1860/lei_no_6.762.pdf",
-     "sha256": "7a4f31c282de21b609912f001c3bda1466cea2594a875d8473cf67cb1be862a2",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI No 6.762, DE 20 DE MAIO DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA TRANSFERÊNCIA NO VALOR DE R$ 130.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1o",
-       "kind": "article",
-       "text": "Art. 1o Autoriza o Poder Executivo a Transferir, no vigente Orçamento-Programa, a importância de R$ 130.000,00 (cento e trinta mil reais), a seguir discriminada:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030200712.318 - Manutenção das Atividades do Centro de Atenção Psicossocial - CAPS 4490.52.00.00 15000203 Equipamentos e Material Permanente R$ 130.000,00 TOTAL......................................................................................\nR$ 130.000,00\n"
-      },
-      "art-0002": {
-       "label": "Art. 2o",
-       "kind": "article",
-       "text": "Art. 2o Para dar cobertura a Transferência prevista no artigo 1o será utilizado o recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa a seguir discriminada:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030200712.318 - Manutenção das Atividades do Centro de Atenção Psicossocial - CAPS 3350.43.00.00 15000203 Subvenções Sociais R$ 130.000,00 TOTAL......................................................................................\nR$ 130.000,00\n"
-      },
-      "art-0003": {
-       "label": "Art. 3o",
-       "kind": "article",
-       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 20 de maio de 2026.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.762, de 20 de maio de 2026; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
-   "slug": "lei-2026-06761",
-   "short": "Lei 6761/2026",
-   "title": "Lei nº 6.761, de 20 de maio de 2026",
-   "url": "https://sapl.vilhena.ro.leg.br/norma/1859",
-   "first_law": "lei-2026-06761",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2026-05-20",
-     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1859/lei_no_6.761.pdf",
-     "sha256": "fc17df2272453031cb8fadb0028085151f59b7a6c19c5992c490ce1cd422c4d4",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI No 6.761, DE 20 DE MAIO DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA TRANSFERÊNCIA NO VALOR DE R$ 20.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1o",
-       "kind": "article",
-       "text": "Art. 1o Autoriza o Poder Executivo a Transferir, no vigente Orçamento-Programa, a importância de R$ 20.000,00 (vinte mil reais), a seguir discriminada:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030200712.318 - Manutenção das Atividades do Centro de Atenção Psicossocial - CAPS 4490.52.00.00 15000203 Equipamentos e Material Permanente R$ 20.000,00 TOTAL......................................................................................\nR$ 20.000,00\n"
-      },
-      "art-0002": {
-       "label": "Art. 2o",
-       "kind": "article",
-       "text": "Art. 2o Para dar cobertura a Transferência prevista no artigo 1o será utilizado o recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa a seguir discriminada:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030200712.318 - Manutenção das Atividades do Centro de Atenção Psicossocial - CAPS 3350.43.00.00 15000203 Subvenções Sociais R$ 20.000,00 TOTAL......................................................................................\nR$ 20.000,00\n"
-      },
-      "art-0003": {
-       "label": "Art. 3o",
-       "kind": "article",
-       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 20 de maio de 2026.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.761, de 20 de maio de 2026; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
    "slug": "lei-2026-06760",
    "short": "Lei 6760/2026",
    "title": "Lei nº 6.760, de 20 de maio de 2026",
@@ -1796,39 +1638,6 @@
       }
      },
      "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.760, de 20 de maio de 2026; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
-   "slug": "lei-2026-06759",
-   "short": "Lei 6759/2026",
-   "title": "Lei nº 6.759, de 19 de maio de 2026",
-   "url": "https://sapl.vilhena.ro.leg.br/norma/1867",
-   "first_law": "lei-2026-06759",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2026-05-19",
-     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1867/lei_no_6.759_2026_-_altera_a_lei_no_6.639_de_16_de_dezembro_de_2025_que_dispoe_sobre_a_estrutura_administrativa.pdf",
-     "sha256": "a6f77059c209f11fbe6e1b72acde89ba062d896d3da799022a632ac8d15cb513",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI Nº 6.759, DE 19 DE MAIO DE 2026 ALTERA A LEI Nº 6.639, DE 16 DE DEZEMBRO DE 2025, QUE DISPÕE SOBRE A ESTRUTURA ADMINISTRATIVA BÁSICA DO PODER EXECUTIVO DO MUNICÍPIO DE VILHENA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a seguinte L E I:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º Fica alterada a Lei nº 6.639, de 16 de dezembro de 2025, que dispõe sobre a estrutura administrativa básica do Poder Executivo do Município de Vilhena e dá outras providências, que a vigorar com as alterações promovidas por esta Lei:\n\"CAPÍTULO II DA ESTRUTURA BÁSICA\n"
-      },
-      "art-0024": {
-       "label": "Art. 24",
-       "kind": "article",
-       "text": "Art. 24. ...................................................................................................................\n................................................................................................................................\nCÓDIGO UNIDADE SECRETARIA MUNICIPAL DE OBRAS E SERVIÇOS PÚBLICOS - SEMOSP .......................\n........................................................................\n5.12 COORDENADORIA GERAL DE USINA MÓVEL 5.12.1 COORDENADORIA ADMINISTRATIVA DE UMM 5.12.1.1 ASSISTÊNCIA ADMINISTRATIVA DA UMM 5.12.2 CHEFIA OPERACIONAL DE UMM 5.12.2.1 ASSISTÊNCIA DE PAVIMENTAÇÃO 5.12.2.1.1 ASSISTÊNCIA DE SERVIÇOS DE UMM 5.12.3 COORDENADORIA LABORATORIAL DE PAVIMENTAÇÃO ..........................................................................................................................\"(NR)\nArt. 2º Fica alterada a TABELA II do ANEXO I e o ANEXO II - E da Lei nº 6.639, de 16 de dezembro de 2025, que passa a vigorar com as alterações promovidas pelos Anexos I e II desta Lei.\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\nPaço Municipal, Gabinete do Prefeito.\nVilhena, 19 de maio de 2026.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.759, de 19 de maio de 2026; dated by its publication date in SAPL."
     }
    ]
   },

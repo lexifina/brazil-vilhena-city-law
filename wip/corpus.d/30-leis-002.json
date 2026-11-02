@@ -22,7 +22,7 @@
    "url": "https://sapl.vilhena.ro.leg.br/norma/pesquisar",
    "retrieved": "2026-11-02",
    "licence": "Texts: Câmara Municipal de Vilhena, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.vilhena.ro.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
-   "notes": "48 acts in this part."
+   "notes": "46 acts in this part."
   }
  ],
  "laws": {
@@ -319,28 +319,6 @@
    "enacted": "2026-08-05",
    "published": "2026-08-05",
    "url": "https://sapl.vilhena.ro.leg.br/norma/1979",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
-  "lei-2026-06873": {
-   "label": "Lei nº 6.873, de 5 de agosto de 2026",
-   "title": "Dispõe sobre a autorização para a Transposição no valor de R$ 335.000,00 (trezentos e trinta e cinco mil reais), no vigente Orçamento-Programa da Secretaria Municipal de Obras e Serviços Públicos, para a continuidade do Projeto \"Trabalhando Certo\", que utiliza a mão de obra de reeducandos do regime fechado nas atividades de manutenção e limpeza de vias e a avenidas; para pagamento das diárias dos Policiais Penais e pagamento das faturas de abastecimento de água das unidades administrativas.",
-   "kind": "law",
-   "enacted": "2026-08-05",
-   "published": "2026-08-05",
-   "url": "https://sapl.vilhena.ro.leg.br/norma/1978",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
-  "lei-2026-06872": {
-   "label": "Lei nº 6.872, de 5 de agosto de 2026",
-   "title": "Dispõe sobre a autorização para a Transferência no valor de R$ 4.650.000,00 (quatro milhões e seiscentos e cinquenta mil reais), no vigente Orçamento-Programa da Secretaria Municipal de Obras e Serviços Públicos, para a continuidade dos contratos em andamento, como manutenção de vias e espaços públicos, locação de veículos e equipamentos pesados, fornecimento de materiais de consumo, peças, combustíveis e serviços de manutenção da frota municipal.",
-   "kind": "law",
-   "enacted": "2026-08-05",
-   "published": "2026-08-05",
-   "url": "https://sapl.vilhena.ro.leg.br/norma/1977",
    "temporary_until": null,
    "restores": null,
    "note": null
@@ -1629,82 +1607,6 @@
       }
      },
      "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.874, de 5 de agosto de 2026; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
-   "slug": "lei-2026-06873",
-   "short": "Lei 6873/2026",
-   "title": "Lei nº 6.873, de 5 de agosto de 2026",
-   "url": "https://sapl.vilhena.ro.leg.br/norma/1978",
-   "first_law": "lei-2026-06873",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2026-08-05",
-     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1978/lei_no_6.873.pdf",
-     "sha256": "ed48a4fcb4eb8ab7ed85619ea551d57ac289730b428cc966ecc92c60eb9c60d7",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI No 6.873, DE 5 DE AGOSTO DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA TRANSPOSIÇÃO NO VALOR DE R$ 335.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1o",
-       "kind": "article",
-       "text": "Art. 1o Autoriza o Poder Executivo a Transpor, no vigente Orçamento-Programa, a importância de R$ 335.000,00 (trezentos e trinta e cinco mil reais), a seguir discriminada:\nÓrgão: 09000 - Secretaria Municipal de Obras e Serviços Públicos Unidade Orçamentária: 09001 - Secretaria Municipal de Obras e Serviços Públicos 0412200202.086 - Manutenção das Atividades da SEMOSP 3330.41.00.00 25000000 Contribuições R$ 100.000,00 3390.36.00.00 25000000 Outros Serviços de Terceiros - Pessoa Física R$ 220.000,00 3391.39.00.00 25000000 Outros Serviços de Terceiros - Pessoa Jurídica R$ 15.000,00 TOTAL......................................................................................\nR$ 335.000,00\n"
-      },
-      "art-0002": {
-       "label": "Art. 2o",
-       "kind": "article",
-       "text": "Art. 2o Para dar cobertura a Transposição prevista no artigo 1o será utilizado o recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa a seguir discriminada:\nÓrgão: 09000 - Secretaria Municipal de Obras e Serviços Públicos Unidade Orçamentária: 09001 - Secretaria Municipal de Obras e Serviços Públicos 1545100492.261 - Realização de Obras e Serviços de Infraestrutura 4490.51.00.00 25000000 Obras e Instalações R$ 335.000,00 TOTAL......................................................................................\nR$ 335.000,00\n"
-      },
-      "art-0003": {
-       "label": "Art. 3o",
-       "kind": "article",
-       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 5 de agosto de 2026.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.873, de 5 de agosto de 2026; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
-   "slug": "lei-2026-06872",
-   "short": "Lei 6872/2026",
-   "title": "Lei nº 6.872, de 5 de agosto de 2026",
-   "url": "https://sapl.vilhena.ro.leg.br/norma/1977",
-   "first_law": "lei-2026-06872",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2026-08-05",
-     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1977/lei_no_6.872.pdf",
-     "sha256": "c6e8131650871dab7a50cfbe64093865da37442a7e69365fd0ab6f69de7cb572",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI No 6.872, DE 5 DE AGOSTO DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA TRANSFERÊNCIA NO VALOR DE R$ 4.650.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1o",
-       "kind": "article",
-       "text": "Art. 1o Autoriza o Poder Executivo a Transferir, no vigente Orçamento-Programa, a importância de R$ 4.650.000,00 (quatro milhões e seiscentos e cinquenta mil reais), a seguir discriminada:\nÓrgão: 09000 - Secretaria Municipal de Obras e Serviços Públicos Unidade Orçamentária: 09001 - Secretaria Municipal de Obras e Serviços Públicos 1545100492.261 - Realização de Obras e Serviços de Infraestrutura 3390.30.00.00 25000000 Material de Consumo R$ 1.800.000,00 3390.39.00.00 25000000 Outros Serviços de Terceiros - Pessoa Jurídica R$ 2.850.000,00 TOTAL......................................................................................\nR$ 4.650.000,00\n"
-      },
-      "art-0002": {
-       "label": "Art. 2o",
-       "kind": "article",
-       "text": "Art. 2o Para dar cobertura a Transferência prevista no artigo 1o será utilizado o recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa a seguir discriminada:\nÓrgão: 09000 - Secretaria Municipal de Obras e Serviços Públicos Unidade Orçamentária: 09001 - Secretaria Municipal de Obras e Serviços Públicos 1545100492.261 - Realização de Obras e Serviços de Infraestrutura 4490.51.00.00 25000000 Obras e Instalações R$ 4.650.000,00 TOTAL......................................................................................\nR$ 4.650.000,00\n"
-      },
-      "art-0003": {
-       "label": "Art. 3o",
-       "kind": "article",
-       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 5 de agosto de 2026.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.872, de 5 de agosto de 2026; dated by its publication date in SAPL."
     }
    ]
   },

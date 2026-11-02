@@ -22,7 +22,7 @@
    "url": "https://sapl.vilhena.ro.leg.br/norma/pesquisar",
    "retrieved": "2026-11-02",
    "licence": "Texts: Câmara Municipal de Vilhena, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.vilhena.ro.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
-   "notes": "49 acts in this part."
+   "notes": "47 acts in this part."
   }
  ],
  "laws": {
@@ -202,17 +202,6 @@
    "restores": null,
    "note": null
   },
-  "lei-2026-06835": {
-   "label": "Lei nº 6.835, de 15 de julho de 2026",
-   "title": "Dispõe sobre autorização para Transferência no valor de R$ 33.580,80 (trinta e três mil, quinhentos e oitenta reais e oitenta centavos), no vigente Orçamento-Programa da Secretaria Municipal de Saúde, para aquisição de materiais permanentes para atender a Casa de Apoio do município de Vilhena, localizada em Porto Velho.",
-   "kind": "law",
-   "enacted": "2026-07-15",
-   "published": "2026-07-15",
-   "url": "https://sapl.vilhena.ro.leg.br/norma/1937",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
   "lei-2026-06834": {
    "label": "Lei nº 6.834, de 15 de julho de 2026",
    "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial por Superávit Financeiro no valor de R$ 1.632.654,00 (um milhão seiscentos e trinta e dois mil seiscentos e cinquenta e quatro reais), no vigente Orçamento-Programa da Secretaria Municipal de Assistência Social, para execução da obra de reforma e melhorias no Centro de Convivência do Idoso.",
@@ -242,17 +231,6 @@
    "enacted": "2026-07-14",
    "published": "2026-07-15",
    "url": "https://sapl.vilhena.ro.leg.br/norma/1934",
-   "temporary_until": null,
-   "restores": null,
-   "note": null
-  },
-  "lei-2026-06831": {
-   "label": "Lei nº 6.831, de 14 de julho de 2026",
-   "title": "Altera a Lei nº 6.639, de 16 de dezembro de 2025, que dispõe sobre a Estrutura Administrativa Básica do Poder Executivo do Município de Vilhena. Altera o art. 24 e os Anexos I, II-J, II-K e II-L.",
-   "kind": "law",
-   "enacted": "2026-07-14",
-   "published": "2026-07-15",
-   "url": "https://sapl.vilhena.ro.leg.br/norma/1933",
    "temporary_until": null,
    "restores": null,
    "note": null
@@ -1281,44 +1259,6 @@
    ]
   },
   {
-   "slug": "lei-2026-06835",
-   "short": "Lei 6835/2026",
-   "title": "Lei nº 6.835, de 15 de julho de 2026",
-   "url": "https://sapl.vilhena.ro.leg.br/norma/1937",
-   "first_law": "lei-2026-06835",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2026-07-15",
-     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1937/lei_no_6.835.pdf",
-     "sha256": "fdf24556c426737199bae55c04ce3b89d58992dd253b6ae873526613c4b4f39a",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI No 6.835, DE 15 DE JULHO DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA TRANSFERÊNCIA NO VALOR DE R$ 33.580,80 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1o",
-       "kind": "article",
-       "text": "Art. 1o Autoriza o Poder Executivo a Transferir, no vigente Orçamento-Programa, a importância de R$ 33.580,80 (trinta e três mil, quinhentos e oitenta reais e oitenta centavos), a seguir discriminada:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1012200712.047 - Manutenção da Casa de Apoio em Porto Velho 4490.52.00.00 15000200 Equipamentos e Material Permanente R$ 33.580,80 TOTAL......................................................................................\nR$ 33.580,80\n"
-      },
-      "art-0002": {
-       "label": "Art. 2o",
-       "kind": "article",
-       "text": "Art. 2o Para dar cobertura a Transferência prevista no artigo 1o será utilizado o recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa a seguir discriminada:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1012200712.047 - Manutenção da Casa de Apoio em Porto Velho 3390.39.00.00 15000200 Outros Serviços de Terceiros - Pessoa Jurídica R$ 33.580,80 TOTAL......................................................................................\nR$ 33.580,80\n"
-      },
-      "art-0003": {
-       "label": "Art. 3o",
-       "kind": "article",
-       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 15 de julho de 2026.\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.835, de 15 de julho de 2026; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
    "slug": "lei-2026-06834",
    "short": "Lei 6834/2026",
    "title": "Lei nº 6.834, de 15 de julho de 2026",
@@ -1459,39 +1399,6 @@
       }
      },
      "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.832, de 14 de julho de 2026; dated by its publication date in SAPL."
-    }
-   ]
-  },
-  {
-   "slug": "lei-2026-06831",
-   "short": "Lei 6831/2026",
-   "title": "Lei nº 6.831, de 14 de julho de 2026",
-   "url": "https://sapl.vilhena.ro.leg.br/norma/1933",
-   "first_law": "lei-2026-06831",
-   "earlier_laws": [],
-   "versions": [
-    {
-     "from": "2026-07-15",
-     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1933/lei_no_6.831_2026_-altera_a_lei_no_6.639_de_16_de_dezembro_de_2025_que_dispoe_sobre_a_estrutura_administrativa_basica.pdf",
-     "sha256": "f6b28fa4091c89a8cbf31c6b82bcb1486c4a5d4aa61928a892bc4aaf1aff3c8d",
-     "units": {
-      "000-titulo": {
-       "label": "Título",
-       "kind": "title",
-       "text": "# LEI Nº 6.831, DE 14 DE JULHO DE 2026 ALTERA A LEI Nº 6.639, DE 16 DE DEZEMBRO DE 2025, QUE DISPÕE SOBRE A ESTRUTURA ADMINISTRATIVA BÁSICA DO PODER EXECUTIVO DO MUNICÍPIO DE VILHENA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a seguinte L E I:\n"
-      },
-      "art-0001": {
-       "label": "Art. 1º",
-       "kind": "article",
-       "text": "Art. 1º Fica alterada a Lei nº 6.639, de 16 de dezembro de 2025, que dispõe sobre a estrutura administrativa básica do Poder Executivo do Município de Vilhena e dá outras providências, que passa a vigorar com as alterações promovidas por esta Lei:\n\"CAPÍTULO II DA ESTRUTURA BÁSICA\n"
-      },
-      "art-0024": {
-       "label": "Art. 24",
-       "kind": "article",
-       "text": "Art. 24. .....................................................................................................................\n..................................................................................................................................\nCÓDIGO UNIDADE ..................\n..............................................................................................\n10.\nSECRETARIA MUNICIPAL DE EDUCAÇÃO - SEMED ....................\n...................................................................................................\n10.24 ASSESSORIA OPERACIONAL E DE LOGÍSTICA - SEMED ....................\n..............................................................................................\nSECRETARIA MUNICIPAL DE PLANEJAMENTO - SEMPLAN ....................\n...................................................................................................\n11.11 ASSESSORIA DE PROJETOS E CONTRATAÇÕES PÚBLICAS SECRETARIA MUNICIPAL DE SAÚDE - SEMUS ....................\n..............................................................................................\n12.23 OUVIDORIA GERAL DO SUS 12.23.1 OUVIDORIA GERAL AUXILIAR DO SUS 12.23.1.1 CHEFIA DE ATENDIMENTO DE OUVIDORIA ....................\n..............................................................................................\n..........................................................................................................................\"(NR)\nArt. 2ºFicam alterados os ANEXOS I, II-J, II-K e II-L da Lei nº 6.639, de 16 de dezembro de 2025, que passa a vigorar com as alterações promovidas pelos ANEXOS I a IV desta Lei.\nArt. 3º Esta Lei entra em vigor na data de sua publicação.\nPaço Municipal, Gabinete do Prefeito.\nLEI Nº 6.831, DE 14 DE JULHO DE 2026\n"
-      }
-     },
-     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.831, de 14 de julho de 2026; dated by its publication date in SAPL."
     }
    ]
   },
