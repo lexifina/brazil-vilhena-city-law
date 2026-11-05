@@ -1,0 +1,1988 @@
+{
+ "country": {
+  "code": "BR-RO-VILHENA",
+  "name": "Vilhena",
+  "slug": "brazil-vilhena-city",
+  "lang": "pt",
+  "tz": "America/Porto_Velho",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Vilhena (SAPL)",
+   "email": "sapl@vilhena.ro.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Vilhena, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.vilhena.ro.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Vilhena, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-05",
+   "licence": "Texts: Câmara Municipal de Vilhena, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.vilhena.ro.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "38 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2026-06754": {
+   "label": "Lei nº 6.754, de 12 de maio de 2026",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por Superávit Financeiro, no valor de R$ 863.747,00 (oitocentos e sessenta e três mil e setecentos e quarenta e sete reais), no vigente Orçamento-Programa do Fundo Municipal de Assistência Social - Fumas, para pagamento de diárias, aquisição de materiais de consumo, aquisição de materiais de distribuição gratuita, passagens, serviços de terceiros pessoa jurídica e aquisição de materiais permanentes a fim de atender aos programas ligados à Assistência Social.",
+   "kind": "law",
+   "enacted": "2026-05-12",
+   "published": "2026-05-12",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1853",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06753": {
+   "label": "Lei nº 6.753, de 12 de maio de 2026",
+   "title": "Dispõe sobre autorização para o Remanejamento no valor de R$ 11.980,03 (onze mil novecentos e oitenta reais e três centavos), no vigente Orçamento-Programa da Secretaria Municipal de Saúde - Semus, para nova aplicação da Emenda Impositiva nº 245/2026, em favor da entidade Mão Amiga - Centro de Reabilitação e Reintegração Social.",
+   "kind": "law",
+   "enacted": "2026-05-12",
+   "published": "2026-05-12",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1852",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06752": {
+   "label": "Lei nº 6.752, de 12 de maio de 2026",
+   "title": "Dispõe sobre autorização para o Remanejamento no valor de R$ 2.000.000,00 (dois milhões de reais), no vigente Orçamento-Programa da Secretaria Municipal de Agricultura - Semagri, para viabilizar o repasse de recursos financeiros à Associação Cuiabana de Belas Artes - ACUBA, para realização da Exposição de Vilhena - EXPOVILHENA, prevista para 21 a 24 de maio.",
+   "kind": "law",
+   "enacted": "2026-05-12",
+   "published": "2026-05-12",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1851",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06751": {
+   "label": "Lei nº 6.751, de 12 de maio de 2026",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar no valor de R$ 220.000,00 (duzentos e vinte mil reais), no vigente Orçamento-Programa da Secretaria Municipal de Saúde - Semus, para aquisição de uma caminhonete com tração 4x4 para atender ao Centro de Atenção Psicossoacial - CAPS, com recursos do Governo Estadual.",
+   "kind": "law",
+   "enacted": "2026-05-12",
+   "published": "2026-05-12",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1850",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06750": {
+   "label": "Lei nº 6.750, de 12 de maio de 2026",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por Superávit Financeiro, no valor de R$ 266.967,20 (duzentos e sessenta e seis mil novecentos e sessenta e sete reais e vinte centavos), no vigente Orçamento-Programa da Secretaria Municipal de Esportes - Semes, para vibializar a execução orçamentária do 1º Termo de Apostilamento vinculado ao Termo de Convênio nº 169/PGE-2021, celebrado entre o Estado de Rondônia, por meio da Secretaria de Estado de Obras e Serviços Públicos - SEOSP e o Município de Vilhena/RO, tendo como objeto pactuado a construção de três quadras de futebol Society - grama sintética.",
+   "kind": "law",
+   "enacted": "2026-05-12",
+   "published": "2026-05-12",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1849",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06749": {
+   "label": "Lei nº 6.749, de 12 de maio de 2026",
+   "title": "Dispõe sobre a autorização para o remanejamento no valor de R$ 10.000,00 (dez mil reais), no vigente Orçamento-Programa da Secretaria Municipal de Esportes - Semes, para reformulação administrativa a fim de viabilizar a execução da Emenda Impositiva nº 285/2025.",
+   "kind": "law",
+   "enacted": "2026-05-12",
+   "published": "2026-05-12",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1848",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06748": {
+   "label": "Lei nº 6.748, de 12 de maio de 2026",
+   "title": "Dispõe sobre a autorização para o remanejamento no valor de R$ 12.000,00 (doze mil reais), no vigente Orçamento-Programa da Secretaria Municipal de Esportes - Semes, para reformulação administrativa a fim de viabilizar a execução da Emenda Impositiva nº 25/2025.",
+   "kind": "law",
+   "enacted": "2026-05-12",
+   "published": "2026-05-12",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1847",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06741": {
+   "label": "Lei nº 6.741, de 5 de maio de 2026",
+   "title": "Denomina Rua Luiz de Andrade a atual Rua CV5-08, no Bairro Cidade Verde V.",
+   "kind": "law",
+   "enacted": "2026-05-05",
+   "published": "2026-05-05",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1840",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06740": {
+   "label": "Lei nº 6.740, de 23 de abril de 2026",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial, proveniente de recursos do Governo Estadual, no valor de R$ 1.000.000,00 (um milhão de reais), no vigente Orçamento-Programa da Secretaria Municipal de Saúde - Semus, para execução de exames de Ressonância Nuclear Magnética - RNM.",
+   "kind": "law",
+   "enacted": "2026-04-23",
+   "published": "2026-04-23",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1834",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06739": {
+   "label": "Lei nº 6.739, de 23 de abril de 2026",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial, por Superávit Financeiro, proveniente de recursos do Governo Federal, no valor de R$ 1.675.880,00 (um milhão seiscentos e setenta e cinco mil oitocentos e oitenta reais), no vigente Orçamento-Programa da Secretaria Municipal de Saúde - Semus, para continuidade da execução dos programas oriundos da política pública aplicada à saúde.",
+   "kind": "law",
+   "enacted": "2026-04-23",
+   "published": "2026-04-23",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1833",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06738": {
+   "label": "Lei nº 6.738, de 23 de abril de 2026",
+   "title": "Dispõe sobre autorização para Remanejamento no valor de R$ 300.000,00 (trezentos mil reais), no vigente Orçamento-Programa da Secretaria Municipal de Turismo, Indústria e Comércio - Semtic, para viabilizar a parceria entre a Prefeitura e a Associação Comercial e Empresarial de Vilhena (ACIV), no âmbito da campanha \"Vilhena - Show de Prêmios\".",
+   "kind": "law",
+   "enacted": "2026-04-23",
+   "published": "2026-04-23",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1832",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06737": {
+   "label": "Lei nº 6.737, de 23 de abril de 2026",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar no valor de R$596.298,88 (quinhentos e noventa e seis mil duzentos e noventa e oito reais e oitenta e oito centavos), no vigente Orçamento-Programa da Secretaria Municipal de Educação - Semed, para construção de uma escola de Educação Infantil - Creche Tipo 2, localizada no Bairro Maria Moura.",
+   "kind": "law",
+   "enacted": "2026-04-23",
+   "published": "2026-04-23",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1831",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06736": {
+   "label": "Lei nº 6.736, de 14 de abril de 2026",
+   "title": "Autoriza a condução de veículos oficiais por servidores públicos municipais habilitados não ocupantes do cargo de motorista e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-04-14",
+   "published": "2026-04-14",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1830",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06735": {
+   "label": "Lei nº 6.735, de 14 de abril de 2026",
+   "title": "Altera a Lei nº 133, de 12 de maio de 1987, que dispõe sobre a criação do Parque de Exposições de Vilhena, e a Lei nº 6.123, de 25 de setembro de 2023, que dispõe sobre autorização para realização de festas e eventos por particulares em imóveis públicos sem uso definido.",
+   "kind": "law",
+   "enacted": "2026-04-14",
+   "published": "2026-04-14",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1829",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06734": {
+   "label": "Lei nº 6.734, de 14 de abril de 2026",
+   "title": "NOVA VERSÃO: Denomina Rua Sebastião Beatto a atual Rua 8221, nos Residenciais Barão do Melgaço I, Barão do Melgaço II e Alto dos Parecis.",
+   "kind": "law",
+   "enacted": "2026-04-14",
+   "published": "2026-04-14",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1828",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06733": {
+   "label": "Lei nº 6.733, de 14 de abril de 2026",
+   "title": "Dispõe sobre autorização para Transposição no valor de R$ 1.554.000,00 (um milhão quinhentos e cinquenta e quatro mil reais), no vigente Orçamento-Programa da Secretaria Municipal de Saúde - Semus, para contratação de serviços especializados de saúde, devido à crescente demanda de consultas e procedimentos especializados no âmbito do SUS.",
+   "kind": "law",
+   "enacted": "2026-04-14",
+   "published": "2026-04-14",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1827",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06732": {
+   "label": "Lei nº 6.732, de 14 de abril de 2026",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por Superávit Financeiro, no valor de R$ 3.514.489,09 (três milhões quinhentos e quatorze mil quatrocentos e oitenta e nove reais e nove centavos), no vigente Orçamento-Programa da Secretaria Municipal de Saúde - Semus, para continuidade da execução dos programa oriundos da política pública aplicada à saúde.",
+   "kind": "law",
+   "enacted": "2026-04-14",
+   "published": "2026-04-14",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1826",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06730": {
+   "label": "Lei nº 6.730, de 14 de abril de 2026",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar no valor de R$ 130.000,00 (cento e trinta mil reais), no vigente Orçamento-Programa da Secretaria Municipal de Saúde - Semus, para aquisição de materiais permanentes com a finalidade de atender a Casa de Apoio do Município de Vilhena situada em Porto Velho, com recursos do Governo Estadual.",
+   "kind": "law",
+   "enacted": "2026-04-14",
+   "published": "2026-04-14",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1824",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06729": {
+   "label": "Lei nº 6.729, de 14 de abril de 2026",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por Superávit Financeiro, no valor de R$ 524.105,78 (quinhentos e vinte e quatro mil cento e cinco reais e setenta e oito centavos), no vigente Orçamento-Programa da Secretaria Municipal de Saúde - Semus, para pagamento dos profissionais médicos da Atenção Especializada.",
+   "kind": "law",
+   "enacted": "2026-04-14",
+   "published": "2026-04-14",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1823",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06728": {
+   "label": "Lei nº 6.728, de 14 de abril de 2026",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial no valor de R$ 115.341,47 (cento e quinze mil trezentos e quarenta e um reais e quarenta e sete centavos), no vigente Orçamento-Programa do Gabinete do Prefeito, para execução da reforma geral do vestiário do Tiro de Guerra.",
+   "kind": "law",
+   "enacted": "2026-04-14",
+   "published": "2026-04-14",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1822",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06727": {
+   "label": "Lei nº 6.727, de 14 de abril de 2026",
+   "title": "Dispõe sobre autorização para Transposição no valor de R$ 1.000.000,00 (um milhão de reais), no vigente Orçamento-Programa da Secretaria Municipal de Saúde - Semus, para viabilizar o Contrato de Gestão nº 06/2026, celebrado com a Organização Social Santa Rita, responsável pelo gerenciamento, operacionalização e execução das ações assistenciais.",
+   "kind": "law",
+   "enacted": "2026-04-14",
+   "published": "2026-04-14",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1821",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06726": {
+   "label": "Lei nº 6.726, de 14 de abril de 2026",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por Superávit Financeiro, no valor de R$ 1.000.000,00 (um milhão de reais), no vigente Orçamento-Programa da Secretaria Municipal de Saúde - Semus, para custeio da Atenção Primária à Saúde - APS.",
+   "kind": "law",
+   "enacted": "2026-04-14",
+   "published": "2026-04-14",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1820",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06725": {
+   "label": "Lei nº 6.725, de 14 de abril de 2026",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por Superávit Financeiro, no valor de R$ 523.554,00 (quinhentos e vinte e três mil quinhentos e cinquenta e quatro reais), no vigente Orçamento-Programa da Secretaria Municipal de Agricultura - Semagri, para aquisição de peças e contratação de serviços mecânicos destinados à manutenção dos veículos utilizados exclusivamente nas ações contínuas do Programa Porteia Adentro.",
+   "kind": "law",
+   "enacted": "2026-04-14",
+   "published": "2026-04-14",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1819",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06724": {
+   "label": "Lei nº 6.724, de 14 de abril de 2026",
+   "title": "Dispõe sobre autorização para Remajemento no valor de R$ 119.773,32 (cento e dezenove mil setecentos e setenta e três reais e trinta e dois centavos), no vigente Orçamento-Programa da Secretaria Municipal de Agricultura - Semagri, para suplementação de crédito, com contrapartida do Município, a fim de viabilizar a aquisição de equipamentos e implementos agrícolas.",
+   "kind": "law",
+   "enacted": "2026-04-14",
+   "published": "2026-04-14",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1818",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06723": {
+   "label": "Lei nº 6.723, de 14 de abril de 2026",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar no valor de R$ 300.000,00 (trezentos mil reais), no vigente Orçamento-Programa da Secretaria Municipal de Agricultura - Semagri, para aquisição de equipamentos e implementos agrícolas, com recursos do Governo Estadual.",
+   "kind": "law",
+   "enacted": "2026-04-14",
+   "published": "2026-04-14",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1817",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06722": {
+   "label": "Lei nº 6.722, de 14 de abril de 2026",
+   "title": "Dispõe sobre a autorização para remanejamento no valor de R$ 11.000,00 (onze mil reais), no vigente Orçamento-Programa da Secretaria Municipal de Esportes - Semes, para adequação orçamentária a fim de viabilizar a execução da Emenda Impositiva nº 32/2025.",
+   "kind": "law",
+   "enacted": "2026-04-14",
+   "published": "2026-04-14",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1816",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06721": {
+   "label": "Lei nº 6.721, de 14 de abril de 2026",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial, por Superávit Financeiro, no valor de R$ 131.359,40 (cento e trinta e um mil trezentos e cinquenta e nove reais e quarenta centavos), no vigente Orçamento-Programa da Secretaria Municipal de Saúde - Semus, para devolução de saldo remanescente de Emenda Parlamentar proveniente do Governo Estadual.",
+   "kind": "law",
+   "enacted": "2026-04-14",
+   "published": "2026-04-14",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1815",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06720": {
+   "label": "Lei nº 6.720, de 14 de abril de 2026",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por Superávit Financeiro, no valor de R$ 139.444,56 (cento e trinta e nove mil quatrocentos e quarenta e quatro reais e cinquenta e seis centavos), no vigente Orçamento-Programa da Secretaria Municipal de Educação - Semed, para a aquisição de gêneros alimentícios em atendimento à ação de oferta de merenda escolar.",
+   "kind": "law",
+   "enacted": "2026-04-14",
+   "published": "2026-04-14",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1814",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06719": {
+   "label": "Lei nº 6.719, de 14 de abril de 2026",
+   "title": "Dispõe sobre a Transposição no valor de R$ 3.153.000,00 (três milhões e cento e cinquenta e três mil reais) no vigente Orçamento-Programa da Secretaria Municipal de Educação - Semed, para pagamento de auxílio-alimentação e auxílio-transporte dos servidores da Rede Municipal de Ensino.",
+   "kind": "law",
+   "enacted": "2026-04-14",
+   "published": "2026-04-14",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1813",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06718": {
+   "label": "Lei nº 6.718, de 8 de abril de 2026",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por Excesso de Arrecadação, no valor de R$ 213.647,52 (duzentos e treze mil seiscentos e quarenta e sete reais e cinquenta e dois centavos), no vigente Orçamento-Programa da Secretaria Municipal de Educação - Semed, para aquisição de material literário, destinado às escolas de Educação Integral do Ensino Fundamental da Rede Municipal.",
+   "kind": "law",
+   "enacted": "2026-04-08",
+   "published": "2026-04-08",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1812",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06717": {
+   "label": "Lei nº 6.717, de 8 de abril de 2026",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por Superávit Financeiro, no valor de R$ 10.366,93 (dez mil trezentos e sessenta e seis reais e noventa e três centavos), no vigente Orçamento-Programa da Secretaria Municipal de Educação - Semed, para aquisição de material literário, destinado às escolas de Educação Integral do Ensino Fundamental da Rede Municipal.",
+   "kind": "law",
+   "enacted": "2026-04-08",
+   "published": "2026-04-08",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1811",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06714": {
+   "label": "Lei nº 6.714, de 7 de abril de 2026",
+   "title": "Autoriza o Poder Executivo a declarar inexigível o chamamento público, com fundamento no artigo 31 da Lei nº 13.019/2014, e a realizar parceria que envolva transferência de recursos financeiros à Associação dos Mototaxistas de Vilhena.",
+   "kind": "law",
+   "enacted": "2026-04-07",
+   "published": "2026-04-08",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1810",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06713": {
+   "label": "Lei nº 6.713, de 30 de março de 2026",
+   "title": "Institui o Programa de acolhimento e cuidado da saúde mental materna e do luto parental e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-03-30",
+   "published": "2026-03-30",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1809",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06709": {
+   "label": "Lei nº 6.709, de 17 de março de 2026",
+   "title": "Dispõe sobre autorização para Transposição no valor de R$ 2.000.000,00 (dois milhões de reais), no vigente Orçamento-Programa da Secretaria Municipal de Saúde - Semus, para pagamento dos profissionais médicos.",
+   "kind": "law",
+   "enacted": "2026-03-17",
+   "published": "2026-03-17",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1795",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06708": {
+   "label": "Lei nº 6.708, de 17 de março de 2026",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por Superávit Financeiro, no valor de R$ 2.419.068,44 (dois milhões quatrocentos e dezenove mil sessenta e oito reais e quarenta e quatro centavos), no vigente Orçamento-Programa da Secretaria Municipal de Saúde - Semus, para pagamento de servidores, referente ao mês de março.",
+   "kind": "law",
+   "enacted": "2026-03-17",
+   "published": "2026-03-17",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1794",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06707": {
+   "label": "Lei nº 6.707, de 17 de março de 2026",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por Superávit Financeiro, no valor de R$ 215.445,63 (duzentos e quinze mil quatrocentos e quarenta e cinco reais e sessenta e três centavos), no vigente Orçamento-Programa da Secretaria Municipal de Educação - Semed, para aquisição de mobiliário para atender as escolas da rede municipal de ensino, com recursos do Governo Estadual.",
+   "kind": "law",
+   "enacted": "2026-03-17",
+   "published": "2026-03-17",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1793",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06706": {
+   "label": "Lei nº 6.706, de 17 de março de 2026",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar no valor de R$ 2.050.554,47 (dois milhões cinquenta mil quinhentos e cinquenta e quatro reais e quarenta e sete centavos), no vigente Orçamento-Programa da Secretaria Municipal de Educação - Semed, para aquisição de mobiliário para as escolas da rede municipal de ensino, com recursos do Governo Estadual.",
+   "kind": "law",
+   "enacted": "2026-03-17",
+   "published": "2026-03-17",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1792",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-06705": {
+   "label": "Lei nº 6.705, de 17 de março de 2026",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por Superávit Financeiro, no valor de R$ 633.000,00 (seiscentos e trinta e três mil reais), no vigente Orçamento-Programa do Fundo Municipal de Assistência Social - FUMAS, para aquisição de materiais permanentes e materiais destinados à distribuição gratuita e para pagamento de auxílios financeiros.",
+   "kind": "law",
+   "enacted": "2026-03-17",
+   "published": "2026-03-17",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1791",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2026-06754",
+   "short": "Lei 6754/2026",
+   "title": "Lei nº 6.754, de 12 de maio de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1853",
+   "first_law": "lei-2026-06754",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-12",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1853/lei_no_6.754.pdf",
+     "sha256": "fad527ec440f9d0a96f5e00879913e15d3eae45c855f3f9d60086a0b4897e4fd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.754, DE 12 DE MAIO DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 863.747,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 863.747,00 (oitocentos e sessenta e três mil, setecentos e quarenta e sete reais), necessário para reforço das seguintes dotações:\nÓrgão: 21000 - Fundo Municipal de Assistência Social Unidade Orçamentária: 21001 - FUMAS 0824300722.232 - Gestão da Primeira Infância do SUAS 3390.30.00.00 26600050 Material de Consumo R$ 19.718,00 3390.30.00.00 26610000 Material de Consumo R$ 15.816,00 3390.39.00.00 26600050 Outros Serviços de Terceiros - Pessoa Jurídica R$ 12.000,00 3390.39.00.00 26610000 Outros Serviços de Terceiros - Pessoa Jurídica R$ 6.000,00 0824400722.188 - Gestão Descentralizada do Programa Bolsa Família e do Cadastro Único - IGD-PBF 3390.14.00.00 26600090 Diárias - Civil R$ 20.000,00 3390.30.00.00 26600090 Material de Consumo R$ 60.055,00 3390.33.00.00 26600090 Passagens e Despesas com Locomoção R$ 10.000,00 3390.39.00.00 26600090 Outros Serviços de Terceiros - Pessoa Jurídica R$ 60.000,00 4490.52.00.00 26600090 Equipamentos e Material Permanente R$ 19.800,00 0824400722.189 - Gestão Descentralizada do Sistema Único de Assistência Social - IGD-SUAS 3390.30.00.00 26600080 Material de Consumo R$ 348,00 0824400722.241 - Gestão da Prestação de Serviços Eventuais 3390.32.00.00 26610000 Material, Bem ou Serv. Para Dist. Gratuita R$ 4.299,00 0824400722.304 - Gestão do Programa de Fortalecimento do Cadastro Único no Sistema Único de Assistência Social - PROCAD-SUAS 3390.30.00.00 26600050 Material de Consumo R$ 30.000,00 3390.39.00.00 26600050 Outros Serviços de Terceiros - Pessoa Jurídica R$ 30.000,00 4490.52.00.00 26600050 Equipamentos e Material Permanente R$ 24.575,00 0824500722.277 - Gestão da Proteção Social Básica 3390.30.00.00 26600070 Material de Consumo R$ 40.000,00 3390.30.00.00 26610000 Material de Consumo R$ 50.666,00 3390.39.00.00 26600070 Outros Serviços de Terceiros - Pessoa Jurídica R$ 16.990,00 3390.39.00.00 26610000 Outros Serviços de Terceiros - Pessoa Jurídica R$ 12.000,00 0824500722.278 - Gestão da Proteção Social Especial 3390.14.00.00 26600060 Diárias - Civil R$ 10.000,00 3390.30.00.00 26600060 Material de Consumo R$ 100.000,00 3390.30.00.00 26610000 Material de Consumo R$ 120.000,00 3390.30.00.00 26600050 Material de Consumo R$ 14.100,00 3390.32.00.00 26600050 Material, Bem ou Serv. Para Dist. Gratuita R$ 2.000,00 3390.33.00.00 26600060 Passagens e Despesas com Locomoção R$ 5.000,00 3390.39.00.00 26600060 Outros Serviços de Terceiros - Pessoa Jurídica R$ 69.816,00 3390.39.00.00 26610000 Outros Serviços de Terceiros - Pessoa Jurídica R$ 67.564,00 3390.39.00.00 26600050 Outros Serviços de Terceiros - Pessoa Jurídica R$ 8.000,00 4490.52.00.00 26600060 Equipamentos e Material Permanente R$ 35.000,00 TOTAL......................................................................................\nR$ 863.747,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 12 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.754, de 12 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06753",
+   "short": "Lei 6753/2026",
+   "title": "Lei nº 6.753, de 12 de maio de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1852",
+   "first_law": "lei-2026-06753",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-12",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1852/lei_no_6.753.pdf",
+     "sha256": "2640aacb6d39a990202856b5549db5e594498051495374bbdbb1b7ffee282cd3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.753, DE 12 DE MAIO DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA REMANEJAMENTO NO VALOR DE R$ 11.980,03 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a Remanejar, no vigente Orçamento-Programa, a importância de R$ 11.980,03 (onze mil, novecentos e oitenta reais e três centavos), a seguir discriminada:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1012200711.203 - Repasse de Recursos a Entidades 3350.43.00.00 15000203 Subvenções Sociais R$ 11.980,03 TOTAL..................................................................................\nR$ 11.980,03\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura ao Remanejamento previsto no artigo 1o será utilizado recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa a seguir discriminada:\nÓrgão: 21000 - Fundo Municipal de Assistência Social Unidade Orçamentária: 21001 - FUMAS 0824400722.186 - Gestão da Parceria com Entidades não Governamentais 3350.43.00.00 15000003 Subvenções Sociais R$ 11.980,03 TOTAL..................................................................................\nR$ 11.980,03\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 12 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.753, de 12 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06752",
+   "short": "Lei 6752/2026",
+   "title": "Lei nº 6.752, de 12 de maio de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1851",
+   "first_law": "lei-2026-06752",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-12",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1851/lei_no_6.752.pdf",
+     "sha256": "cd5c90c0f4fb5a9d0381dccb1bf8c9a61c5cf9408a1c6f6c82cd7c42483091eb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.752, DE 12 DE MAIO DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA REMANEJAMENTO NO VALOR DE R$ 2.000.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Autoriza o Poder Executivo a Remanejar, no vigente Orçamento-Programa, a importância de R$ 2.000.000,00 (dois milhões de reais), a seguir discriminada:\nÓrgão: 19000 - Secretaria Municipal de Agricultura Unidade Orçamentária: 19001 - Secretaria Municipal de Agricultura 2060800272.262 - Firmar Convênio com Entidades 3350.41.00.00 15000000 Contribuições R$ 2.000.000,00 TOTAL..................................................................................\nR$ 2.000.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura ao Remanejamento previsto no artigo 1o será utilizado recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa a seguir discriminada:\nÓrgão: 02000 - Gabinete do Prefeito Unidade Orçamentária: 02002 - Procuradoria Geral do Município 0406100770.002 - Sentenças Judiciais - Precatórios 3390.91.00.00 15000000 Sentenças Judiciais R$ 2.000.000,00 TOTAL..................................................................................\nR$ 2.000.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 12 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.752, de 12 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06751",
+   "short": "Lei 6751/2026",
+   "title": "Lei nº 6.751, de 12 de maio de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1850",
+   "first_law": "lei-2026-06751",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-12",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1850/lei_no_6.751.pdf",
+     "sha256": "1efcaa690b1754e716a21f06107a73a9d158284a08016c9b34700731d4231d34",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.751, DE 12 DE MAIO DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR NO VALOR DE R$ 220.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 220.000,00 (duzentos e vinte mil reais), necessário para reforço da seguinte dotação:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030200712.318 - Manutenção das Atividades do Centro de Atenção Psicossocial - CAPS 4490.52.00.00 16210000 Equipamentos e Material Permanente R$ 220.000,00 TOTAL..................................................................................\nR$ 220.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do Governo do Estado de Rondônia/Secretaria de Estado da Saúde - SESAU/Comissão Intergestores Bipartite - SESAU-CIB, por meio da Resolução nº 052/2026/SESAU-CIB, para dar cobertura ao Crédito.\nReceita Receita 2.4.2.1.50.0.1.01.00.00.00.00 Fonte: 16210000 R$ 220.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 12 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.751, de 12 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06750",
+   "short": "Lei 6750/2026",
+   "title": "Lei nº 6.750, de 12 de maio de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1849",
+   "first_law": "lei-2026-06750",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-12",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1849/lei_no_6.750.pdf",
+     "sha256": "3fb5fa5a89c6beb9a43296f04fe5abdf6629ad02cadc6b2169c2075134e98b06",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.750, DE 12 DE MAIO DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 266.967,20 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 266.967,20 (duzentos e sessenta e seis mil, novecentos e sessenta e sete reais e vinte centavos), necessário para reforço da seguinte dotação:\nÓrgão: 08000 - Secretaria Municipal de Esportes Unidade Orçamentária: 08001 - Secretaria Municipal de Esportes 2781200091.217 - Construção de Quadras e Pista de Skate 4490.51.00.00 27010000 Obras e Instalações R$ 266.967,20 TOTAL......................................................................................\nR$ 266.967,20\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 12 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.750, de 12 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06749",
+   "short": "Lei 6749/2026",
+   "title": "Lei nº 6.749, de 12 de maio de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1848",
+   "first_law": "lei-2026-06749",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-12",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1848/lei_no_6.749.pdf",
+     "sha256": "6c2cfaf4652c4db3a30214e4ee1c0aa7b4c27e3046577a245c4db821848ef461",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.749, DE 12 DE MAIO DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA REMANEJAMENTO NO VALOR DE R$ 10.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a Remanejar, no vigente Orçamento-Programa, a importância de R$ 10.000,00 (dez mil reais), a seguir discriminada:\nÓrgão: 08000 - Secretaria Municipal de Esportes Unidade Orçamentária: 08001 - Secretaria Municipal de Esportes 2781200092.083 - Manutenção das Atividades Esportivas 3350.41.00.00 15000003 Contribuições R$ 10.000,00 TOTAL..................................................................................\nR$ 10.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura ao Remanejamento previsto no artigo 1o será utilizado recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa a seguir discriminada:\nÓrgão: 17000 - Fundo Municipal dos Direitos da Criança e do Adolescente Unidade Orçamentária: 17001 - Fundo Municipal dos Direitos da Criança e do Adolescente 0824300572.054 - Firmar Parcerias com Entidades não Governamentais 3350.43.00.00 15000003 Subvenções sociais R$ 10.000,00 TOTAL..................................................................................\nR$ 10.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 12 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.749, de 12 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06748",
+   "short": "Lei 6748/2026",
+   "title": "Lei nº 6.748, de 12 de maio de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1847",
+   "first_law": "lei-2026-06748",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-12",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1847/lei_no_6.748.pdf",
+     "sha256": "cc81191a8948b8a53c485a3a58ab528f7dd2ad06e25fbbefb27e083ed62f993d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.748, DE 12 DE MAIO DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA REMANEJAMENTO NO VALOR DE R$ 12.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a Remanejar, no vigente Orçamento-Programa, a importância de R$ 12.000,00 (doze mil reais), a seguir discriminada:\nÓrgão: 08000 - Secretaria Municipal de Esportes Unidade Orçamentária: 08001 - Secretaria Municipal de Esportes 2781200092.083 - Manutenção das Atividades Esportivas 3350.41.00.00 15000003 Contribuições R$ 12.000,00 TOTAL..................................................................................\nR$ 12.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura ao Remanejamento previsto no artigo 1o será utilizado recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa a seguir discriminada:\nÓrgão: 19000 - Secretaria Municipal de Agricultura Unidade Orçamentária: 19001 - Secretaria Municipal de Agricultura 2060800272.262 - Firmar Convênios com Entidades 3350.41.00.00 15000003 Contribuições R$ 12.000,00 TOTAL..................................................................................\nR$ 12.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 12 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.748, de 12 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06741",
+   "short": "Lei 6741/2026",
+   "title": "Lei nº 6.741, de 5 de maio de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1840",
+   "first_law": "lei-2026-06741",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-05",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1840/lei_no_6.741_-_2026_-_denomina_rua_luiz_de_andrade.pdf",
+     "sha256": "0c56a8c4b3d95a64a6ceb9262102bc402ebd5640be4b68ce1bada041571be386",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.741, DE 5 DE MAIO DE 2026 DENOMINA RUA LUIZ DE ANDRADE A ATUAL RUA CV5-08, NO BAIRRO CIDADE VERDE V.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a seguinte L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica denominada Rua Luiz de Andrade a atual Rua CV5-08, localizada entre a Rua Waldomiro Caputi, e a Rua CV5-V1, no Residencial Cidade Verde V.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nPaço Municipal, Gabinete do Prefeito.\nVilhena, 5 de maio de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.741, de 5 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06740",
+   "short": "Lei 6740/2026",
+   "title": "Lei nº 6.740, de 23 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1834",
+   "first_law": "lei-2026-06740",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-23",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1834/lei_no_6.740.pdf",
+     "sha256": "5b0540a753cedb7581f94e61eccc21dbbca61274c629b275c4f184de6a8d9936",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.740, DE 23 DE ABRIL DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL NO VALOR DE R$ 1.000.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Especial na importância de R$ 1.000.000,00 (um milhão de reais), necessário para a seguinte dotação:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030200711.218 - No SUS com Especialistas 3350.43.00.00 15000200 Subvenções Sociais R$ 1.000.000,00 TOTAL..................................................................................\nR$ 1.000.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura ao Crédito será utilizado o recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa, de acordo com o artigo 43, § 1º, inciso III, da Lei Federal nº 4.320, de 17 de março de 1964, a seguir discriminada:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030400712.122 - Manutenção das Atividades da Vig. Sanitária 3350.85.00.00 15000200 Contrato de Gestão R$ 1.000.000,00 TOTAL..................................................................................\nR$ 1.000.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Inclui o Elemento de Despesa \"Subvenções Sociais\" na Ação \"No SUS com Especialistas\" no Programa \"Fazendo Saúde com Qualidade\" da Secretaria Municipal de Saúde, nos Anexos das Leis no 6.643/2025 - Plano Plurianual 2026/2029, no 6.644/2025 - Lei de Diretrizes Orçamentárias.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 23 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.740, de 23 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06739",
+   "short": "Lei 6739/2026",
+   "title": "Lei nº 6.739, de 23 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1833",
+   "first_law": "lei-2026-06739",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-23",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1833/lei_no_6.739.pdf",
+     "sha256": "d6eab31254d2f181b4989cd5c5afa87e93413216805a0c358d01c5a179bfeb2e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.739, DE 23 DE ABRIL DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 1.675.880,00 NO VIGENTE ORÇAMENTO-PROGRAMA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Especial na importância de R$ 1.675.880,00 (um milhão, seiscentos e setenta e cinco mil e oitocentos e oitenta reais), necessário para a seguinte dotação:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030200711.218 - No SUS com Especialistas 3390.39.00.00 26000030 Outros Serviços de Terceiros - Pessoa Jurídica R$ 675.880,00 3390.39.00.00 26000300 Outros Serviços de Terceiros - Pessoa Jurídica R$ 1.000.000,00 TOTAL..................................................................................\nR$ 1.675.880,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Inclui o Elemento de Despesa \"Outros Serviços de Terceiros - Pessoa Jurídica\" na Ação \"No SUS com Especialistas\" no Programa \"Fazendo Saúde com Qualidade\" da Secretaria Municipal de Saúde, nos Anexos das Leis no 6.643/2025 - Plano Plurianual 2026/2029, no 6.644/2025 - Lei de Diretrizes Orçamentárias.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 23 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.739, de 23 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06738",
+   "short": "Lei 6738/2026",
+   "title": "Lei nº 6.738, de 23 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1832",
+   "first_law": "lei-2026-06738",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-23",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1832/lei_no_6.738.pdf",
+     "sha256": "b42fcdf413b0019cc15bb475f35f907868a31d8ed3d16468ba1021883a4f45cc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.738, DE 23 DE ABRIL DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA REMANEJAMENTO NO VALOR DE R$ 300.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Autoriza o Poder Executivo a Remanejar, no vigente Orçamento-Programa, a importância de R$ 300.000,00 (trezentos mil reais), a seguir discriminada:\nÓrgão: 11000 - Secretaria Municipal de Turismo, Indústria e Comércio Unidade Orçamentária: 11001 - Secretaria Municipal de Turismo, Indústria e Comércio 2369100551.115 - Apoio e Fortalecimento das Ações do Comércio, da Indústria e do Turismo de Negócios 3350.41.00.00 25000000 Contribuições R$ 300.000,00 TOTAL..................................................................................\nR$ 300.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura ao Remanejamento previsto no artigo 1º será utilizado recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa a seguir discriminada:\nÓrgão: 08000 - Secretaria Municipal de Esportes Unidade Orçamentária: 08001 - Secretaria Municipal de Esportes 2781200092.083 - Manutenção das Atividades Esportivas 4490.51.00.00 25000000 Obras e Instalações R$ 300.000,00 TOTAL..................................................................................\nR$ 300.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 23 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.738, de 23 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06737",
+   "short": "Lei 6737/2026",
+   "title": "Lei nº 6.737, de 23 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1831",
+   "first_law": "lei-2026-06737",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-23",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1831/lei_no_6.737.pdf",
+     "sha256": "9ef9eacc7920b09b0101ff5cf5a5f30b30e3bcafd8a58b4913fb7e3945060b2f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.737, DE 23 DE ABRIL DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR NO VALOR DE R$ 596.298,88 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 596.298,88 (quinhentos e noventa e seis mil, duzentos e noventa e oito reais e oitenta e oito centavos), necessário para reforço da seguinte dotação:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07001 - Secretaria Municipal de Educação 1236500762.335 - Expansão e Manutenção das Unidades Escolares de Educação Infantil 4490.51.00.00 15690000 Obras e Instalações R$ 596.298,88 TOTAL..................................................................................\nR$ 596.298,88\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do Governo Federal, Fundo Nacional de Desenvolvimento da Educação, por meio do Termo de Compromisso TRANSFEREGOV.BR nº 977897/2025/FNDE/CAIXA, de 26 de setembro de 2025, para dar cobertura ao Crédito.\nReceita Receita 2.4.1.2.50.2.1.00.00.00.00.00 Fonte: 15690000 R$ 596.298,88\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 23 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.737, de 23 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06736",
+   "short": "Lei 6736/2026",
+   "title": "Lei nº 6.736, de 14 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1830",
+   "first_law": "lei-2026-06736",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-14",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1830/lei_no_6.736_-_2026_-_autoriza_a_conducao_de_veiculos_oficiais.pdf",
+     "sha256": "129702591131886edb303974b8a08e6f8e3f9c997ab29656818b5cfbdfe89209",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.736, DE 14 DE ABRIL DE 2026 AUTORIZA A CONDUÇÃO DE VEÍCULOS OFICIAIS POR SERVIDORES PÚBLICOS MUNICIPAIS HABILITADOS NÃO OCUPANTES DO CARGO DE MOTORISTA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a seguinte L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica autorizada a condução de veículos oficiais do Município de Vilhena, por servidores públicos municipais ocupantes de cargos diversos do cargo específico de motorista, desde que devidamente habilitados e observadas as normas desta Lei e as do Código de Trânsito Brasileiro.\n§ 1º A autorização de que trata o caput deste artigo será concedida pelo dirigente máximo do órgão ou entidade a que pertença o servidor, mediante comprovação de necessidade do serviço e insuficiência de servidores ocupantes do cargo de motorista.\n§ 2º A autorização deverá ser prévia, por escrito, e especificar os veículos, o período e a finalidade da condução.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Poderão conduzir veículos oficiais na forma desta Lei:\nI - servidores públicos municipais da Administração Direta;\nII - servidores de autarquias municipais;\nIII - servidores de fundações públicas municipais.\nParágrafo único. A autorização não cria para o servidor qualquer vínculo, direito ou obrigação diversa daqueles inerentes ao seu cargo efetivo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São requisitos para a autorização de condução de veículo oficial:\nI - possuir Carteira Nacional de Habilitação - CNH válida, na categoria compatível com o veículo a ser conduzido;\nII - estar em exercício no órgão ou entidade municipal;\nIII - não estar respondendo a processo administrativo disciplinar ou ter sofrido penalidade grave nos últimos cinco anos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O uso de veículos oficiais na forma desta Lei destina-se exclusivamente ao cumprimento de atividades e deslocamentos institucionais, sendo vedada sua utilização para fins particulares.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Os servidores autorizados a conduzir veículos oficiais ficam sujeitos, durante a condução, às normas do Código de Trânsito Brasileiro, respondendo pessoal e integralmente por:\nI - Infrações de trânsito por eles cometidas;\nII - Danos causados ao veículo, ao erário ou a terceiros, decorrentes de conduta dolosa, garantido a ampla defesa e o contraditório;\nIII - Despesas de manutenção extraordinária decorrentes de mau uso.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Em caso de acidente de trânsito envolvendo veículo oficial conduzido por servidor autorizado na forma desta Lei, deverá ser elaborado relatório circunstanciado no prazo de 24 (vinte e quatro) horas, sem prejuízo das demais obrigações legais.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Compete ao Poder Executivo Municipal regulamentar, por meio de decreto, os procedimentos para:\nI - solicitação e concessão de autorização;\nII - controle e registro da utilização dos veículos;\nIII - fiscalização do cumprimento desta Lei;\nIV - aplicação de sanções administrativas por descumprimento;\nV - outras disposições necessárias à execução desta Lei.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O descumprimento das disposições desta Lei e de sua regulamentação sujeitará o servidor a processo administrativo disciplinar, sem prejuízo das responsabilidades civil e penal cabíveis.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias de cada órgão ou entidade.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Esta Lei entra em vigor na data de sua publicação.\nPaço Municipal, Gabinete do Prefeito.\nVilhena, 14 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.736, de 14 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06735",
+   "short": "Lei 6735/2026",
+   "title": "Lei nº 6.735, de 14 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1829",
+   "first_law": "lei-2026-06735",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-14",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1829/lei_no_6.735_-_2026_-_altera_as_leis_133-1987_e_6123-2023_-_parque_de_exposicao_ilario_bodanese.pdf",
+     "sha256": "cc1180d57b20bb9e9bda303785981ce4105bbcccc8546c8df552728af86a069d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.735, DE 14 DE ABRIL DE 2026 ALTERA A LEI Nº 133, DE 12 DE MAIO DE 1987, QUE DISPÕE SOBRE A CRIAÇÃO DO PARQUE DE EXPOSIÇÕES DE VILHENA E DÁ OUTRAS PROVIDÊNCIAS, E A LEI Nº 6.123, DE 25 DE SETEMBRO DE 2023, QUE DISPÕE SOBRE AUTORIZAÇÃO PARA REALIZAÇÃO DE FESTAS E EVENTOS POR PARTICULARES EM IMÓVEIS PÚBLICOS SEM USO DEFINIDO.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a seguinte L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterada a Lei nº 133, de 12 de maio de 1987, que dispõe sobre a criação do Parque de Exposições de Vilhena e dá outras providências, que passa a vigorar com as seguintes alterações:\n\"Art. 1º Fica criado o Parque de Exposições do Município de Vilhena, que passa a ser denominado Parque de Exposições Ilário Bodanese, destinado à realização de exposições agropecuárias, industriais e comerciais, bem como demais eventos e festas realizados, patrocinados, apoiados ou autorizados pelo Poder Executivo Municipal.\" (NR) \"Art. 2º O Parque de Exposições Ilário Bodanese destina-se à promoção do desenvolvimento agropecuário, industrial, comercial, cultural e social do Município, podendo ser utilizado para eventos públicos e privados, na forma da legislação municipal.\n§ 1º Fica incluída, no Calendário Oficial de Eventos do Município, a Feira Agropecuária \"ExpoVilhena\", a ser realizada anualmente no Parque de Exposições Ilário Bodanese.\n§ 2º Para a realização da Feira Agropecuária \"ExpoVilhena\", o Município fica autorizado a celebrar parcerias com associações sem fins lucrativos, observadas as disposições da legislação federal, estadual e municipal pertinente, em especial a Lei Federal nº 13.019, de 31 de julho de 2014, que estabelece o regime jurídico das parcerias entre a administração pública e as organizações da sociedade civil.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica alterada a Lei nº 6.123, de 25 de setembro de 2023, que dispõe sobre autorização para realização de exposições, festas e eventos por particulares nos imóveis públicos sem uso definido, que passa a vigorar com a seguinte alteração:\n\"Art. 1º ...................................................................................................\n§ 1º Fica estabelecido que os valores arrecadados com a tarifa de uso em exposições, festas e eventos realizados no Parque de Exposições Ilário Bodanese serão revertidos integralmente em sua manutenção, conservação e melhorias.\n............................................................................................................\"(NR)\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPaço Municipal, Gabinete do Prefeito.\nVilhena, 14 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.735, de 14 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06734",
+   "short": "Lei 6734/2026",
+   "title": "Lei nº 6.734, de 14 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1828",
+   "first_law": "lei-2026-06734",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-14",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1828/lei_no_6.734_-_2026_-_denomina_rua_sebastiao_beatto.pdf",
+     "sha256": "d7407195aa8546d85b237aa2520775e4fec8f118a313a0f980ff3c7a4d797ab9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.734, DE 14 DE ABRIL DE 2026 DENOMINA RUA SEBASTIÃO BEATTO A ATUAL RUA 8221, NOS RESIDENCIAIS BARÃO DO MELGAÇO I, BARÃO DO MELGAÇO II E ALTO DOS PARECIS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a seguinte L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica denominada Rua Sebastião Beatto a atual Rua 8221,que se limita entre a Rua 8220 e a Rua 8225, nos Residenciais Barão do Melgaço I, Barão do Melgaço II e Alto dos Parecis.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nPaço Municipal, Gabinete do Prefeito.\nVilhena, 14 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.734, de 14 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06733",
+   "short": "Lei 6733/2026",
+   "title": "Lei nº 6.733, de 14 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1827",
+   "first_law": "lei-2026-06733",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-14",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1827/lei_no_6.733.pdf",
+     "sha256": "6d6825fa724de79f3ae91d6e9b2959e8fe92f5d347a0b71ebf1f8bc60f626cd2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.733, DE 14 DE ABRIL DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA TRANSPOSIÇÃO NO VALOR DE R$ 1.554.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a Transpor, no vigente Orçamento-Programa, a importância de R$ 1.554.000,00 (um milhão, quinhentos e cinquenta e quatro mil reais), a seguir discriminadas:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1012200712.111 - Manutenção das Atividades da Saúde 3390.39.00.00 15000200 Outros Serviços de Terceiros - Pessoa Jurídica R$ 210.000,00 1030200711.218 - No SUS com Especialistas 3390.39.00.00 15000200 Outros Serviços de Terceiros - Pessoa Jurídica R$ 1.000.000,00 1030500712.319 - Manutenção das Atividades do SAE/CTA-IST-AIDS 3390.39.00.00 15000200 Outros Serviços de Terceiros - Pessoa Jurídica R$ 344.000,00 TOTAL..................................................................................\nR$ 1.554.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura a Transposição prevista no artigo 1o serão utilizados recursos provenientes das anulações parciais das dotações orçamentárias consignadas no vigente Orçamento-Programa a seguir discriminadas:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1012200712.047 - Manutenção da Casa de Apoio em Porto Velho 3390.39.00.00 15000200 Outros Serviços de Terceiros - Pessoa Jurídica R$ 240.000,00 1030300712.289 - Manutenção da Assistência Farmacêutica 3390.30.00.00 15000200 Material de Consumo R$ 314.000,00 1030400712.122 - Manutenção das Atividades da Vigilância Sanitária 3350.85.00.00 15000200 Contrato de Gestão R$ 1.000.000,00 TOTAL..................................................................................\nR$ 1.554.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 14 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.733, de 14 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06732",
+   "short": "Lei 6732/2026",
+   "title": "Lei nº 6.732, de 14 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1826",
+   "first_law": "lei-2026-06732",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-14",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1826/lei_no_6.732.pdf",
+     "sha256": "a06019c7a979adf5fbbfe47600cc00ac3fa308a224887f1fa1dcb404f3066f78",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.732, DE 14 DE ABRIL DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 3.514.489,09 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de 3.514.489,09 (três milhões, quinhentos e quatorze mil, quatrocentos e oitenta e nove reais e nove centavos), necessário para reforço das seguintes dotações:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030200711.218 - No SUS com Especialistas 3390.39.00.00 26000030 Outros Serviços de Terceiros - Pessoa Jurídica R$ 675.880,00 3390.39.00.00 26000300 Outros Serviços de Terceiros - Pessoa Jurídica R$ 1.000.000,00 1030100712.317 - Manutenção das Atividades da Atenção Primária à Saúde - APS 3390.39.00.00 26000010 Outros Serviços de Terceiros - Pessoa Jurídica R$ 1.410.000,00 1030200712.133 - Centro de Referência em Saúde do Trabalhador - CEREST 3390.39.00.00 26000030 Outros Serviços de Terceiros - Pessoa Jurídica R$ 150.000,00 1030200712.318 - Manutenção das Atividades do Centro de Atenção Psicossocial - CAPS 3390.39.00.00 26000030 Outros Serviços de Terceiros - Pessoa Jurídica R$ 250.000,00 1030400712.122 - Manutenção das Atividades da Vigilância Sanitária 3390.39.00.00 26000040 Outros Serviços de Terceiros - Pessoa Jurídica R$ 14.609,09 1030500712.135 - Manutenção da Vigilância em Saúde 3390.39.00.00 26000040 Outros Serviços de Terceiros - Pessoa Jurídica R$ 14.000,00 TOTAL..................................................................................\nR$ 3.514.489,09\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 14 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.732, de 14 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06730",
+   "short": "Lei 6730/2026",
+   "title": "Lei nº 6.730, de 14 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1824",
+   "first_law": "lei-2026-06730",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-14",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1824/lei_no_6.730.pdf",
+     "sha256": "2472edd0089bf10729d7841a7edfcb3f8e884a109eff4e461b9e1369fd18450f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.730, DE 14 DE ABRIL DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR NO VALOR DE R$ 130.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 130.000,00 (cento e trinta mil reais), necessário para reforço da seguinte dotação:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1012200712.047 - Manutenção da Casa de Apoio em Porto Velho 4490.52.00.00 16210100 Equipamentos e Material Permanente R$ 130.000,00 TOTAL..................................................................................\nR$ 130.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do Governo do Estado de Rondônia/Secretaria de Estado da Saúde - SESAU/Comissão Intergestores Bipartite - SESAU-CIB, por meio da Resolução nº 1130/2025/SESAU-CIB, de 29 de dezembro de 2025, para dar cobertura ao Crédito.\nReceita Receita 2.4.2.1.50.0.1.90.00.00.00.00 Fonte: 16210100 R$ 130.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 14 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.730, de 14 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06729",
+   "short": "Lei 6729/2026",
+   "title": "Lei nº 6.729, de 14 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1823",
+   "first_law": "lei-2026-06729",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-14",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1823/lei_no_6.729.pdf",
+     "sha256": "9110e302f8a2318c7b39be23fb7c82a28e22e4dc10753fb29945775c10fec4d1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.729, DE 14 DE ABRIL DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 524.105,78 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 524.105,78 (quinhentos e vinte e quatro mil, cento e cinco reais e setenta e oito centavos), necessário para reforço da seguinte dotação:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030200711.218 - No SUS com Especialistas 3390.34.00.00 26000030 Outras Despesas de Pessoal Decorrentes de Contratos de Terceirização R$ 358.505,78 3390.34.00.00 26000040 Outras Despesas de Pessoal Decorrentes de Contratos de Terceirização R$ 165.600,00 TOTAL..................................................................................\nR$ 524.105,78\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 14 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.729, de 14 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06728",
+   "short": "Lei 6728/2026",
+   "title": "Lei nº 6.728, de 14 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1822",
+   "first_law": "lei-2026-06728",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-14",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1822/lei_no_6.728.pdf",
+     "sha256": "ac46772ec43d2094a1a6788de8ee78fc75154a023a906f8948d62e65dc13c12d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.728, DE 14 DE ABRIL DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL NO VALOR DE R$ 115.341,47 NO VIGENTE ORÇAMENTO-PROGRAMA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Especial na importância de R$ 115.341,47 (cento e quinze mil, trezentos e quarenta e um reais e quarenta e sete centavos), necessário para a seguinte dotação:\nÓrgão: 02000 - Gabinete do Prefeito Unidade Orçamentária: 02001 - Gabinete do Prefeito 0515300202.152 - Manutenção do Tiro de Guerra 4490.51.00.00 25000000 Obras e Instalações R$ 115.341,47 TOTAL......................................................................................\nR$ 115.341,47\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura ao Crédito será utilizado o recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa, de acordo com o artigo 43, § 1º, inciso III, da Lei Federal nº 4.320, de 17 de março de 1964, a seguir discriminada:\nÓrgão: 08000 - Secretaria Municipal de Esportes Unidade Orçamentária: 08001 - Secretaria Municipal de Esportes 2781200092.083 - Manutenção das Atividades Esportivas 4490.51.00.00 25000000 Obras e Instalações R$ 115.341,47 TOTAL..................................................................................\nR$ 115.341,47\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Inclui o Elemento de Despesa \"Obras e Instalações\" na Ação \"Manutenção do Tiro de Guerra\" e no Programa \"Gestão Administrativa Eficiente\" do Gabinete do Prefeito e nos Anexos das Leis no 6.643/2025 - Plano Plurianual 2026/2029 e no 6.644/2025 - Lei de Diretrizes Orçamentárias.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO) 14 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.728, de 14 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06727",
+   "short": "Lei 6727/2026",
+   "title": "Lei nº 6.727, de 14 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1821",
+   "first_law": "lei-2026-06727",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-14",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1821/lei_no_6.727.pdf",
+     "sha256": "c7d6abae46cd567b0cd42dffd14932bc653b5b46a8a51bf20f0d421278d20f85",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.727, DE 14 DE ABRIL DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA TRANSPOSIÇÃO NO VALOR DE R$ 1.000.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a Transpor, no vigente Orçamento-Programa, a importância de R$ 1.000.000,00 (um milhão de reais), a seguir discriminada:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030200712.297 - Repasse de Recursos a Entidade - Atenção Especializada 3350.85.00.00 15000200 Contrato de Gestão R$ 1.000.000,00 TOTAL..................................................................................\nR$ 1.000.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura a Transposição prevista no artigo 1o será utilizado recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa a seguir discriminada:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030100712.317 - Manutenção das Atividades da Atenção Primária à Saúde - APS 3190.11.00.00 15000200 Vencimentos e Vantagens Fixas - Pessoal Civil R$ 1.000.000,00 TOTAL..................................................................................\nR$ 1.000.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 14 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.727, de 14 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06726",
+   "short": "Lei 6726/2026",
+   "title": "Lei nº 6.726, de 14 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1820",
+   "first_law": "lei-2026-06726",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-14",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1820/lei_no_6.726.pdf",
+     "sha256": "117dd66ba11543a61980ffbaf600dd3cc51ac5f7eeb4031c037d7c544c50c1e6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.726, DE 14 DE ABRIL DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 1.000.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 1.000.000,00 (um milhão de reais), necessário para reforço da seguinte dotação:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030100712.317 - Manutenção das Atividades da Atenção Primária à Saúde - APS 3190.11.00.00 26000010 Vencimentos e Vantagens Fixas - Pessoal Civil R$ 1.000.000,00 TOTAL..................................................................................\nR$ 1.000,000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 14 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.726, de 14 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06725",
+   "short": "Lei 6725/2026",
+   "title": "Lei nº 6.725, de 14 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1819",
+   "first_law": "lei-2026-06725",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-14",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1819/lei_no_6.725.pdf",
+     "sha256": "4e567c54df33bbdad8519a77c012012cb7c0b6b9c76994a109d7fc19f377ce05",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.725, DE 14 DE ABRIL DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 523.554,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 523.554,00 (quinhentos e vinte e três mil e quinhentos e cinquenta e quatro reais), necessário para reforço das seguintes dotações:\nÓrgão: 19000 - Secretaria Municipal de Agricultura Unidade Orçamentária: 19001 - Secretaria Municipal de Agricultura 2060800272.316 - Apoio ao Setor de Agricultura 3390.30.00.00 25010000 Material de Consumo R$ 200.000,00 3390.39.00.00 25010000 Outros Serviços de Terceiros - Pessoa Jurídica R$ 323.554,00 TOTAL..................................................................................\nR$ 523.554,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 14 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.725, de 14 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06724",
+   "short": "Lei 6724/2026",
+   "title": "Lei nº 6.724, de 14 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1818",
+   "first_law": "lei-2026-06724",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-14",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1818/lei_no_6.724.pdf",
+     "sha256": "4529bc5f90bc6fc679e658a5c9b03ecb40aca4105c050a4f2f54828ecf81941b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.724, DE 14 DE ABRIL DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA REMANEJAMENTO NO VALOR DE R$ 119.773,32 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a Remanejar, no vigente Orçamento-Programa, a importância de R$ 119.773,32 (cento e dezenove mil, setecentos e setenta e três reais e trinta e dois centavos), a seguir discriminada:\nÓrgão: 19000 - Secretaria Municipal de Agricultura Unidade Orçamentária: 19001 - Secretaria Municipal de Agricultura 2060800272.316 - Apoio ao Setor de Agricultura 4490.52.00.00 15000000 Equipamentos e Material Permanente R$ 119.773,32 TOTAL..................................................................................\nR$ 119.773,32\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura ao Remanejamento previsto no artigo 1o será utilizado recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa a seguir discriminada:\nÓrgão: 99000 - Reserva de Contingência Unidade Orçamentária: 99099 - Reserva de Contingência 9999999999.999 - Reserva de Contingência 9999.99.00.00 15000000 Reserva de Contingência R$ 119.773,32 TOTAL..................................................................................\nR$ 119.773,32\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 14 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.724, de 14 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06723",
+   "short": "Lei 6723/2026",
+   "title": "Lei nº 6.723, de 14 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1817",
+   "first_law": "lei-2026-06723",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-14",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1817/lei_no_6.723.pdf",
+     "sha256": "2264c21abf070d1639f93a27479919f24dbc16e4bd4c0c0b7bced941212b0e91",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.723, DE 14 DE ABRIL DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR NO VALOR DE R$ 300.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 300.000,00 (trezentos mil reais), necessário para reforço da seguinte dotação:\nÓrgão: 19000 - Secretaria Municipal de Agricultura Unidade Orçamentária: 19001 - Secretaria Municipal de Agricultura 2060800272.316 - Apoio ao Setor de Agricultura 4490.52.00.00 17010000 Equipamentos e Material Permanente R$ 300.000,00 TOTAL..................................................................................\nR$ 300.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do Governo do Estado de Rondônia, por meio de Termo de Convênio nº 659/2025/PGE-SEAGRI, para dar cobertura ao Crédito.\nReceita Receita 2.4.2.2.99.0.1.01.00.00.00.00 Fonte: 17010000 R$ 300.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 14 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.723, de 14 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06722",
+   "short": "Lei 6722/2026",
+   "title": "Lei nº 6.722, de 14 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1816",
+   "first_law": "lei-2026-06722",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-14",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1816/lei_no_6.722.pdf",
+     "sha256": "0638a1aa9c4551cab1a69934bb208826ff9a892b23560a4293e1389c7eca933f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.722, DE 14 DE ABRIL DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA REMANEJAMENTO NO VALOR DE R$ 11.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA O PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Autoriza o Poder Executivo a Remanejar, no vigente Orçamento-Programa, a importância de R$ 11.000,00 (onze mil reais), a seguir discriminada:\nÓrgão: 08000 - Secretaria Municipal de Esportes Unidade Orçamentária: 08001 - Secretaria Municipal de Esportes 2781200092.083 - Manutenção das Atividades Esportivas 3350.41.00.00 15000003 Contribuições R$ 11.000,00 TOTAL..................................................................................\nR$ 11.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura ao Remanejamento previsto no artigo 1º será utilizado recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa a seguir discriminada:\nÓrgão: 17000 - Fundo Municipal dos Direitos da Criança e do Adolescente Unidade Orçamentária: 17001 - Fundo Municipal dos Direitos da Criança e do Adolescente 0824300572.054 - Firmar Parcerias com Entidades não Governamentais 3350.43.00.00 15000003 Subvenções Sociais R$ 11.000,00 TOTAL.................................................................................. R$ 11.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 14 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.722, de 14 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06721",
+   "short": "Lei 6721/2026",
+   "title": "Lei nº 6.721, de 14 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1815",
+   "first_law": "lei-2026-06721",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-14",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1815/lei_no_6.721.pdf",
+     "sha256": "89dd305da0b76e42abece6e05b1b85fe9fc3a166ea39bb1c8e17d7fdfe3eeb3e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.721, DE 14 DE ABRIL DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 131.359,40 NO VIGENTE ORÇAMENTO-PROGRAMA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Especial na importância de R$ 131.359,40 (cento e trinta e um mil, trezentos e cinquenta e nove reais e quarenta centavos) necessário para a seguinte dotação:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1012200712.111 - Manutenção das Atividades da Saúde 3390.93.00.00 26210100 Indenizações e Restituições R$ 131.359,40 TOTAL..................................................................................\nR$ 131.359,40\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Inclui o Elemento de Despesa \"Indenizações e Restituições\" na Ação \"Manutenção das Atividades da Saúde\" no Programa \"Fazendo Saúde com Qualidade\" da Secretaria Municipal de Saúde e nos Anexos das Leis no 6.643/2025 - Plano Plurianual 2026/2029 e no 6.644/2025 - Lei de Diretrizes Orçamentárias.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 14 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.721, de 14 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06720",
+   "short": "Lei 6720/2026",
+   "title": "Lei nº 6.720, de 14 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1814",
+   "first_law": "lei-2026-06720",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-14",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1814/lei_no_6.720.pdf",
+     "sha256": "927686d334f2841a0a12faa292f1af4ba31188f99e761f5553bc4ebaaf75f113",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.720, DE 14 DE ABRIL DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 139.444,56 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 139.444,56 (cento e trinta e nove mil, quatrocentos e quarenta e quatro reais e cinquenta e seis centavos), necessário para reforço da seguinte dotação:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07001 - Secretaria Municipal de Educação 1230600762.331 - Oferta de Alimentação Escolar nas Unidades de Ensino 3390.30.00.00 25520000 Material de Consumo R$ 139.444,56 TOTAL..................................................................................\nR$ 139.444,56\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 14 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.720, de 14 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06719",
+   "short": "Lei 6719/2026",
+   "title": "Lei nº 6.719, de 14 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1813",
+   "first_law": "lei-2026-06719",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-14",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1813/lei_no_6.719.pdf",
+     "sha256": "e2b85e6501c6a45b2d99f4687f80898e257f87a8d5159963aba64232920cf8f5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.719, DE 14 DE ABRIL DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA TRANSPOSIÇÃO NO VALOR DE R$ 3.153.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a Transpor, no vigente Orçamento-Programa, a importância de R$ 3.153.000,00 (três milhões e cento e cinquenta e três mil reais), a seguir discriminada:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07001 - Secretaria Municipal de Educação 1236100762.325 - Custeio de Pessoal Ativo Ensino Fundamental 3390.46.00.00 15400000 Auxílio-Alimentação R$ 1.845.000,00 3390.49.00.00 15400000 Auxílio-Transporte R$ 380.000,00 1236500762.324 - Custeio de Pessoal Ativo Educação Infantil 3390.46.00.00 15400000 Auxílio-Alimentação R$ 753.000,00 3390.49.00.00 15400000 Auxílio-Transporte R$ 175.000,00 TOTAL..................................................................................\nR$ 3.153.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura a Transposição prevista no artigo 1o será utilizado recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa a seguir discriminada:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07001 - Secretaria Municipal de Educação 1236100762.329 - Gestão e Funcionamento das Unidades de Ensino Fundamental 3390.39.00.00 15400000 Outros Serviços de Terceiros - Pessoa Jurídica R$ 1.107.000,00 1236500762.328 - Gestão e Funcionamento das Unidades de Educação Infantil 3390.39.00.00 15400000 Outros Serviços de Terceiros - Pessoa Jurídica R$ 2.046.000,00 TOTAL..................................................................................\nR$ 3.153.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 14 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.719, de 14 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06718",
+   "short": "Lei 6718/2026",
+   "title": "Lei nº 6.718, de 8 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1812",
+   "first_law": "lei-2026-06718",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-08",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1812/lei_no_6.718.pdf",
+     "sha256": "1049b6e1ce24880f1ff88eac28767761885571647d090cb7b1b297d737e3557e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.718, DE 8 DE ABRIL DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR EXCESSO DE ARRECADAÇÃO, NO VALOR DE R$ 213.647,52 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 213.647,52 (duzentos e treze mil, seiscentos e quarenta e sete reais e cinquenta e dois centavos), necessário para reforço da seguinte dotação:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07001 - Secretaria Municipal de Educação 1236100762.329 - Gestão e Funcionamento das Unidades de Ensino Fundamental 3390.30.00.00 15460000 Material de Consumo R$ 213.647,52 TOTAL..................................................................................\nR$ 213.647,52\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do Excesso de Arrecadação, de acordo com o artigo 43, § 1º, inciso II, da Lei Federal nº 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\nReceita Receita 1.7.1.5.53.0.1.00.00.00.00.00 Fonte: 15460000 R$ 213.647,52\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 8 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.718, de 8 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06717",
+   "short": "Lei 6717/2026",
+   "title": "Lei nº 6.717, de 8 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1811",
+   "first_law": "lei-2026-06717",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-08",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1811/lei_no_6.717.pdf",
+     "sha256": "93b01d08159d53623b2fd4b6665b6e695d6f9172d9465db138dc1666edbcfe13",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.717, DE 8 DE ABRIL DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 10.366,93 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 10.366,93 (dez mil, trezentos e sessenta e seis reais e noventa e três centavos) necessário para reforço da seguinte dotação:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07001 - Secretaria Municipal de Educação 1236100762.329 - Gestão e Funcionamento das Unidades de Ensino Fundamental 3390.30.00.00 25460000 Material de Consumo R$ 10.366,93 TOTAL..................................................................................\nR$ 10.366,93\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 8 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.717, de 8 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06714",
+   "short": "Lei 6714/2026",
+   "title": "Lei nº 6.714, de 7 de abril de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1810",
+   "first_law": "lei-2026-06714",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-08",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1810/lei_no_6.714_-_2026_-_autoriza_declarar_inexigivel_o_chamamento_publico_-_mototaxi.pdf",
+     "sha256": "aca5c40d2e7f3c92f5498ccf1f02402d1c6816874ca8e680e41ae24ebed02b49",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.714, DE 7 DE ABRIL DE 2026 AUTORIZA O PODER EXECUTIVO A DECLARAR INEXIGÍVEL O CHAMAMENTO PÚBLICO COM FUNDAMENTO NO ART. 31 DA LEI Nº 13.019/2014 E A REALIZAR PARCERIA COM A ENTIDADE QUE ESPECIFICA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a seguinte L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a declarar inexigível o chamamento público, com fundamento no Art. 31, II, da Lei Federal nº 13.019, de 31 de julho de 2014, para a formalização de parceria que envolva a transferência de recursos financeiros à Associação dos Mototaxistas de Vilhena Rondônia, Organização da Sociedade Civil - OSC, pessoa jurídica de direito privado, sem fins lucrativos, inscrita no CNPJ sob o nº 03.801.106/0001-82.\nParágrafo único. A parceria de que trata o caput deste artigo visa à melhoria das condições de trabalho dos profissionais, à segurança dos usuários e à valorização do serviço de transporte alternativo, de acordo com o previsto na Lei nº 4.287, de 29 de março de 2016 - Plano Diretor de Transporte e Mobilidade Urbana do Município de Vilhena, e conforme as metas ou atividades previstas em plano de trabalho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A declaração de inexigibilidade do chamamento público será formalizada pelo Chefe do Poder Executivo Municipal mediante decreto, a ser publicado no Diário Oficial do Município, nos termos do Art. 31, II, da Lei Federal nº 13.019, de 2014.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para a execução do objeto desta Lei, o instrumento de parceria deverá prever as atribuições, responsabilidades e obrigações recíprocas entre o Poder Público e a OSC, em estrita observância ao plano de trabalho aprovado e ao disposto na Lei Federal nº 13.019, de 2014 e no Decreto Municipal nº 59.646, de 22 de fevereiro de 2023.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Associação ficará obrigada a prestar contas da aplicação dos recursos transferidos, sujeitando-se, em caso de aplicação incorreta ou execução irregular, à devolução integral dos valores ao erário municipal, devidamente atualizados, sem prejuízo das demais sanções administrativas, civis e penais cabíveis.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPaço Municipal, Gabinete do Prefeito.\nVilhena, 7 de abril de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.714, de 7 de abril de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06713",
+   "short": "Lei 6713/2026",
+   "title": "Lei nº 6.713, de 30 de março de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1809",
+   "first_law": "lei-2026-06713",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-30",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1809/lei_no_6.713_-_2026_-_institui_o_programa_de_acolhimentoo_e_cuidade_da_saudee_mental_materna_-_luto_assinada.pdf",
+     "sha256": "140360e4b268ef792d4839f7cba1b438f644721e466f13e4486bd04a89d4df35",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.713, DE 30 DE MARÇO DE 2026 INSTITUI O PROGRAMA DE ACOLHIMENTO E CUIDADO DA SAÚDE MENTAL MATERNA E DO LUTO PARENTAL E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a seguinte L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Programa de Acolhimento e Cuidado da Saúde Mental Materna e do Luto Parental, destinado a oferecer suporte e assistência a mulheres e seus familiares em situação de perda gestacional, óbito fetal, óbito neonatal e depressão perinatal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São objetivos do Programa:\nI - assegurar o acolhimento humanizado e o cuidado integral à saúde mental de mulheres e famílias em processo de luto parental;\nII - reduzir os riscos e vulnerabilidades psicossociais decorrentes da perda gestacional e neonatal;\nIII - garantir o acesso a acompanhamento psicológico e psiquiátrico na rede pública municipal de saúde;\nIV - promover a educação permanente dos profissionais da rede pública municipal de saúde para o atendimento qualificado em situações de luto parental; e\nV - realizar campanhas de informação e conscientização, a fim de combater o estigma e promover a saúde mental materna.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Programa será executado de forma integrada pela rede pública municipal de saúde, de acordo com as seguintes diretrizes:\nI - as Unidades Básicas de Saúde, órgãos da atenção primária, serão a porta de entrada e coordenadoras do cuidado, responsáveis pelo acolhimento inicial das famílias após a alta hospitalar, pelo monitoramento e pelo encaminhamento qualificado para os serviços especializados;\nII - o Centro de Atenção Psicossocial e demais serviços de saúde mental serão responsáveis pelo acompanhamento psicológico e psiquiátrico das pacientes encaminhadas; e\nIII - as Unidades de Pronto Atendimento deverão adotar protocolos de atendimento humanizado para os casos de perda gestacional, garantindo-se acolhimento sensível e o correto encaminhamento para a continuidade do cuidado na rede.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo promoverá a capacitação e a educação contínuas dos profissionais que atuam na rede pública municipal de saúde, com foco nos protocolos de acolhimento, na identificação de riscos psicossociais e no manejo do luto parental.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo deverá articular o estabelecimento de fluxos de comunicação e referência com os Entes Políticos responsáveis pela gestão dos serviços hospitalares localizados no Município, a fim de garantir a continuidade do cuidado e o acesso das pacientes atendidas aos serviços de acolhimento psicossocial da rede municipal.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Os hospitais, as maternidades e os estabelecimentos de saúde privados localizados no Município deverão observar os princípios do atendimento humanizado em situação de perda gestacional e neonatal.\n§ 1º (VETADO).\n§ 2º Os estabelecimentos privados deverão informar a paciente e sua família sobre o direito ao acompanhamento psicossocial e sobre os serviços disponíveis na rede pública municipal de saúde, providenciando o devido encaminhamento quando do interesse da paciente.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Competirá à Vigilância Sanitária a fiscalização do cumprimento do disposto nesta Lei.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei será regulamentada, no que couber, por ato normativo do Poder Executivo.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nPaço Municipal, Gabinete do Prefeito.\nVilhena, 30 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.713, de 30 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06709",
+   "short": "Lei 6709/2026",
+   "title": "Lei nº 6.709, de 17 de março de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1795",
+   "first_law": "lei-2026-06709",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-17",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1795/lei_no_6.709.pdf",
+     "sha256": "e63aee11402a54afe5c360816cb2349788dc249830c2c3138055fc566f373f35",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.709, DE 17 DE MARÇO DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA TRANSPOSIÇÃO NO VALOR DE R$ 2.000.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a Transpor, no vigente Orçamento-Programa, a importância de R$ 2.000.000,00 (dois milhões de reais), a seguir discriminada:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030200711.218 - No SUS com Especialistas 3390.48.00.00 16210000 Outros Auxílios Financeiros a P. Físicas R$ 2.000.000,00 TOTAL..................................................................................\nR$ 2.000.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura a Transposição prevista no artigo 1o será utilizado recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa a seguir discriminada:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030200712.297 - Repasse de Recursos a Entidade - Atenção Especializada 3350.85.00.00 16210000 Contrato de Gestão R$ 2.000.000,00 TOTAL..................................................................................\nR$ 2.000.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 17 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.709, de 17 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06708",
+   "short": "Lei 6708/2026",
+   "title": "Lei nº 6.708, de 17 de março de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1794",
+   "first_law": "lei-2026-06708",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-17",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1794/lei_no_6.708.pdf",
+     "sha256": "9f8cf51f107012076340c7c39b30e7d603677c3f9801c0b8edb80b670723ab45",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.708, DE 17 DE MARÇO DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 2.419.068,44 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 2.419.068,44 (dois milhões, quatrocentos e dezenove mil, sessenta e oito reais e quarenta e quatro centavos), necessário para reforço das seguintes dotações:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030100712.317 - Manutenção das Atividades da Atenção Primária à Saúde - APS 3390.30.00.00 26000100 Material de Consumo R$ 500.000,00 3390.39.00.00 26000100 Outros Serviços de Terceiros - Pessoa Jurídica R$ 700.000,00 1030200712.133 - Centro de Referência em Saúde do Trabalhador - CEREST 3190.11.00.00 26000030 Vencimentos e Vantagens Fixas - Pessoal Civil R$ 150.000,00 3190.13.00.00 26000030 Obrigações Patronais R$ 5.000,00 3191.13.00.00 26000030 Obrigações Patronais R$ 15.000,00 3390.46.00.00 26000030 Auxílio-Alimentação R$ 15.000,00 3390.49.00.00 26000030 Auxílio-Transporte R$ 1.500,00 1030200712.271 - Central de Regulação 3190.11.00.00 26000030 Vencimentos e Vantagens Fixas - Pessoal Civil R$ 127.741,54 3191.13.00.00 26000030 Obrigações Patronais R$ 20.000,00 3390.46.00.00 26000030 Auxílio-Alimentação R$ 13.000,00 1030500712.135 - Manutenção da Vigilância em Saúde 3190.11.00.00 26000040 Vencimentos e Vantagens Fixas - Pessoal Civil R$ 751.826,90 3190.13.00.00 26000040 Obrigações Patronais R$ 10.000,00 3191.13.00.00 26000040 Obrigações Patronais R$ 110.000,00 TOTAL..................................................................................\nR$ 2.419.068,44\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 17 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.708, de 17 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06707",
+   "short": "Lei 6707/2026",
+   "title": "Lei nº 6.707, de 17 de março de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1793",
+   "first_law": "lei-2026-06707",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-17",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1793/lei_no_6.707.pdf",
+     "sha256": "7f2f3ad4f59ccb41effcf104d15d440fee05dcc6c8848ee3940322c169a46cde",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.707, DE 17 DE MARÇO DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 215.445,63 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 215.445,63 (duzentos e quinze mil, quatrocentos e quarenta e cinco reais e sessenta e três centavos) necessário para reforço da seguinte dotação:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07001 - Secretaria Municipal de Educação 1236100762.329 - Gestão e Funcionamento das Unidades de Ensino Fundamental 4490.52.00.00 25710000 Equipamentos e Material Permanente R$ 194.714,79 4490.52.00.00 25000100 Equipamentos e Material Permanente R$ 20.730,84 TOTAL..................................................................................\nR$ 215.445,63\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 17 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.707, de 17 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06706",
+   "short": "Lei 6706/2026",
+   "title": "Lei nº 6.706, de 17 de março de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1792",
+   "first_law": "lei-2026-06706",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-17",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1792/lei_no_6.706.pdf",
+     "sha256": "6cacc3770e1763087e4fb7202becdfe96abb3e0a2e20c3834d39514caceb8adf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.706, DE 17 DE MARÇO DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR NO VALOR DE R$ 2.050.554,47 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 2.050.554,47 (dois milhões, cinquenta mil, quinhentos e cinquenta e quatro reais e quarenta e sete centavos) necessário para reforço da seguinte dotação:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07001 - Secretaria Municipal de Educação 1236100762.329 - Gestão e Funcionamento das Unidades de Ensino Fundamental 4490.52.00.00 15710000 Equipamentos e Material Permanente R$ 2.050.554,47 TOTAL..................................................................................\nR$ 2.050.554,47\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do Governo do Estado de Rondônia, por meio de Termo de Convênio nº 75/2026/PGE-SEDUC, para dar cobertura ao Crédito.\nReceita Receita 2.4.2.2.51.0.1.01.00.00.00.00 Fonte: 15710000 R$ 2.050.554,47\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 17 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.706, de 17 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-06705",
+   "short": "Lei 6705/2026",
+   "title": "Lei nº 6.705, de 17 de março de 2026",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1791",
+   "first_law": "lei-2026-06705",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-17",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2026/1791/lei_no_6.705.pdf",
+     "sha256": "706b31fd25b1350c684c9ce86aeced8818f73adfce39d29304870c55e5eb08a8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.705, DE 17 DE MARÇO DE 2026 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 633.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 633.000,00 (seiscentos e trinta e três mil reais), necessário para reforço das seguintes dotações:\nÓrgão: 21000 - Fundo Municipal de Assistência Social Unidade Orçamentária: 21001 - FUMAS 082200182.190 - Manutenção das Atividades do FUMAS 4490.52.00.00 25000000 Equipamentos e Material Permanente R$ 35.000,00 0824400722.186 - Gestão da Parceria com Entidades não Governamentais 3350.43.00.00 25000000 Subvenções Sociais R$ 362.000,00 0824400722.241 - Gestão da Prestação de Serviços Eventuais 3390.32.00.00 25000000 Material, Bem ou Serv. Para Dist. Gratuita R$ 200.000,00 3390.48.00.00 25000000 Outros Auxílios Financeiros a Pessoas Físicas R$ 36.000,00 TOTAL......................................................................................\nR$ 633.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 17 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.705, de 17 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
