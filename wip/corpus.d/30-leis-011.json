@@ -1,0 +1,1788 @@
+{
+ "country": {
+  "code": "BR-RO-VILHENA",
+  "name": "Vilhena",
+  "slug": "brazil-vilhena-city",
+  "lang": "pt",
+  "tz": "America/Porto_Velho",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Vilhena (SAPL)",
+   "email": "sapl@vilhena.ro.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Vilhena, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.vilhena.ro.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Vilhena, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Vilhena, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.vilhena.ro.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "33 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2025-06466": {
+   "label": "Lei nº 6.466, de 12 de março de 2025",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial no valor de R$ 40.000,00 (quarenta mil reais) no vigente Orçamento-Programa e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-03-12",
+   "published": "2025-03-12",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1538",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06465": {
+   "label": "Lei nº 6.465, de 12 de março de 2025",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial no valor de R$ 18.360,50 (dezoito mil trezentos e sessenta reais e cinquenta centavos) no vigente Orçamento-Programa e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-03-12",
+   "published": "2025-03-12",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1537",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06464": {
+   "label": "Lei nº 6.464, de 12 de março de 2025",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial, por Superávit Financeiro, no valor de R$ 349.551,92 (trezentos quarenta e nove mil quinhentos e cinquenta e um reais e noventa e dois centavos) no vigente Orçamento-Programa e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-03-12",
+   "published": "2025-03-12",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1536",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06463": {
+   "label": "Lei nº 6.463, de 12 de março de 2025",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial, por Superávit Financeiro, no valor de R$ 707.369,59 (setecentos e sete mil trezentos e sessenta e nove reais e cinquenta e nove centavos) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2025-03-12",
+   "published": "2025-03-12",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1535",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06461": {
+   "label": "Lei nº 6.461, de 12 de março de 2025",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial no valor de R$ 9.260.627,00 (nove milhões duzentos e sessenta mil seiscentos e vinte e sete reais) no vigente Orçamento-Programa e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-03-12",
+   "published": "2025-03-12",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1533",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06460": {
+   "label": "Lei nº 6.460, de 12 de março de 2025",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial no valor de R$ 4.690.000,00 (quatro milhões seiscentos e noventa mil reais) no vigente Orçamento-Programa e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-03-12",
+   "published": "2025-03-12",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1532",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06459": {
+   "label": "Lei nº 6.459, de 12 de março de 2025",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por Superávit Financeiro, no valor de R$ 1.764.205,00 (um milhão setecentos e sessenta e quatro mil e duzentos e cinco reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2025-03-12",
+   "published": "2025-03-12",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1531",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06458": {
+   "label": "Lei nº 6.458, de 19 de fevereiro de 2025",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial, por Superávit Financeiro, no valor de R$ 300.000,00 (trezentos mil reais) no vigente Orçamento-Programa e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-02-19",
+   "published": "2025-02-19",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1524",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06457": {
+   "label": "Lei nº 6.457, de 19 de fevereiro de 2025",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial, por Superávit Financeiro, no valor de R$ 58.365,76 (cinquenta e oito mil trezentos e sessenta e cinco reais e setenta e seis centavos) no vigente Orçamento-Programa e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-02-19",
+   "published": "2025-02-19",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1523",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06456": {
+   "label": "Lei nº 6.456, de 19 de fevereiro de 2025",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por Superávit Financeiro, no valor de R$ 120.693,47 (cento e vinte mil seiscentos e noventa e três reais e quarenta e sete centavos) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2025-02-19",
+   "published": "2025-02-19",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1522",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06455": {
+   "label": "Lei nº 6.455, de 19 de fevereiro de 2025",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial, por Superávit Financeiro, no valor de R$ 700.000,00 (setecentos mil reais) no vigente Orçamento-Programa e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-02-19",
+   "published": "2025-02-19",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1521",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06452": {
+   "label": "Lei nº 6.452, de 18 de fevereiro de 2025",
+   "title": "Altera a Lei nº 6.435, de 3 de janeiro de 2025, que estima a Receita e fixa a despesa do Município para o exercício financeiro de 2025.",
+   "kind": "law",
+   "enacted": "2025-02-18",
+   "published": "2025-02-20",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1519",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06451": {
+   "label": "Lei nº 6.451, de 12 de fevereiro de 2025",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por Superávit Financeiro, no valor de R$ 750.188,00 (setecentos e cinquenta mil cento e oitenta e oito reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2025-02-12",
+   "published": "2025-02-12",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1517",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06450": {
+   "label": "Lei nº 6.450, de 12 de fevereiro de 2025",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por Superávit Financeiro, no valor de R$ 2.420.446,81 (dois milhões quatrocentos e vinte mil quatrocentos e quarenta e seis reais e oitenta e um centavos) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2025-02-12",
+   "published": "2025-02-12",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1516",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06449": {
+   "label": "Lei nº 6.449, de 12 de fevereiro de 2025",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar no valor de R$ 4.856.740,33 (quatro milhões oitocentos e cinquenta e seis mil setecentos e quarenta reais e trinta e três centavos) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2025-02-12",
+   "published": "2025-02-12",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1515",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06448": {
+   "label": "Lei nº 6.448, de 12 de fevereiro de 2025",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por Superávit Financeiro, no valor de R$ 2.761.536,14 (dois milhões setecentos e sessenta e um mil quinhentos e trinta e seis reais e quatorze centavos) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2025-02-12",
+   "published": "2025-02-12",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1514",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06447": {
+   "label": "Lei nº 6.447, de 12 de fevereiro de 2025",
+   "title": "Dispõe sobre autorização para o remanejamento no valor de R$ 200.867,16 (duzentos mil oitocentos e sessenta e sete reais e dezesseis centavos) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2025-02-12",
+   "published": "2025-02-12",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1513",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06446": {
+   "label": "Lei nº 6.446, de 12 de fevereiro de 2025",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar no valor de R$ 1.797.196,53 (um milhão setecentos e noventa e sete mil cento e noventa e seis reais e cinquenta e três centavos) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2025-02-12",
+   "published": "2025-02-12",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1512",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06445": {
+   "label": "Lei nº 6.445, de 12 de fevereiro de 2025",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial, por Superávit Financeiro, no valor de R$ 112.500,00 (cento e doze mil e quinhentos reais) no vigente Orçamento-Programa e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-02-12",
+   "published": "2025-02-12",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1511",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06440": {
+   "label": "Lei nº 6.440, de 11 de fevereiro de 2025",
+   "title": "Altera a Lei nº 5.792, de 14 de junho de 2022, que institui o Plano de Carreira, Cargos e Remuneração dos Servidores Públicos da Secretaria Municipal de Saúde e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-02-11",
+   "published": "2025-02-11",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1506",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06438": {
+   "label": "Lei nº 6.438, de 11 de fevereiro de 2025",
+   "title": "Dispõe sobre normas de proteção do meio ambiente artificial e da ordem urbanística e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-02-11",
+   "published": "2025-02-12",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1504",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06444": {
+   "label": "Lei nº 6.444, de 6 de fevereiro de 2025",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por Superávit Financeiro, no valor de R$ 500.000.00 (quinhentos mil reais) no vigente Orçamento-Programa e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-02-06",
+   "published": "2025-02-06",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1510",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06443": {
+   "label": "Lei nº 6.443, de 6 de fevereiro de 2025",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial, por Superávit Financeiro, no valor de R$ 1.500.000,00 (um milhão e quinhentos mil reais) no vigente Orçamento-Programa e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-02-06",
+   "published": "2025-02-06",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1509",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06442": {
+   "label": "Lei nº 6.442, de 6 de fevereiro de 2025",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial no valor de R$ 225.784,13 (duzentos e vinte e cinco mil setecentos e oitenta e quatro reais e treze centavos) no vigente Orçamento-Programa e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-02-06",
+   "published": "2025-02-06",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1508",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-06441": {
+   "label": "Lei nº 6.441, de 6 de fevereiro de 2025",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial, por Superávit Financeiro, no valor de R$ 1.318.480,83 (um milhão trezentos e dezoito mil quatrocentos e oitenta reais e oitenta e três centavos) no vigente Orçamento-Programa e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-02-06",
+   "published": "2025-02-06",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1507",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06432": {
+   "label": "Lei nº 6.432, de 18 de dezembro de 2024",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar no valor de R$460.000,00 no vigente orçamento-programa.",
+   "kind": "law",
+   "enacted": "2024-12-18",
+   "published": "2024-12-18",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1498",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06431": {
+   "label": "Lei nº 6.431, de 18 de dezembro de 2024",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por Excesso de Arrecadação, no valor de R$ 1.500.000,00 (um milhão e quinhentos mil reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2024-12-18",
+   "published": "2024-12-18",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1497",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06430": {
+   "label": "Lei nº 6.430, de 18 de dezembro de 2024",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por Excesso de Arrecadação, no valor de R$ 616.000,00 (seiscentos e dezesseis mil reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2024-12-18",
+   "published": "2024-12-18",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1496",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06429": {
+   "label": "Lei nº 6.429, de 18 de dezembro de 2024",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial, por Excesso de Arrecadação, no valor de R$ 740.730,45 (setecentos e quarenta mil setecentos e trinta reais e quarenta e cinco centavos) no vigente Orçamento-Programa e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-12-18",
+   "published": "2024-12-18",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1495",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06428": {
+   "label": "Lei nº 6.428, de 11 de dezembro de 2024",
+   "title": "Altera a Lei nº 6.191, de 15 de dezembro de 2023, que dispõe sobre as Diretrizes Orçamentárias para o exercício de 2024 e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-12-11",
+   "published": "2024-12-13",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1494",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06427": {
+   "label": "Lei nº 6.427, de 11 de dezembro de 2024",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por Superávit Financeiro, no valor de R$ 33.985,29 (trinta e três mil novecentos e oitenta e cinco reais e vinte e nove centavos) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2024-12-11",
+   "published": "2024-12-11",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1488",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06426": {
+   "label": "Lei nº 6.426, de 11 de dezembro de 2024",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial, por Superávit Financeiro, no valor de R$ 57.493,09 (cinquenta e sete mil quatrocentos e noventa e três reais e nove centavos) no vigente Orçamento-Programa e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-12-11",
+   "published": "2024-12-11",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1489",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2024-06422": {
+   "label": "Lei nº 6.422, de 10 de dezembro de 2024",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial, por Superávit Financeiro, no valor de R$ 3.100.000,00 (três milhões e cem mil reais) no vigente Orçamento-Programa e dá outras providências.",
+   "kind": "law",
+   "enacted": "2024-12-10",
+   "published": "2024-12-10",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1487",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2025-06466",
+   "short": "Lei 6466/2025",
+   "title": "Lei nº 6.466, de 12 de março de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1538",
+   "first_law": "lei-2025-06466",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-03-12",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1538/lei_6.466.pdf",
+     "sha256": "0f03ad75ecfeabdcfb3318ea340303534d673f8c7efbebc6896c90d52398f8ed",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.466, DE 12 DE MARÇO DE 2025 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL NO VALOR DE R$ 40.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA E DÁ OUTROS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Especial na importância de R$ 40.000,00 (quarenta mil reais) necessário para a seguinte dotação:\nÓrgão: 17000 - Fundo Municipal dos Direitos da Criança e do Adolescente Unidade Orçamentária: 17001 - Fundo Municipal dos Direitos da Criança e do Adolescente 0812200032.140 - Manutenção das Atividades do FUMUCRAD 4490.51.00.00 15000000 Obras e Instalações R$ 40.000,00 TOTAL......................................................................................\nR$ 40.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura ao Crédito será utilizado o recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa, de acordo com o artigo 43, § 1º, inciso III, da Lei Federal nº 4.320, de 17 de março de 1964, a seguir discriminada:\nÓrgão: 17000 - Fundo Municipal dos Direitos da Criança e do Adolescente Unidade Orçamentária: 17001 - Fundo Municipal dos Direitos da Criança e do Adolescente 0812200032.140 - Manutenção das Atividades do FUMUCRAD 3390.39.00.00 15000000 Outros Serviços de Terceiros - P. Jurídica R$ 25.000,00 4490.52.00.00 15000000 Equipamentos e Material Permanente R$ 15.000,00 TOTAL......................................................................................\nR$ 40.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Inclui o Elemento de Despesa \"Obras e Instalações\" na Ação \"Manutenção das Atividades do FUMUCRAD\" no Programa \"Apoio Administrativo\" do Fundo Municipal dos Direitos da Criança e do Adolescente e nos Anexos das Leis no 5.662/2021 - Plano Plurianual 2022/2025, no 6.433/2025 - Lei de Diretrizes Orçamentárias e nº 6.434/2025 - Revisão do PPA 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 12 de março de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.466, de 12 de março de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06465",
+   "short": "Lei 6465/2025",
+   "title": "Lei nº 6.465, de 12 de março de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1537",
+   "first_law": "lei-2025-06465",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-03-12",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1537/lei_6.465.pdf",
+     "sha256": "0d4789537e974ca4147296283dbaea65ddaa69ef60e043e70a7f80326d392006",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.465, DE 12 DE MARÇO DE 2025 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL NO VALOR DE R$ 18.360,50 NO VIGENTE ORÇAMENTO-PROGRAMA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Especial na importância de R$ 18.360,50 (dezoito mil, trezentos e sessenta reais e cinquenta centavos), necessário para a seguinte dotação:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030200712.225 - Manutenção do Programa Melhor em Casa 4490.52.00.00 25000200 Equipamentos e Material Permanente R$ 18.360,50 TOTAL..................................................................................\nR$ 18.360,50\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura ao Crédito será utilizado o recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa, de acordo com o artigo 43, § 1º, inciso III, da Lei Federal nº 4.320, de 17 de março de 1964, a seguir discriminada:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030200712.225 - Manutenção do Programa Melhor em Casa 3390.30.00.00 25000200 Material de Consumo R$ 18.360,50 TOTAL..................................................................................\nR$ 18.360,50\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Inclui o Elemento de Despesa \"Equipamentos e Material Permanente\" na Ação \"Manutenção do Programa Melhor em Casa\" no Programa \"Fazendo Saúde com Qualidade\" da Secretaria Municipal de Saúde e nos Anexos das Leis no 5.662/2021 - Plano Plurianual 2022/2025, no 6.433/2025 - Lei de Diretrizes Orçamentárias e nº 6.434/2025 - Revisão do PPA 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 12 de março de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.465, de 12 de março de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06464",
+   "short": "Lei 6464/2025",
+   "title": "Lei nº 6.464, de 12 de março de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1536",
+   "first_law": "lei-2025-06464",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-03-12",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1536/lei_6.464.pdf",
+     "sha256": "fd36aa76e17618dd24d31778c28b7f98f951e81362a59e8c7be62dc7bf65a335",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.464, DE 12 DE MARÇO DE 2025 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 349.551,92 NO VIGENTE ORÇAMENTO-PROGRAMA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Especial na importância de R$ 349.551,92 (trezentos e quarenta e nove mil, quinhentos e cinquenta e um reais e noventa e dois centavos), necessário para a seguinte dotação:\nÓrgão: 20000 - Fundação Cultural de Vilhena Unidade Orçamentária: 20001 - Fundação Cultural de Vilhena 1339200342.143 - Manutenção das Atividades Culturais 3390.93.00.00 27150000 Indenizações e Restituições R$ 109.136,62 3390.93.00.00 27160000 Indenizações e Restituições R$ 156.210,82 3390.93.00.00 27010300 Indenizações e Restituições R$ 84.204,48 TOTAL..................................................................................\nR$ 349.551,92\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Inclui o Elemento de Despesa \"Indenizações e Restituições\" na Ação \"Manutenção das Atividades Culturais\" no Programa \"Cultura para Todos\" da Fundação Cultural de Vilhena e nos Anexos das Leis no 5.662/2021 - Plano Plurianual 2022/2025, no 6.433/2025 - Lei de Diretrizes Orçamentárias e nº 6.434/2025 - Revisão do PPA 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 12 de março de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.464, de 12 de março de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06463",
+   "short": "Lei 6463/2025",
+   "title": "Lei nº 6.463, de 12 de março de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1535",
+   "first_law": "lei-2025-06463",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-03-12",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1535/lei_6.463.pdf",
+     "sha256": "8238d45a70dd62a6ab1ab17f8a48ab10d7f7e77d65099017f7ad20af78156866",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.463, DE 12 DE MARÇO DE 2025 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 707.369,59 NO VIGENTE ORÇAMENTO-PROGRAMA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Especial na importância de R$ 707.369,59 (setecentos e sete mil, trezentos e sessenta e nove reais e cinquenta e nove centavos), necessário para a seguinte dotação:\nÓrgão: 20000 - Fundação Cultural de Vilhena Unidade Orçamentária: 20001 - Fundação Cultural de Vilhena 1339200341.184 - Ação Emergencial Destinada ao Setor Cultural - Lei Aldir Blanc 3350.43.00.00 27190000 Subvenções Sociais R$ 165.913,05 3360.45.00.00 27190000 Subvenções Econômicas R$ 331.826,10 3390.31.00.00 27190000 Premiações Culturais, Artíst., Cient., Desp. e Outras R$ 165.913,05 3390.93.00.00 27190000 Indenizações e Restituições R$ 43.717,39 TOTAL..................................................................................\nR$ 707.369,59\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Inclui a Ação \"Ação Emergencial Destinada ao Setor Cultural - Lei Aldir Blanc\" no Programa \"Cultura para Todos\" da Fundação Cultural de Vilhena e nos Anexos das Leis no 5.662/2021 - Plano Plurianual 2022/2025, n o 6.433/2025 - Lei de Diretrizes Orçamentárias e nº 6.434/2025 - Revisão do PPA 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 12 de março de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.463, de 12 de março de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06461",
+   "short": "Lei 6461/2025",
+   "title": "Lei nº 6.461, de 12 de março de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1533",
+   "first_law": "lei-2025-06461",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-03-12",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1533/lei_6.461.pdf",
+     "sha256": "216de6cdd5ad8150e7adcf9443f7c998508e9c6a60af966c65df1da0e4109bb7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.461, DE 12 DE MARÇO DE 2025 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL NO VALOR DE R$ 9.260.627,00 NO VIGENTE ORÇAMENTO-PROGRAMA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Especial na importância de R$ 9.260.627,00 (nove milhões, duzentos e sessenta mil e seiscentos e vinte e sete reais), necessário para as seguintes dotações:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030200711.180 - Construção de Unidade de Atenção Especializada em Saúde 4490.51.00.00 16010060 Obras e Instalações R$ 3.087.308,00 1030100711.224 - Construção de Unidade Básica de Saúde 4490.51.00.00 16010010 Obras e Instalações R$ 6.173.319,00 TOTAL..................................................................................\nR$ 9.260.627,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do Governo Federal, por meio da Portaria GM/MS nº 4.724, de 3 de julho de 2024 e Portaria GM/MS nº 3.721, de 06 de maio de 2024, para dar cobertura ao Crédito.\nReceita Receita 2.4.1.1.51.2.1.00.00.00.00.00 Fonte: 16010060 R$ 3.087.308,00 Receita 2.4.1.1.51.1.1.00.00.00.00.00 Fonte: 16010010 R$ 6.173.319,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Inclui as Ações \"Construção de Unidade de Atenção Especializada em Saúde\" e \"Construção de Unidade Básica de Saúde\" no Programa \"Fazendo Saúde com Qualidade\" da Secretaria Municipal de Saúde e nos Anexos das Leis no 5.662/2021 - Plano Plurianual 2022/2025, no 6.433/2025 - Lei de Diretrizes Orçamentárias e nº 6.434/2025 - Revisão do PPA 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 12 de março de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.461, de 12 de março de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06460",
+   "short": "Lei 6460/2025",
+   "title": "Lei nº 6.460, de 12 de março de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1532",
+   "first_law": "lei-2025-06460",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-03-12",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1532/lei_6.460.pdf",
+     "sha256": "7907f7a0bbc9b1ba7e463504fb9e51b6ba0ecb4789d66433a24f5cd6c602bb33",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.460, DE 12 DE MARÇO DE 2025 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL NO VALOR DE R$ 4.690.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Especial na importância de R$ 4.690.000,00 (quatro milhões e seiscentos e noventa mil reais), necessário para a seguinte dotação:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030200711.218 - No Sus com Especialista 3390.34.00.00 16000030 Outras Despesas de Pessoal Decorrentes de Contratos de Terceirização R$ 4.690.000,00 TOTAL..................................................................................\nR$ 4.690.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do Governo Federal, por meio da Portaria GM/MS nº 3.492, de 08 de abril de 2024, e Resolução nº 568 \"AD REFERENDUM\"/2024/SESAU-CIB, de 21 de novembro de 2024, para dar cobertura ao Crédito.\nReceita Receita 1.7.1.3.50.2.1.02.00.00.00.00 Fonte: 16000030 R$ 4.690.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Inclui a Ação \"No Sus com Especialista\" no Programa \"Fazendo Saúde com Qualidade\" da Secretaria Municipal de Saúde e nos Anexos das Leis no 5.662/2021 - Plano Plurianual 2022/2025, no 6.433/2025 - Lei de Diretrizes Orçamentárias e nº 6.434/2025 - Revisão do PPA 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 12 de março de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.460, de 12 de março de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06459",
+   "short": "Lei 6459/2025",
+   "title": "Lei nº 6.459, de 12 de março de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1531",
+   "first_law": "lei-2025-06459",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-03-12",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1531/lei_6.459.pdf",
+     "sha256": "f611f43f6e27898c4ee27ffe638485ac600cca5acba6d09e7005f5e7f15a8b79",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.459, DE 12 DE MARÇO DE 2025 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 1.764.205,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 1.764.205,00 (um milhão, setecentos e sessenta e quatro mil e duzentos e cinco reais), necessário para reforço das seguintes dotações:\nÓrgão: 21000 - Fundo Municipal de Assistência Social Unidade Orçamentária: 21001 - FUMAS 0812200032.190 - Manutenção das Atividades do FUMAS 3390.14.00.00 25000000 Diárias - P. Civil R$ 10.000,00 3390.30.00.00 25000000 Material de Consumo R$ 70.000,00 3390.32.00.00 25000000 Material, Bem ou Serv. para Dist. Gratuíta R$ 60.000,00 3390.33.00.00 25000000 Passagens e Despesas com locomoção R$ 30.000,00 3390.39.00.00 25000000 Ouros Serviços de Terceiros - P. Jurídica R$ 80.000,00 3390.47.00.00 25000000 Obrigações Tributária e Contributivas R$ 20.000,00 4490.52.00.00 25000000 Equipamentos e Material Permanente R$ 40.000,00 0812200722.188 - Gestão Descentralizada do Programa Bolsa Família e do Cadastro Único-IGD-PBF 3390.14.00.00 26600090 Diárias - P. Civil R$ 5.000,00 3390.30.00.00 26600090 Material de Consumo R$ 68.334,00 3390.33.00.00 26600090 Passagens e Despesas com locomoção R$ 15.000,00 3390.39.00.00 26600090 Outros Serviços de Terceiros - P. Jurídica R$ 60.000,00 4490.52.00.00 26600090 Equipamentos e Material Permanente R$ 20.000,00 0812200722.189 - Gestão Descentralizada do Sistema Único de Assistência Social-IGD-SUAS 3390.30.00.00 26600080 Material de Consumo R$ 314,00 0824400722.241 - Gestão da Prestação dos Serviços Eventuais 3390.32.00.00 25000000 Material, Bem ou Serv. para Distribuição Gratuita R$ 200.000,00 3390.32.00.00 26610000 Material, Bem ou Serv. para Distribuição Gratuita R$ 19.281,00 0824400722.304 - Programa de Fort. Emergencial do Atend. do Cad. Único do Sistema Único de Assistência Social-PROCAD-SUAS 3390.30.00.00 26600050 Material de Consumo R$ 4.920,00 0824500722.232 - Gestão da Primeira Infância do SUAS 3390.30.00.00 26600050 Material de Consumo R$ 32.000,00 3390.30.00.00 26610000 Material de Consumo R$ 5.070,00 3390.33.00.00 26600050 Passagens e Despesas com locomoção R$ 6.000,00 3390.39.00.00 26600050 Ouros Serviços de Terceiros - P. Jurídica R$ 21.740,00 3390.39.00.00 26610000 Ouros Serviços de Terceiros - P. Jurídica R$ 6.000,00 0824500722.277 - Gestão da Proteção Social Básica 3390.14.00.00 25000000 Diárias - P. Civil R$ 10.000,00 3390.14.00.00 26600070 Diárias - P. Civil R$ 3.000,00 3390.30.00.00 25000000 Material de Consumo R$ 70.000,00 3390.30.00.00 26600070 Material de Consumo R$ 80.000,00 3390.30.00.00 26610000 Material de Consumo R$ 60.684,00 3390.30.00.00 26600050 Material de Consumo R$ 729,00 3390.32.00.00 25000000 Material, Bem ou Serv. para Dist. Gratuíta R$ 20.000,00 3390.33.00.00 3390.33.00.00 26600070 Passagens e Despesas com locomoção 25000000 Passagens e Despesas com locomoção R$ R$ 10.000,00 10.000,00 3390.39.00.00 26600070 Outros Serviços de Terceiros - P. Jurídica R$ 37.500,00 3390.39.00.00 26610000 Outros Serviços de Terceiros - P. Jurídica R$ 34.727,00 3390.39.00.00 25000000 Outros Serviços de Terceiros - P. Jurídica R$ 70.000,00 4490.52.00.00 25000000 Equipamentos e Material Permanente R$ 40.000,00 0824500722.278 - Gestão da Proteção Social Especial 3390.14.00.00 26600060 Diárias - P. Civil R$ 15.000,00 3390.30.00.00 26600060 Material de Consumo R$ 100.000,00 3390.30.00.00 26610000 Material de Consumo R$ 100.000,00 3390.30.00.00 25000000 Material de Consumo R$ 60.000,00 3390.32.00.00 26610000 Material, Bem ou Serv. para Dist. Gratuíta R$ 12.000,00 3390.32.00.00 25000000 Material, Bem ou Serv. para Dist. Gratuíta R$ 20.000,00 3390.33.00.00 26600060 Passagens e Despesas com locomoção R$ 20.000,00 3390.33.00.00 26610000 Passagens e Despesas com locomoção R$ 10.000,00 3390.39.00.00 26600060 Outros Serviços de Terceiros - P. Jurídica R$ 52.897,00 3390.39.00.00 26610000 Outros Serviços de Terceiros - P. Jurídica R$ 63.161,00 3390.39.00.00 25000000 Outros Serviços de Terceiros - P. Jurídica R$ 50.000,00 4490.52.00.00 26610000 Equipamentos e Material Permanente R$ 848,00 4490.52.00.00 25000000 Equipamentos e Material Permanente R$ 40.000,00 TOTAL......................................................................................\nR$ 1.764.205,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 12 de março de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.459, de 12 de março de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06458",
+   "short": "Lei 6458/2025",
+   "title": "Lei nº 6.458, de 19 de fevereiro de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1524",
+   "first_law": "lei-2025-06458",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-19",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1524/lei_6.458.pdf",
+     "sha256": "205ce984b110d602530571a410c625509962c6ef886c330d66f22683394ce29c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.458, DE 19 DE FEVEREIRO DE 2025 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 300.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Especial na importância de R$ 300.000,00 (trezentos mil reais), necessário para a seguinte dotação:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1012200712.111 - Manutenção das Atividades da Saúde 3190.96.00.00 25000200 Ressarcimento de Despesa de Pessoal Requisitado R$ 300.000,00 TOTAL..................................................................................\nR$ 300.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Inclui o Elemento de Despesa \"Ressarcimento de Despesa de Pessoal Requisitado\" na Ação \"Manutenção das Atividades da Saúde\" no Programa \"Fazendo Saúde com Qualidade\" da Secretaria Municipal de Saúde e nos Anexos das Leis no 5.662/2021 - Plano Plurianual 2022/2025, no 6.433/2025 - Lei de Diretrizes Orçamentárias e nº 6.434/2025 - Revisão do PPA 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 19 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.458, de 19 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06457",
+   "short": "Lei 6457/2025",
+   "title": "Lei nº 6.457, de 19 de fevereiro de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1523",
+   "first_law": "lei-2025-06457",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-19",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1523/lei_6.457.pdf",
+     "sha256": "13c3cc21bcfaf789eded3f4031a0b9c396313d5651816ec9d1ef4bcb2f4dc54e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.457, DE 19 DE FEVEREIRO DE 2025 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 58.365,76 NO VIGENTE ORÇAMENTO-PROGRAMA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Especial na importância de R$ 58.365,76 (cinquenta e oito mil, trezentos e sessenta e cinco reais e setenta e seis centavos), necessário para a seguinte dotação:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07005 - Setor de Convênios e Recursos Próprios 1236100732.021 - Manutenção do Transporte Escolar - Outros Recursos 3390.30.00.00 25530000 Material de Consumo R$ 7.468,73 3390.30.00.00 25500000 Material de Consumo R$ 50.897,03 TOTAL..................................................................................\nR$ 58.365,76\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Inclui o elemento de despesa \"Material de Consumo\" na ação \"Manutenção do Transporte Escolar - Outros Recursos\" no Programa \"Educação de Qualidade para Todos\" da Secretaria Municipal de Educação e nos Anexos das Leis no 5.662/2021 - Plano Plurianual 2022/2025, no 6.433/2025 - Lei de Diretrizes Orçamentárias e nº 6.434/2025 - Revisão do PPA 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 19 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.457, de 19 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06456",
+   "short": "Lei 6456/2025",
+   "title": "Lei nº 6.456, de 19 de fevereiro de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1522",
+   "first_law": "lei-2025-06456",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-19",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1522/lei_6.456.pdf",
+     "sha256": "da48740773c33a9d44c1546229f4bbcea0722b4adf1fe56a2c64624e93158dc2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.456, DE 19 DE FEVEREIRO DE 2025 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 120.693,47 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 120.693,47 (cento e vinte mil, seiscentos e noventa e três reais e quarenta e sete centavos), necessário para reforço da seguinte dotação:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07005 - Setor de Convênios e Recursos Próprios 1236100732.014 - Aquisição de Gêneros Alimentícios para a Merenda Escolar 3390.30.00.00 25520000 Material de Consumo R$ 120.693,47 TOTAL..................................................................................\nR$ 120.693,47\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 19 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.456, de 19 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06455",
+   "short": "Lei 6455/2025",
+   "title": "Lei nº 6.455, de 19 de fevereiro de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1521",
+   "first_law": "lei-2025-06455",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-19",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1521/lei_6.455.pdf",
+     "sha256": "11c5f3b4fad5587b7eed2a9d54e5c85626df3b58415c599d80f5a6cc21c93285",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.455, DE 19 DE FEVEREIRO DE 2025 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 700.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Especial na importância de R$ 700.000,00 (setecentos mil reais), necessário para a seguinte dotação:\nÓrgão: 21000 - Fundo Municipal de Assistência Social Unidade Orçamentária: 21001- Fundo Municipal de Assistência Social 0824400721.223 - Execução de Emendas Parlamentares 4450.43.00.00 27060100 Subvenções Sociais R$ 500.000,00 4490.52.00.00 27060100 Equipamentos e Material Permanente R$ 200.000,00 TOTAL......................................................................................\nR$ 700.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Inclui a ação \"Execução de Emendas Parlamentares\" no Programa \"Assistência e Desenvolvimento Social\" do Fundo Municipal de Assistência Social e nos Anexos das Leis no 5.662/2021 - Plano Plurianual 2022/2025, n o 6.433/2025 - Lei de Diretrizes Orçamentárias e nº 6.434/2025 - Revisão do PPA 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 19 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.455, de 19 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06452",
+   "short": "Lei 6452/2025",
+   "title": "Lei nº 6.452, de 18 de fevereiro de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1519",
+   "first_law": "lei-2025-06452",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-20",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1519/lei_6.452_-_2025_altera_a_lei_no_6.435_de_3_janeiro_de_2025_que_estima_a_receita_e_fixa_a_despesa_do_municipio_para_o_exercicio_financeiro_de_2025.pdf",
+     "sha256": "410b342de062f1bf5849c7af44a9524725e1af0e1b6ba096faad25d887aaba41",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 6.452, DE 18 DE FEVEREIRO DE 2025 ALTERA A LEI Nº 6.435, DE 3 DE JANEIRO DE 2025, QUE ESTIMA A RECEITA E FIXA A DESPESA DO MUNICÍPIO PARA O EXERCÍCIO FINANCEIRO DE 2025.\n.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a seguinte LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica alterada a Lei nº 6435, de 3 de janeiro de 2025, que estima a receita e fixa a despesa do Município para o exercício financeiro de 2025, que passa a vigorar com as seguintes alterações:\n\"Art. 14............................................................................................................................................................\n§ 1º As emendas parlamentares, após eventual sanção, passam a integrar a Lei Orçamentária Anual.\n§ 2º O Chefe do Poder Executivo fica autorizado a reduzir o valor destinado à execução das emendas individuais de iniciativa parlamentar em até 0,35% (trinta e cinco centésimos por cento) do valor da receita corrente líquida do exercício de 2023.\n§ 3º Para os fins previstos no § 2º deste artigo, a redução será aplicada de forma proporcional e igualitária sobre o valor total de todas as emendas individuais de iniciativa parlamentar.\n§ 4º As adequações orçamentárias necessárias para cumprir o disposto no § 2º deste artigo serão realizadas por meio de Decreto expedido pelo Chefe do Poder Executivo, não se computando no percentual previsto no art. 7º desta Lei \" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal Vilhena, 18 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.452, de 18 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06451",
+   "short": "Lei 6451/2025",
+   "title": "Lei nº 6.451, de 12 de fevereiro de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1517",
+   "first_law": "lei-2025-06451",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-12",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1517/lei_6.451.pdf",
+     "sha256": "10a71b6b63a3917ed689ff0bf7579dd72be700f3e9a4a5d7f3483996e98ed331",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.451, DE 12 DE FEVEREIRO DE 2025 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 750.188,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 750.188,00 (setecentos e cinquenta mil e cento e oitenta e oito reais), necessário para reforço da seguinte dotação:\nÓrgão: 17000 - Fundo Municipal dos Direitos da Criança e do Adolescente Unidade Orçamentária: 17001 - Fundo Municipal dos Direitos da Criança e do Adolescente 0824300572.054 - Firmar Parcerias com Entidades não Governamentais 3350.43.00.00 25000000 Subvenções Sociais R$ 750.188,00 TOTAL..................................................................................\nR$ 750.188,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 12 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.451, de 12 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06450",
+   "short": "Lei 6450/2025",
+   "title": "Lei nº 6.450, de 12 de fevereiro de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1516",
+   "first_law": "lei-2025-06450",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-12",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1516/lei_6.450.pdf",
+     "sha256": "a844151891d988e28e475aa9ca84ffe5e262f2f9002b0fa59ce22bd9e5bbfc13",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.450, DE 12 DE FEVEREIRO DE 2025 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 2.420.446,81 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 2.420.446,81 (dois milhões, quatrocentos e vinte mil, quatrocentos e quarenta e seis reais e oitenta e um centavos), necessário para reforço das seguintes dotações:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07003 - Setor de Ensino Fundamental 1236100731.157 - Ampliações, Instalações, Reformas e Outras Melhorias em Escolas de Ensino Fundamental 4490.51.00.00 25000100 Obras e Instalações R$ 220.446,81 Unidade Orçamentária: 07005 - Setor de Convênios e Recursos Próprios 1236100731.222 - Construções, Ampliações, Reformas e Outras Melhorias em Escolas de Ens.\nFundamental 4490.51.00.00 25710000 Obras e Instalações R$ 2.200.000,00 TOTAL..................................................................................\nR$ 2.420.446,81\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 12 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.450, de 12 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06449",
+   "short": "Lei 6449/2025",
+   "title": "Lei nº 6.449, de 12 de fevereiro de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1515",
+   "first_law": "lei-2025-06449",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-12",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1515/lei_6.449.pdf",
+     "sha256": "eeaeece20e06b96a628e1903efa43b2d5253a573451e354489878b5cafb52755",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.449, DE 12 DE FEVEREIRO DE 2025 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR NO VALOR DE R$ 4.856.740,33 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 4.856.740,33 (quatro milhões, oitocentos e cinquenta e seis mil, setecentos e quarenta reais e trinta e três centavos), necessário para reforço da seguinte dotação:\nÓrgão: 09000 - Secretaria Municipal de Obras e Serviços Públicos Unidade Orçamentária: 09001 - Secretaria Municipal de Obras e Serviços Públicos 1545100492.261 - Realização de Obras e Serviços de Infraestrutura 4490.51.00.00 17000000 Obras e Instalações R$ 4.856.740,33 TOTAL......................................................................................\nR$ 4.856.740,33\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do Governo Federal por intermédio do Ministério das Cidades através do Contrato de Repasse nº 947778/2023/MCIDADES/CAIXA, para dar cobertura ao Crédito.\nReceita Receita 2.4.1.4.99.0.1.00.00.00.00.00 Fonte: 17000000 R$ 4.856.740,33\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 12 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.449, de 12 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06448",
+   "short": "Lei 6448/2025",
+   "title": "Lei nº 6.448, de 12 de fevereiro de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1514",
+   "first_law": "lei-2025-06448",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-12",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1514/lei_6.448.pdf",
+     "sha256": "cedc248e78df3a8d69a6d0039e32b75989718830851d55510d4936300596b271",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.448, DE 12 DE FEVEREIRO DE 2025 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 2.761.536,14 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 2.761.536,14 (dois milhões, setecentos e sessenta e um mil, quinhentos e trinta e seis reais e quatorze centavos), necessário para reforço da seguinte dotação:\nÓrgão: 09000 - Secretaria Municipal de Obras e Serviços Públicos Unidade Orçamentária: 09001 - Secretaria Municipal de Obras e Serviços Públicos 1545100492.261 - Realização de Obras e Serviços de Infraestrutura 4490.51.00.00 27010000 Obras e Instalações R$ 2.761.536,14 TOTAL......................................................................................\nR$ 2.761,536,14\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 12 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.448, de 12 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06447",
+   "short": "Lei 6447/2025",
+   "title": "Lei nº 6.447, de 12 de fevereiro de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1513",
+   "first_law": "lei-2025-06447",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-12",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1513/lei_6.447.pdf",
+     "sha256": "a64ac3ce4bd3e026300fc43c8efcb63882054212bcf45fba27592453cd751295",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.447, DE 12 DE FEVEREIRO DE 2025 DISPÕE SOBRE AUTORIZAÇÃO PARA REMANEJAMENTO NO VALOR DE R$ 200.867,16 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Autoriza o Poder Executivo a Remanejar, no vigente Orçamento-Programa, a importância de R$ 200.867,16 (duzentos mil, oitocentos e sessenta e sete reais e dezesseis centavos), a seguir discriminada:\nÓrgão: 09000 - Secretaria Municipal de Obras e Serviços Públicos Unidade Orçamentária: 09001 - Secretaria Municipal de Obras e Serviços Públicos 1545100492.261 - Realização de Obras e Serviços de Infraestrutura 4490.52.00.00 15000000 Equipamentos e Material Permanente R$ 200.867,16 TOTAL......................................................................................\nR$ 200.867,16\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura ao Remanejamento previsto no artigo 1o será utilizado o recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa a seguir discriminada:\nÓrgão: 99000 - Reserva de Contingência Unidade Orçamentária: 99099 - Reserva de Contingência 9999999999.999 - Reserva de Contingência 9999.99.00.00 15000000 Reserva de Contingência R$ 200.867,16 TOTAL..................................................................................\nR$ 200.867,16\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 12 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.447, de 12 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06446",
+   "short": "Lei 6446/2025",
+   "title": "Lei nº 6.446, de 12 de fevereiro de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1512",
+   "first_law": "lei-2025-06446",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-12",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1512/lei_6.446.pdf",
+     "sha256": "967e15443025c2ada2ffd72e6c7d9369cab6ebfb9bd0ed0dd2b7a4f9809101d4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.446, DE 12 DE FEVEREIRO DE 2025 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR NO VALOR DE R$ 1.797.196,53 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 1.797.196,53 (um milhão, setecentos e noventa e sete mil, cento e noventa e seis reais e cinquenta e três centavos), necessário para reforço da seguinte dotação:\nÓrgão: 09000 - Secretaria Municipal de Obras e Serviços Públicos Unidade Orçamentária: 09001 - Secretaria Municipal de Obras e Serviços Públicos 1545100492.261 - Realização de Obras e Serviços de Infraestrutura 4490.52.00.00 17010000 Equipamentos e Material Permanente R$ 1.797.196,53 TOTAL......................................................................................\nR$ 1.797.196,53\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do Governo do Estado de Rondônia, por meio do Termo de Convênio nº 690/2024/PGE-DERADM, para dar cobertura ao Crédito.\nReceita Receita 2.4.2.2.99.0.1.00.00.00.00.00 Fonte: 17010000 R$ 1.797.196,53\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 12 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.446, de 12 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06445",
+   "short": "Lei 6445/2025",
+   "title": "Lei nº 6.445, de 12 de fevereiro de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1511",
+   "first_law": "lei-2025-06445",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-12",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1511/lei_6.445.pdf",
+     "sha256": "51a4efc076c5747154b636f6b4470ae61dd72638312b06ab36da58911aef2c73",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.445, DE 12 DE FEVEREIRO DE 2025 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 112.500,00 NO VIGENTE ORÇAMENTO-PROGRAMA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Especial na importância de R$ 112.500,00 (cento e doze mil e quinhentos reais), necessário para a seguinte dotação:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030100712.113 - Manutenção das Atividades da Saúde Básica 3390.34.00.00 26000010 Outras Despesas de Pessoal Decorrentes de Contratos de Terceirização R$ 112.500,00 TOTAL..................................................................................\nR$ 112.500,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Inclui o Elemento de Despesa \"Outras Despesas de Pessoal Decorrentes de Contratos de Terceirização\" na Ação \"Manutenção das Atividades da Saúde Básica\" no Programa \"Fazendo Saúde com Qualidade\" da Secretaria Municipal de Saúde e nos Anexos das Leis no 5.662/2021 - Plano Plurianual 2022/2025, n o 6.433/2025 - Lei de Diretrizes Orçamentárias e nº 6.434/2025 - Revisão do PPA 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 12 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.445, de 12 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06440",
+   "short": "Lei 6440/2025",
+   "title": "Lei nº 6.440, de 11 de fevereiro de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1506",
+   "first_law": "lei-2025-06440",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-11",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1506/lei_6.440_2025_-_altera_a_lei_no_5.792_de_14_de_julho_de_2022._que_institui_o_plano_de_carreira_cargos_e_remunarecao_dos_servidores.pdf",
+     "sha256": "dd1cabc79bf8bb723f6db005b5ef2348c5fbbb003e851ff1929fc7a0b71c3ab8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.440, DE 11 DE FEVEREIRO DE 2025 ALTERA A LEI Nº 5.792, DE 14 DE JUNHO DE 2022, QUE INSTITUI O PLANO DE CARREIRA, CARGOS E REMUNERAÇÃO DOS SERVIDORES PÚBLICOS DA SECRETARIA MUNICIPAL DE SAÚDE E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a seguinte L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica alterada a Lei nº 5.792, de 14 de junho de 2022, que institui o Plano de Carreira, Cargos e Remuneração dos Servidores Públicos da Secretaria Municipal de Saúde e dá outras providências, que passa a vigorar com as seguintes alterações:\n\"Art. 41.....................................................................................................\n§ 5º Para fins do recebimento do adicional de periculosidade relacionado ao uso de motocicleta, considera-se habitualidade o exercício da atividade em situação de risco ou perigo de, no mínimo, 1 (uma) vez por semana e 5 (cinco) vezes por mês.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal Vilhena, 11 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.440, de 11 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06438",
+   "short": "Lei 6438/2025",
+   "title": "Lei nº 6.438, de 11 de fevereiro de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1504",
+   "first_law": "lei-2025-06438",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-12",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1504/lei_6.438_2025_dispoe_sobre_as_normas_de_protecao_ao_meio_ambiente_artificial_e_da_ordem_urbanistica_e_da_outras_providencias.pdf",
+     "sha256": "9bcdb70d9ad2281c14c6a77de556b7440bbc840ab859a4595f6cc09c8c02dc6d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.438, DE 11 DE FEVEREIRO DE 2025.\nDISPÕE SOBRE AS NORMAS DE PROTEÇÃO AO MEIO AMBIENTE ARTIFICIAL E DA ORDEM URBANÍSTICA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a seguinte L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam estabelecidas as normas de proteção do meio ambiente artificial e à ordem urbanística local e as regras para a regularização e a retirada de fiação e equipamentos inutilizados, em desuso ou com suporte precário e/ou instalação inadequada nos postes localizados em vias públicas do Município de Vilhena.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A concessão, permissão ou autorização do serviço público de distribuição de energia elétrica e a prestação de serviços de telecomunicações, inclusive mediante compartilhamento da infraestrutura, não isenta os fornecedores que atuam no segmento da observância às normas técnicas de que regulam a instalação de fios ou fios drop, cabos metálicos, coaxiais e fibras ópticas, equipamentos, caixas ou acessórios congêneres em logradouros públicos.\n§1º Todos os prestadores de serviços que, no exercício de suas atividades econômicas, se utilizam da estrutura de postes instalados em logradouros públicos devem observar estritamente aquilo que disciplina o Código de Posturas do Município, as normas técnicas vigentes às exigências normativas pertinentes às edificações, às torres, às antenas e à instalação de linhas físicas em espaços públicos.\n§2º A utilização dos espaços públicos obriga o respeito às normas técnicas, em especial à observância dos afastamentos mínimos de segurança das instalações com relação ao solo, em relação aos condutores energizados da rede de energia elétrica e também em relação às instalações de iluminação pública, visando a não interferência e a segurança dos usuários dos logradouros públicos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Em um prazo de até 60 (sessenta) dias após a promulgação desta Lei, sem qualquer ônus para o Município de Vilhena, a pessoa jurídica detentora da infraestrutura de postes, deverá realizar o alinhamento e a correta fixação ou remoção de equipamentos, caixas, acessórios, fios ou fios drop, cabos metálicos, coaxiais, fibras ópticas e demais instalações de mesma natureza que se encontrem inservíveis, inutilizados, em desuso, instalados de forma inadequada ou que estejam oferecendo qualquer tipo de risco à segurança das pessoas e do trânsito.\n§1º A distribuidora do serviço de energia elétrica deverá notificar todas as empresas com quem compartilha a sua infraestrutura de postes como suporte de cabeamentos e outros equipamentos para que cumpram o disposto no caput deste artigo.\n§2º A adequação ou a remoção dos dispositivos mencionados no caput deste artigo é indispensável para se garantir a segurança dos usuários dos logradouros públicos, a adequação da infraestrutura aérea no perímetro urbano, o pleno desenvolvimento das funções da cidade, a qualidade paisagística e a preservação do meio ambiente artificial.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Em um prazo de até 60 (sessenta) dias após a publicação desta Lei, todas as fiações e equipamentos instalados nos postes utilizados pela distribuidora do serviço público de energia elétrica deverão ter identificação legível, por meio de plaqueta de material não metálico e resistente a intempéries, em que conste a descrição do cabo ou identificação do equipamento, o nome da empresa responsável e o seu contato de emergência.\n§1º A plaqueta de identificação citada no caput deste artigo deverá ser fixada nos cabos a uma distância entre 20 cm (vinte) a 50 cm (cinquenta centímetros) do ponto de sua fixação em todos os vãos por onde passar.\n§2º Quando o desenvolvimento tecnológico permitir o compartilhamento de infraestrutura entre diferentes empresas, a identificação dos equipamentos a que se refere este artigo deverá conter a indicação dos dados de todas elas.\n§3º Encerrado o prazo disposto o caput deste artigo, quando notificada, a pessoa jurídica responsável pelo serviço de distribuição de energia elétrica deverá remover de seus postes as fiações e equipamentos não identificados conforme as regras estabelecidas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As distâncias mínimas entre o cabeamento aéreo e o nível acabado da via pública, nas condições mais desfavoráveis, deverão ser as seguintes:\nI - sobre ruas e vias exclusivas a pedestres: 3 m (três metros);\nII - sobre entradas de edificações e demais locais de uso restrito a veículos: 4,5 m (quatro metros e cinco decímetros);\nIII - sobre pistas de rolamento e cruzamentos de ruas e avenidas: 5m (cinco metros); e\nIV - sobre pistas de rolamento de rodovias: 7m (sete metros).\nParágrafo único. Nos casos em que a altura do ponto de fixação não atenda às necessidades e não houver a viabilidade técnica de substituição dos postes preexistentes ao advento da presente Lei, deverão ser adotadas instalações alternativas, como caixas de passagem subterrâneas, a fim de atender às condições urbanísticas-ambientais e de segurança da via.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Apenas serão permitidos cruzamentos aéreos de fios e cabos de qualquer natureza em entroncamentos e travessias de vias públicas quando a fiação estiver disposta em sentido ortogonal em relação à direção da via que está sendo cruzada, atendendo-se, ainda, aos limites mínimos de altura previstos em normas técnicas pertinentes e no art. 5º desta Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Todas as redes e equipamentos de telecomunicações instalados em vias públicas do Município de Vilhena deverão possuir proteção e aterramentos adequados, conforme previsto em normas técnicas.\n§1º Nas ruas arborizadas ou com edificações, os fios e cabos condutores de energia elétrica, de telecomunicações ou outros que se utilizem dos postes da distribuidora do serviço de energia elétrica deverão ser adequadamente isolados e mantidos a uma distância segura das árvores e edificações, conforme especificações técnicas.\n§2º Os fios e cabos de descida dos aterramentos deverão ser protegidos por meio de eletrodutos de material não condutor de energia elétrica e resistentes a impactos, de forma a impedir choques elétricos de contato e danos a terceiros.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º A utilização dos postes instalados nas vias públicas do Município de Vilhena deve ser feita de forma ordenada e uniforme, preservando-se os aspectos estéticos do meio ambiente artificial, vedada a ocorrência e manutenção de fiação e outros equipamentos com aspecto de desorganização (emaranhado), de adequação de firmeza (embargada) ou soltos e pendurados.\n§1º Os detentores e usuários dos postes são obrigados a realizar manutenção, remoção ou substituição de todo e qualquer poste, fios ou fios drop, cabos metálicos, coaxiais e fibras ópticas que se encontrem em estado precário, inclinado ou em desuso.\n§2º Em caso de substituição ou relocação de postes da empresa incumbida do serviço de distribuição de energia elétrica, deverá ela notificar as empresas com quem compartilhar sua infraestrutura, para que elas possam realizar a adequação e regularização de seus fios ou fios drop, cabos metálicos, coaxiais e fibras ópticas, bem como quaisquer outros equipamentos utilizados em suas atividades econômicas, no prazo máximo de até 24h (vinte e quatro horas) do término dos trabalhos de substituição ou relocação do poste.\n§3º O compartilhamento de infraestrutura não deve comprometer a segurança de pessoas, veículos, instalações, antenas, torres, edificações e suas respectivas fachadas, sacadas e janelas.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º A fiscalização do cumprimento ao disposto nesta Lei e a aplicação de eventuais penalidades serão exercidas pela Secretaria Municipal de Planejamento, Secretaria Municipal do Meio Ambiente e/ou Secretaria Municipal de Obras e Serviços Públicos, podendo o chefe do Poder Executivo delegar tais atividades a outros órgãos.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Qualquer pessoa poderá noticiar à Administração Pública Municipal sobre eventuais irregularidades nas instalações de fios e de outros equipamentos em postes, sem prejuízo da verificação de ofício pelo órgão competente.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Em caso de descumprimento do disposto nesta Lei, a empresa responsável pela distribuição do serviço de energia elétrica e pelo compartilhamento de sua infraestrutura será notificada acerca da necessidade de regularização da não conformidade, obrigando-se objetiva e subjetivamente pela regularização.\nParágrafo único. A notificação de que trata este artigo deverá conter a localização do poste a ser removido, a descrição da não conformidade identificada pela Administração Pública Municipal, o prazo máximo para a resolução do problema e, se possível, registros fotográficos da irregularidade.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Uma vez notificada sobre a não conformidade na forma prevista pelo art. 10 desta Lei, a empresa distribuidora do serviço de energia elétrica, na qualidade de detentora da infraestrutura de postes, deverá solucionar o problema nos seguintes prazos:\nI - em até 24 (vinte e quatro) horas após o recebimento da notificação para a desobstrução de vias públicas ou qualquer situação que coloque em risco a segurança ou a integridade de pessoas, veículos ou imóveis; e\nII - em até 5 (cinco) dias para os demais casos.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. O não atendimento de cada notificação de não conformidade identificada pela Administração Pública Municipal sujeitará a empresa prestadora do serviço de energia elétrica, na qualidade de detentora da infraestrutura de postes, a multa de valor equivalente a 5 (cinco) vezes o estabelecido como Unidade Padrão Fiscal - UPF pelo Município de Vilhena.\n§1º A cada novo intervalo de tempo correspondente ao prazo limite para a solução do problema previsto no art. 11 desta Lei sem atendimento, será aplicada, a cada notificação, nova multa com valor dobrado em relação a anterior, até o limite de 200 vezes o estabelecido como Unidade Padrão Fiscal - UPF pelo Município de Vilhena.\n§2º Não atendida a notificação, poderá a Administração Pública, após transcorrido o primeiro período de regularização, proceder à retirada do equipamento, fio, ou qualquer congênere que esteja em desconformidade com esta Lei.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. O Poder Executivo Municipal regulamentará a aplicação desta Lei no que couber.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. Fica revogada a Lei 5.706, de 14 de março de 2022.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal Vilhena, 11 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.438, de 11 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06444",
+   "short": "Lei 6444/2025",
+   "title": "Lei nº 6.444, de 6 de fevereiro de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1510",
+   "first_law": "lei-2025-06444",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-06",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1510/lei_6.444.pdf",
+     "sha256": "82c8b8bdfbc52998e94728c66caad5d8e5857385f99d39fa6af8c1ceea98fb89",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.444, DE 6 DE FEVEREIRO DE 2025 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 500.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 500.000,00 (quinhentos mil reais) necessário para reforço da seguinte dotação:\nÓrgão: 09000 - Secretaria Municipal de Obras e Serviços Públicos Unidade Orçamentária: 09001 - Secretaria Municipal de Obras e Serviços Públicos 1545100492.261 - Realização de Obras e Serviços de Infraestrutura 4490.52.00.00 27060100 Equipamentos e Material Permanente R$ 500.000,00 TOTAL......................................................................................\nR$ 500.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 6 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.444, de 6 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06443",
+   "short": "Lei 6443/2025",
+   "title": "Lei nº 6.443, de 6 de fevereiro de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1509",
+   "first_law": "lei-2025-06443",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-06",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1509/lei_6.443.pdf",
+     "sha256": "df37db2447fa2e0c3b1f14969df32ca4c9308722bfdcfed854f1b65a7618b75c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.443, DE 6 DE FEVEREIRO DE 2025 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 1.500.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Especial na importância de R$ 1.500.000,00 (um milhão e quinhentos mil reais) necessário para a seguinte dotação:\nÓrgão: 09000 - Secretaria Municipal de Obras e Serviços Públicos Unidade Orçamentária: 09001 - Secretaria Municipal de Obras e Serviços Públicos 1545100492.261 - Realização de Obras e Serviços de Infraestrutura 4490.61.00.00 27060100 Aquisição de Imóveis R$ 1.500.000,00 TOTAL......................................................................................\nR$ 1.500.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Inclui o Elemento de Despesa \"Aquisição de Imóveis\" na Ação \"Realização de Obras e Serviços de Infraestrutura\" no Programa \"Desenvolvimento do Município\" da Secretaria Municipal de Obras e Serviços Públicos e nos Anexos das Leis no 5.662/2021 - Plano Plurianual 2022/2025, no 6.433/2025 - Lei de Diretrizes Orçamentárias e nº 6.434/2025 - Revisão do PPA 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 6 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.443, de 6 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06442",
+   "short": "Lei 6442/2025",
+   "title": "Lei nº 6.442, de 6 de fevereiro de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1508",
+   "first_law": "lei-2025-06442",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-06",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1508/lei_6.442.pdf",
+     "sha256": "1f5197b0399d73bfc7e864471228ebeee78913325b4d76d6d1374cd82958e66f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.442, DE 6 DE FEVEREIRO DE 2025 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 225.784,13 NO VIGENTE ORÇAMENTO-PROGRAMA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Especial na importância de R$ 225.784,13 (duzentos e vinte e cinco mil, setecentos e oitenta e quatro reais e treze centavos), necessário para a seguinte dotação:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030200712.126 - Manutenção das Atividades do Hospital Regional e UTI 4490.52.00.00 26010000 Equipamentos e Material Permanente R$ 118.153,77 1030200712.279 - UPA - Unidade de Pronto Atendimentos 24 Horas 4490.52.00.00 26210300 Equipamentos e Material Permanente R$ 107.630,36 TOTAL..................................................................................\nR$ 225.784,13\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Inclui o Elemento de Despesa \"Equipamentos e Material Permanente\" na Ação \"Manutenção das Atividades do Hospital Regional e UTI\" e na Ação \"UPA - Unidade de Pronto Atendimentos 24 Horas\" no Programa \"Fazendo Saúde com Qualidade\" da Secretaria Municipal de Saúde e nos Anexos das Leis no 5.662/2021 - Plano Plurianual 2022/2025, n o 6.433/2025 - Lei de Diretrizes Orçamentárias e nº 6.434/2025 - Revisão do PPA 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 6 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.442, de 6 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-06441",
+   "short": "Lei 6441/2025",
+   "title": "Lei nº 6.441, de 6 de fevereiro de 2025",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1507",
+   "first_law": "lei-2025-06441",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-02-06",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2025/1507/lei_6.441.pdf",
+     "sha256": "cc6d1880cdce0d62fb38fe3742924f19dfed122121e9c1167b11db8b62b86a39",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.441, DE 6 DE FEVEREIRO DE 2025 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 1.318.480,83 NO VIGENTE ORÇAMENTO-PROGRAMA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Especial na importância de R$ 1.318.480,83 (um milhão, trezentos e dezoito mil e quatrocentos e oitenta reais e oitenta e três centavos), necessário para a seguinte dotação:\nÓrgão: 08000 - Secretaria Municipal de Esportes Unidade Orçamentária: 08001- Secretaria Municipal de Esportes 2781200091.217 - Construção de Quadras e Pista de Skate 4490.51.00.00 25000000 Obras e Instalações R$ 210.527,80 4490.51.00.00 27010000 Obras e Instalações R$ 857.953,03 4490.51.00.00 27060100 Obras e Instalações R$ 250.000,00 TOTAL......................................................................................\nR$ 1.318.480,83\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Inclui a ação \"Construção de Quadras e Pista de Skate\" no Programa \"Esporte é Vida\" da Secretaria Municipal de Esportes e nos Anexos das Leis no 5.662/2021 - Plano Plurianual 2022/2025, n o 6.433/2025 - Lei de Diretrizes Orçamentárias e nº 6.434/2025 - Revisão do PPA 2025.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 6 de fevereiro de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.441, de 6 de fevereiro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06432",
+   "short": "Lei 6432/2024",
+   "title": "Lei nº 6.432, de 18 de dezembro de 2024",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1498",
+   "first_law": "lei-2024-06432",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-18",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2024/1498/lei_6.432.pdf",
+     "sha256": "e2687c8eb237a781d2dd825d55d0e9d3ee2f3e809086d4d6d33df06e4febe526",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.432, DE 18 DE DEZEMBRO DE 2024 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR NO VALOR DE R$ 460.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 460.000,00 (Quatrocentos e sessenta mil reais) necessário para reforço da seguinte dotação:\nÓrgão: 01 - Poder Legislativo Unidade Orçamentária: 001 - Câmara Municipal 01.031.0001.2.001 - Manutenção das Atividades do Legislativo 3.1.90.11.00.00 15000000 Vencimentos e Vantagens Fixas - Pessoal Civil R$ 460.000,00 TOTAL............................................................................. R$ 460.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura ao Crédito será utilizado o recurso proveniente da anulação parcial das dotações orçamentárias consignadas no vigente Orçamento-Programa, de acordo com o artigo 43, § 1º, inciso III, da Lei Federal nº 4.320, de 17 de março de 1964, a seguir discriminada:\nÓrgão: 01 - Poder Legislativo Unidade Orçamentária: 001 - Câmara Municipal 01.031.0001.2.001 - Manutenção das Atividades do Legislativo 3.1.90.13.00.00 15000000 Obrigações Patronais R$ 250.000,00 3.1.90.94.00.00 15000000 Indenizações e Restituições Trabalhistas R$ 50.000,00 3.1.91.13.00.00 15000000 Obrigações Patronais R$ 50.000,00 3.3.90.08.00.00 15000000 Outros Benefícios Assist. Do Servidor e do Militar R$ 7.000,00 3.3.90.30.00.00 15000000 Material de Consumo R$ 40.000,00 3.3.90.33.00.00 15000000 Passagens e Despesas com Locomoção R$ 10.000,00 3.3.90.36.00.00 15000000 Outros Serviços de Terceiros - Pessoa Física R$ 9.000,00 3.3.90.46.00.00 15000000 Auxílio Alimentação R$ 31.000,00 3.3.90.49.00.00 15000000 Auxílio Transporte R$ 5.000,00 3.3.90.93.00.00 15000000 Indenizações e Restituições R$ 4.000,00 3.3.91.39.00.00 15000000 Outros Serviços de Terceiros - Pessoa Jurídica R$ 4.000,00 TOTAL............................................................................. R$ 460.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 18 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.432, de 18 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06431",
+   "short": "Lei 6431/2024",
+   "title": "Lei nº 6.431, de 18 de dezembro de 2024",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1497",
+   "first_law": "lei-2024-06431",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-18",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2024/1497/lei_6.431.pdf",
+     "sha256": "8a0dd144dc63890e49b083b552620b302025ada1de8ab6f211f46445374f1e88",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.431, DE 18 DE DEZEMBRO DE 2024 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR EXCESSO DE ARRECADAÇÃO, NO VALOR DE R$ 1.500.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 1.500.000,00 (um milhão e quinhentos mil reais), necessário para reforço das seguintes dotações:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07001 - Setor de Educação Infantil 1236500732.273 - Apoio à Educação Infantil 3190.11.00.00 15000100 Vencimentos e Vantagens Fixas - P. Civil R$ 24.488,62 Unidade Orçamentária: 07003 - Setor de Ensino Fundamental 1212200732.282 - Manutenção das Atividades Administrativas 3190.11.00.00 15000100 Vencimentos e Vantagens Fixas - P. Civil R$ 434.174,06 3191.13.00.00 15000100 Obrigações Patronais R$ 74,018,97 3390.46.00.00 15000100 Auxílio-Alimentação R$ 37.253,46 1212200732.291 - Manutenção das Atividades do Núcleo de Atendimento Multiprofissional - NAM 3190.11.00.00 15000100 Vencimentos e Vantagens Fixas - P. Civil R$ 130.144,29 1236100732.075- Apoio ao Ensino Fundamental 3190.11.00.00 15000100 Vencimentos e Vantagens Fixas - P. Civil R$ 617.501,94 3191.13.00.00 15000100 Obrigações Patronais R$ 88.540,15 3390.46.00.00 15000100 Auxílio-Alimentação R$ 93.878,51 TOTAL......................................................................................\nR$ 1.500.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do Excesso de Arrecadação, de acordo com o artigo 43, § 1º, inciso II, da Lei Federal nº 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\nReceita Receita 1.7.2.1.50.0.1.00.00.00.00.00 Fonte: 15000100 R$ 1.500.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 18 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.431, de 18 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06430",
+   "short": "Lei 6430/2024",
+   "title": "Lei nº 6.430, de 18 de dezembro de 2024",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1496",
+   "first_law": "lei-2024-06430",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-18",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2024/1496/lei_6.430.pdf",
+     "sha256": "782b28e3f3a1e262a6e9ce450dfd1e976bb76ea8fe049dc05077e6bbafda9610",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.430, DE 18 DE DEZEMBRO DE 2024 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR EXCESSO DE ARRECADAÇÃO, NO VALOR DE R$ 616.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 616.000,00 (seiscentos e dezesseis mil reais), necessário para reforço da seguinte dotação:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07004 - FUNDEB 1236100732.079 - Manutenção do FUNDEB Profissionais do Magistério - Ensino Fundamental 3190.11.00.00 15400100 Vencimentos e Vantagens Fixas - P. Civil R$ 616.000,00 TOTAL......................................................................................\nR$ 616.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do Excesso de Arrecadação, de acordo com o artigo 43, § 1º, inciso II, da Lei Federal nº 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\nReceita Receita 1.7.5.1.50.0.1.02.00.00.00.00 Fonte: 15400100 R$ 616.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 18 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.430, de 18 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06429",
+   "short": "Lei 6429/2024",
+   "title": "Lei nº 6.429, de 18 de dezembro de 2024",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1495",
+   "first_law": "lei-2024-06429",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-18",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2024/1495/lei_6.429_2024.pdf",
+     "sha256": "a1ade84070a4cb0a0f0543515eb3da25512800edfaed21da9dabb8e6f6e48110",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.429, DE 18 DE DEZEMBRO DE 2024 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL, POR EXCESSO DE ARRECADAÇÃO, NO VALOR DE R$ 740.730,45 NO VIGENTE ORÇAMENTO-PROGRAMA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Especial na importância de R$ 740.730,45 (setecentos e quarenta mil, setecentos e trinta reais e quarenta e cinco centavos), necessário para a seguinte dotação:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07004 - FUNDEB 1236500732.305 - Terceirização dos Serviços de Limpeza e Outros Serviços de Apoio - Educação Infantil 3390.39.00.00 15400000 Outros Serviços de Terceiros - P. Jurídica R$ 261.298,75 1236100732.306 - Terceirização dos Serviços de Limpeza e Outros Serviços de Apoio - Ensino Fundamental 3390.39.00.00 15400000 Outros Serviços de Terceiros - P. Jurídica R$ 479.431,70 TOTAL......................................................................................\nR$ 740.730,45\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do Excesso de Arrecadação, de acordo com o artigo 43, § 1º, inciso II, da Lei Federal nº 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\nReceita Receita 1.7.5.1.50.0.1.03.00.00.00.00 Fonte: 15400000 R$ 740.730,45\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Inclui as Ações \"Terceirização dos Serviços de Limpeza e Outros Serviços de Apoio - Educação Infantil e Terceirização dos Serviços de Limpeza e Outros Serviços de Apoio - Ensino Fundamental\" no Programa \"Educação de Qualidade para Todos\" da Secretaria Municipal de Educação e nos Anexos das Leis nº 5.662/2021 - Plano Plurianual 2022/2025, no 6.191/2023 - Lei de Diretrizes Orçamentárias e nº 6.192/2023 - Revisão do PPA 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 18 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.429, de 18 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06428",
+   "short": "Lei 6428/2024",
+   "title": "Lei nº 6.428, de 11 de dezembro de 2024",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1494",
+   "first_law": "lei-2024-06428",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-13",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2024/1494/lei_6.428_2024_-_altera_a_lei_n_6.191_de_15_de_dezembro_de_2023_que_dispoe_sobre_as_diretrizes_orcamentarias_para_o_exercicio_de_2024.pdf",
+     "sha256": "be9d43b9005aee657cec1bd96078e07da9b8607a936de9ff09bb01fa991268c6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.428, DE 11 DE DEZEMBRO DE 2024 ALTERA A LEI Nº 6.191, DE 15 DE DEZEMBRO DE 2023, QUE DISPÕE SOBRE AS DIRETRIZES ORÇAMENTÁRIAS PARA O EXERCÍCIO DE 2024 E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Fica alterado o Anexo II da Lei nº 6.191, de 15 de dezembro de 2023, que dispõe sobre as diretrizes orçamentárias para o exercício de 2024 e dá outras providências, que passa a vigorar com a redação do Anexo Único desta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 11 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.428, de 11 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06427",
+   "short": "Lei 6427/2024",
+   "title": "Lei nº 6.427, de 11 de dezembro de 2024",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1488",
+   "first_law": "lei-2024-06427",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-11",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2024/1488/lei_6.427.pdf",
+     "sha256": "dade7f6e148d9ddcacb60fc915dadda87bdc2193aa549268c2f871fee625bc71",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.427, DE 11 DE DEZEMBRO DE 2024 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 33.985,29 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 33.985,29 (trinta e três mil, novecentos e oitenta e cinco reais e vinte e nove centavos), necessário para reforço da seguinte dotação:\nÓrgão: 12000 - Secretaria Municipal de Assistência Social Unidade Orçamentária: 12001 - Setor de Assistência Geral 0824300721.187 - Construção de Vestiário no Creca 4490.51.00.00 27010000 Obras e Instalações R$ 33.985,29 TOTAL..................................................................................\nR$ 33.985,29\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 11 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.427, de 11 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06426",
+   "short": "Lei 6426/2024",
+   "title": "Lei nº 6.426, de 11 de dezembro de 2024",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1489",
+   "first_law": "lei-2024-06426",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-11",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2024/1489/lei_6.426.pdf",
+     "sha256": "86a5d24269832f42eee2e9761379a6386a76a9566e85df7ecd6448d349fce09c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.426, DE 11 DE DEZEMBRO DE 2024 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 57.493,09 NO VIGENTE ORÇAMENTO-PROGRAMA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Especial na importância de R$ 57.493,09 (cinquenta e sete mil, quatrocentos e noventa e três reais e nove centavos), necessário para a seguinte dotação:\nÓrgão: 21000 - Fundo Municipal de Assistência Social Unidade Orçamentária: 21001 - FUMAS 0824400722.277 - Gestão da Proteção Social Básica 3390.93.00.00 26690000 Indenizações e Restituições R$ 57.493,09 TOTAL......................................................................................\nR$ 57.493,09\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Inclui o Elemento de Despesa \"Indenizações e Restituições\" na Ação \"Gestão da Proteção Social Básica\" no Programa \"Assistência e Desenvolvimento Social\" do Fundo Municipal de Assistência Social e nos Anexos das Leis no 5.662/2021 - Plano Plurianual 2022/2025, no 6.191/2023 - Lei de Diretrizes Orçamentárias e nº 6.192/2023 - Revisão do PPA 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 11 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.426, de 11 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2024-06422",
+   "short": "Lei 6422/2024",
+   "title": "Lei nº 6.422, de 10 de dezembro de 2024",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1487",
+   "first_law": "lei-2024-06422",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2024-12-10",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2024/1487/lei_6.422.pdf",
+     "sha256": "96f58b5759a8eada2c6d296f35db1edf25182eed7306ac4f395071883c6f2608",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.422, DE 10 DE DEZEMBRO DE 2024 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 3.100.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Especial na importância de R$ 3.100.000,00 (três milhões e cem mil reais), necessário para a seguinte dotação:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07001 - Setor de Educação Infantil 1236500732.294 - Manutenção da Educação Infantil - Profissionais do Magistério 3190.11.00.00 25000100 Vencimentos e Vantagens Fixas - P. Civil R$ 2.311.772,00 3191.13.00.00 25000100 Obrigações Patronais R$ 685.928,00 3390.46.00.00 25000100 Auxílio-Alimentação R$ 97.300,00 3390.49.00.00 25000100 Auxílio-Transporte R$ 5.000,00 TOTAL......................................................................................\nR$ 3.100.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Inclui a Ação \"Manutenção da Educação Infantil - Profissionais do Magistério\" no Programa \"Educação de Qualidade para Todos\" da Secretaria Municipal de Educação e nos Anexos das Leis nº 5.662/2021 - Plano Plurianual 2022/2025, no 6.191/2023 - Lei de Diretrizes Orçamentárias e nº 6.192/2023 - Revisão do PPA 2024.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 10 de dezembro de 2024.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.422, de 10 de dezembro de 2024; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
