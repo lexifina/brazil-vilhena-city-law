@@ -1,0 +1,2168 @@
+{
+ "country": {
+  "code": "BR-RO-VILHENA",
+  "name": "Vilhena",
+  "slug": "brazil-vilhena-city",
+  "lang": "pt",
+  "tz": "America/Porto_Velho",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Vilhena (SAPL)",
+   "email": "sapl@vilhena.ro.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Vilhena, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.vilhena.ro.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Vilhena, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Vilhena, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.vilhena.ro.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "43 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2023-06183": {
+   "label": "Lei nº 6.183, de 6 de dezembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar R$ 540.000,00 (quinhentos e quarenta mil reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-12-06",
+   "published": "2023-12-06",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1197",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06182": {
+   "label": "Lei nº 6.182, de 6 de dezembro de 2023",
+   "title": "Dispõe sobre autorização para Transposição no valor de R$ 619.460,00 (seiscentos e dezenove mil quatrocentos e sessenta reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-12-06",
+   "published": "2023-12-06",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1196",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06181": {
+   "label": "Lei nº 6.181, de 6 de dezembro de 2023",
+   "title": "Dispõe sobre autorização para Remanejamento de recurso no valor de R$ 1.500.000,00 (um milhão e quinhentos mil reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-12-06",
+   "published": "2023-12-06",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1195",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06180": {
+   "label": "Lei nº 6.180, de 27 de novembro de 2023",
+   "title": "Dispõe sobre autorização para Transposição no valor de 45.333,33 (quarenta e cinco mil trezentos e trinta e três reais e trinta três centavos) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-27",
+   "published": "2023-11-27",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1194",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06179": {
+   "label": "Lei nº 6.179, de 27 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar por Superávit Financeiro no valor de R$ 39.031,62 (trinta e nove mil trinta e um reais e sessenta e dois centavos) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-27",
+   "published": "2023-11-27",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1193",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06178": {
+   "label": "Lei nº 6.178, de 27 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar no valor de R$ 700.000,00 (setecentos mil reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-27",
+   "published": "2023-11-27",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1192",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06177": {
+   "label": "Lei nº 6.177, de 27 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar no valor de R$ 100.000,00 (cem mil reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-27",
+   "published": "2023-11-27",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1191",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06176": {
+   "label": "Lei nº 6.176, de 27 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar por superávit financeiro no valor de R$ 400.000,00 (quatrocentos mil reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-27",
+   "published": "2023-11-27",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1190",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06175": {
+   "label": "Lei nº 6.175, de 27 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar no valor de R$ 1.914.400,00 (um milhão novecentos e quatorze mil e quatrocentos reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-27",
+   "published": "2023-11-27",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1189",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06174": {
+   "label": "Lei nº 6.174, de 27 de novembro de 2023",
+   "title": "Dispõe sobre autorização para Transposição no valor de R$ 1.367.000,00 (um milhão trezentos e sessenta e sete mil reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-27",
+   "published": "2023-11-27",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1188",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06173": {
+   "label": "Lei nº 6.173, de 27 de novembro de 2023",
+   "title": "Dispõe sobre autorização para Transposição de recurso no valor de R$ 343.600,00 (trezentos e quarenta e três mil e seiscentos reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-27",
+   "published": "2023-11-27",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1187",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06172": {
+   "label": "Lei nº 6.172, de 27 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar por Excesso de Arrecadação no valor de R$ 445.173,99 (quatrocentos e quarenta e cinco mil cento e setenta e três reais e noventa e nove centavos) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-27",
+   "published": "2023-11-27",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1186",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06171": {
+   "label": "Lei nº 6.171, de 27 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar de recurso no valor de R$ 1.510.626,01 (um milhão quinhentos e dez mil seiscentos e vinte e seis reais e um centavo) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-27",
+   "published": "2023-11-27",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1185",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06170": {
+   "label": "Lei nº 6.170, de 27 de novembro de 2023",
+   "title": "Dispõe sobre autorização para Transposição de recurso no valor de R$ 1.470.000,00 (um milhão quatrocentos e setenta mil reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-27",
+   "published": "2023-11-27",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1184",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06169": {
+   "label": "Lei nº 6.169, de 27 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial no valor de R$ 2.059.000,00 (dois milhões e cinquenta e nove mil reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-27",
+   "published": "2023-11-27",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1183",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06168": {
+   "label": "Lei nº 6.168, de 27 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar por superávit financeiro no valor de R$ 125.000,00 (cento e vinte e cinco mil reais), no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-27",
+   "published": "2023-11-27",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1182",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06167": {
+   "label": "Lei nº 6.167, de 27 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, com recursos do Governo Federal, no valor de R$ 488.180,19 (quatrocentos e oitenta e oito mil cento e oitenta reais e dezenove centavos) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-27",
+   "published": "2023-11-27",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1180",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06166": {
+   "label": "Lei nº 6.166, de 27 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar por Superávit Financeiro no valor de R$ 25.220,20 (vinte e cinco mil duzentos e vinte reais e vinte centavos) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-27",
+   "published": "2023-11-27",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1179",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06165": {
+   "label": "Lei nº 6.165, de 27 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar por Excesso de Arrecadação no valor de R$ 34.985,19 (trinta e quatro mil novecentos e oitenta e cinco reais e dezenove centavos) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-27",
+   "published": "2023-11-27",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1178",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06164": {
+   "label": "Lei nº 6.164, de 27 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar por superávit financeiro no valor de 50.000,00 (cinquenta mil reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-27",
+   "published": "2023-11-27",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1177",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06163": {
+   "label": "Lei nº 6.163, de 27 de novembro de 2023",
+   "title": "Dispõe sobre autorização para Transposição de recurso no valor de R$ 29.952,00 (vinte e nove mil novecentos e cinquenta e dois reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-27",
+   "published": "2023-11-27",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1176",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06162": {
+   "label": "Lei nº 6.162, de 27 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar no valor de R$ 100.000,00 (cem mil reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-27",
+   "published": null,
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1175",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06161": {
+   "label": "Lei nº 6.161, de 27 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por superávit financeiro, no valor de 32.000,00 (trinta e dois mil reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-27",
+   "published": "2023-11-27",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1174",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06160": {
+   "label": "Lei nº 6.160, de 27 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por superávit financeiro, no valor de 300.000,00 (trezentos mil reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-27",
+   "published": "2023-11-27",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1173",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06159": {
+   "label": "Lei nº 6.159, de 27 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por Superávit Financeiro, no valor de R$ 270.000,00 (duzentos e setenta mil reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-27",
+   "published": "2023-11-27",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1172",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06157": {
+   "label": "Lei nº 6.157, de 8 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar no valor de R$ 1.220.000,00 (um milhão e duzentos e vinte mil reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-08",
+   "published": "2023-11-08",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1170",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06156": {
+   "label": "Lei nº 6.156, de 8 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar por Superávit Financeiro no valor de R$ 335.000,00 (trezentos e trinta e cinco mil reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-08",
+   "published": "2023-11-08",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1169",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06155": {
+   "label": "Lei nº 6.155, de 8 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar no valor de R$ 50.000,00 (cinquenta mil reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-08",
+   "published": "2023-11-08",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1168",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06154": {
+   "label": "Lei nº 6.154, de 8 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar no valor de R$ 664.089,81 (seiscentos e sessenta e quatro mil oitenta e nove reais e oitenta e um centavos) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-08",
+   "published": "2023-11-08",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1167",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06153": {
+   "label": "Lei nº 6.153, de 8 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar por superávit financeiro no valor de R$ 65.732,98 (sessenta e cinco mil setecentos e trinta e dois reais e noventa e oito centavos) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-08",
+   "published": "2023-11-08",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1166",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06152": {
+   "label": "Lei nº 6.152, de 8 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial no valor de R$ 620.000,00 (seiscentos e vinte mil reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-08",
+   "published": "2023-11-08",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1165",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06151": {
+   "label": "Lei nº 6.151, de 8 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Especial no valor de R$ 747.345,70 (setecentos e quarenta e sete mil trezentos e quarenta e cinco reais e e setenta centavos) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-08",
+   "published": "2023-11-08",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1164",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06150": {
+   "label": "Lei nº 6.150, de 8 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar, por Superávit Financeiro, no valor de R$ 97.316,63 (noventa e sete mil trezentos e dezesseis reais e sessenta e três centavos) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-08",
+   "published": "2023-11-08",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1163",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06149": {
+   "label": "Lei nº 6.149, de 6 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar por excesso de arrecadação no valor de R$ 1.586.000,00 (um milhão e quinhentos e oitenta e seis mil reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-06",
+   "published": "2023-11-06",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1162",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06148": {
+   "label": "Lei nº 6.148, de 6 de novembro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar no valor de R$ 2.000.000,00 (dois milhões de reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-11-06",
+   "published": "2023-11-06",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1161",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06146": {
+   "label": "Lei nº 6.146, de 18 de outubro de 2023",
+   "title": "Dispõe sobre autorização para Transposição de recurso no valor de R$ 1.206.000,00 (um milhão e duzentos e seis mil reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-10-18",
+   "published": "2023-10-18",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1159",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06145": {
+   "label": "Lei nº 6.145, de 18 de outubro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar por Superávit Financeiro no valor de R$ 802.999,24 (oitocentos e dois mil novecentos e noventa e nove reais e vinte e quatro centavos) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-10-18",
+   "published": "2023-10-18",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1158",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06144": {
+   "label": "Lei nº 6.144, de 18 de outubro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar por Superávit Financeiro no valor de R$ 1.210.087,29 (um milhão duzentos e dez mil oitenta e sete reais e vinte e nove centavos) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-10-18",
+   "published": "2023-10-18",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1157",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06143": {
+   "label": "Lei nº 6.143, de 18 de outubro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar no valor de R$ 1.445.197,05 (um milhão quatrocentos e quarenta e cinco mil cento e noventa e sete reais e cinco centavos) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-10-18",
+   "published": "2023-10-18",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1156",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06142": {
+   "label": "Lei nº 6.142, de 18 de outubro de 2023",
+   "title": "Dispõe sobre autorização para Transferência de recurso no valor de R$ 11. 274,52 (onze mil duzentos e setenta e quatro reais e cinquenta e dois centavos) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-10-18",
+   "published": "2023-10-18",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1155",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06141": {
+   "label": "Lei nº 6.141, de 18 de outubro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar por Superávit Financeiro no valor de R$ 1.200.000,00 (um milhão e duzentos mil reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-10-18",
+   "published": "2023-10-18",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1154",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06136": {
+   "label": "Lei nº 6.136, de 11 de outubro de 2023",
+   "title": "Dispõe sobre autorização para abertura de Crédito Adicional Suplementar no valor de R$ 320.000,00 (trezentos e vinte mil reais) no vigente Orçamento-Programa.",
+   "kind": "law",
+   "enacted": "2023-10-11",
+   "published": "2023-10-11",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1146",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-06135": {
+   "label": "Lei nº 6.135, de 11 de outubro de 2023",
+   "title": "Dispõe sobre autorização para Transposição de recurso no valor de R$ 200.000,00 ( duzentos mil reais) no vigente Orçamento-Programa da Secretaria Municipal de Saúde - SEMUS, para pagamento de contribuição do PIS/PASEP.",
+   "kind": "law",
+   "enacted": "2023-10-11",
+   "published": "2023-10-11",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1145",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2023-06183",
+   "short": "Lei 6183/2023",
+   "title": "Lei nº 6.183, de 6 de dezembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1197",
+   "first_law": "lei-2023-06183",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-06",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1197/lei_6.183.pdf",
+     "sha256": "3ee94b0ba1d7a0371831de807816990329d82b1b2917588b584087da670477e9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.183, DE 6 DE DEZEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR NO VALOR DE R$ 540.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 540.000,00 (quinhentos e quarenta mil reais) necessário para reforço da seguinte dotação:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1012200711.203 - Repasse de Recursos a Entidades 3350.43.00.00 16210000 Subvenções Sociais R$ 540.000,00 TOTAL..................................................................................\nR$ 540.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do Governo do Estado de Rondônia/Secretaria de Estado da Saúde - SESAU, por meio da Portaria nº 4755, de 26 de outubro de 2023, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 6 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.183, de 6 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06182",
+   "short": "Lei 6182/2023",
+   "title": "Lei nº 6.182, de 6 de dezembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1196",
+   "first_law": "lei-2023-06182",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-06",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1196/lei_6.182.pdf",
+     "sha256": "2e759e3b980bcdaea557be26598b4ba07d6cace68e2e0bf9384973ee8329f5d2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.182, DE 6 DE DEZEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA TRANSPOSIÇÃO NO VALOR DE R$ 619.460,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a Transpor, no vigente Orçamento-Programa, a importância de R$ 619.460,00 (seiscentos e dezenove mil e quatrocentos e sessenta reais), a seguir discriminada:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07001 - Setor de Educação Infantil 1236500731.174 - Aquisição de Equipamentos e Materiais para as Escolas de Educação Infantil 4490.52.00.00 15000100 Equipamentos e Material Permanente R$ 619.460,00 TOTAL......................................................................................\nR$ 619.460,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura a Transposição previsto no artigo 1o serão utilizados os recursos provenientes das anulações parciais das dotações orçamentárias consignadas no vigente Orçamento-Programa a seguir discriminadas:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07003 - Setor de Ensino Fundamental 1236100731.157 - Ampliação, Instalações, Reforma e outras melhorias em Escolas de Ensino Fundamental 4490.51.00.00 15000100 Obras e Instalações R$ 359.537,24 1236100731.171 - Aquisição de Equipamentos e Materiais para Escolas de Ensino Fundamental 4490.52.00.00 15000100 Equipamentos e Material Permanente R$ 259.922,76 TOTAL......................................................................................\nR$ 619.460,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 6 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.182, de 6 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06181",
+   "short": "Lei 6181/2023",
+   "title": "Lei nº 6.181, de 6 de dezembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1195",
+   "first_law": "lei-2023-06181",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-12-06",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1195/lei_6.181.pdf",
+     "sha256": "694efb4daabf0a22c7f192dc2b4f0b3ba2047a97b910a1c1547377bf3fc3cec1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.181, DE 6 DE DEZEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA REMANEJAMENTO NO VALOR DE R$ 1.500.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a Remanejar, no vigente Orçamento-Programa, a importância de R$ 1.500.000,00 (um milhão e quinhentos mil reais), a seguir discriminada:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07003 - Setor de Ensino Fundamental 1236100732.022 - Manutenção do Transporte Escolar 3390.39.00.00 15000100 Outros Serviços de Terceiros - P. Jurídica R$ 1.055.000,00 1236100732.286 - Terceirização dos Serviços de Limpeza e outros Serviços de Apoio 3390.39.00.00 15000100 Outros Serviços de Terceiros - P. Jurídica R$ 445.000,00 TOTAL......................................................................................\nR$ 1.500.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura ao Remanejamento previsto no artigo 1o serão utilizados os recursos provenientes das anulações parciais das dotações orçamentárias consignada no vigente Orçamento-Programa a seguir discriminadas:\nÓrgão: 03000 - Secretaria Municipal de Comunicação Unidade Orçamentária: 02001 - Secretaria Municipal de Comunicação 0412200032.069 - Manutenção das Atividades da SEMCOM 4490.52.00.00 15000000 Equipamentos e Material Permanente R$ 200.000,00 Órgão: 04000 - Secretaria Municipal de Administração Unidade Orçamentária: 04001 - Secretaria Municipal de Administração 0412200032.070 - Manutenção das Atividades da SEMAD 3390.39.00.00 15000000 Outros Serviços de Terceiros - P. Jurídica R$ 1.100.000,00 Órgão: 05000 - Secretaria Municipal de Fazenda Unidade Orçamentária: 05001 - Secretaria Municipal de Fazenda 0412300032.072 - Manutenção das Atividades da SEMFAZ 4490.52.00.00 15000000 Equipamentos e Material Permanente R$ 100.000,00 Órgão: 06000 - Secretaria Municipal de Terras Unidade Orçamentária: 06001 - Secretaria Municipal de Terras 0412200032.073 - Manutenção das Atividades da SEMTER 4490.52.00.00 15000000 Equipamentos e Material Permanente R$ 100.000,00 TOTAL......................................................................................\nR$ 1.500.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 6 de dezembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.181, de 6 de dezembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06180",
+   "short": "Lei 6180/2023",
+   "title": "Lei nº 6.180, de 27 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1194",
+   "first_law": "lei-2023-06180",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1194/lei_6.180.pdf",
+     "sha256": "1d9a8b468c794c2cb52231ef51207b0ffc5db77f4e33bb56ec9f5f8993192de7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.180, DE 27 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA TRANSPOSIÇÃO NO VALOR DE R$ 45.333,33 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a Transpor, no vigente Orçamento-Programa, a importância de R$ 45.333,33 (quarenta e cinco mil, trezentos e trinta e três reais e trinta e três centavos), a seguir discriminada:\nÓrgão: 09000 - Secretaria Municipal de Obras e Serviços Públicos Unidade Orçamentária: 09001 - Secretaria Municipal de Obras e Serviços Públicos 0412200032.086 - Manutenção das Atividades da SEMOSP 3390.93.00.00 27000000 Indenizações e Restituições R$ 45.333,33 TOTAL..................................................................................\nR$ 45.333,33\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura a Transposição previsto no artigo 1o será utilizado o recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa a seguir discriminada:\nÓrgão: 09000 - Secretaria Municipal de Obras e Serviços Públicos Unidade Orçamentária: 09001 - Secretaria Municipal de Obras e Serviços Públicos 1545100492.261 - Realização de Obras e Serviços de Infraestrutura 4490.52.00.00 27000000 Equipamentos e Material Permanente R$ 45.333,33 TOTAL..................................................................................\nR$ 45.333,33\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 27 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.180, de 27 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06179",
+   "short": "Lei 6179/2023",
+   "title": "Lei nº 6.179, de 27 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1193",
+   "first_law": "lei-2023-06179",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1193/lei_6.179.pdf",
+     "sha256": "d3729072df25c232f9a45269b959f295ee27f55038d9aeb72f1cb4bfde6a346c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.179, DE 27 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 39.031,62 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 39.031,62 (trinta e nove mil, trinta e um reais e sessenta e dois centavos), necessário para reforço da seguinte dotação:\nÓrgão: 09000 - Secretaria Municipal de Obras e Serviços Públicos Unidade Orçamentária: 09001 - Secretaria Municipal de Obras e Serviços Públicos 0412200032.086 - Manutenção das Atividades da SEMOSP 3390.93.00.00 27000000 Indenizações e Restituições R$ 39.031,62 TOTAL..................................................................................\nR$ 39.031,62\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 27 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.179, de 27 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06178",
+   "short": "Lei 6178/2023",
+   "title": "Lei nº 6.178, de 27 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1192",
+   "first_law": "lei-2023-06178",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1192/lei_6.178.pdf",
+     "sha256": "34f55c19bceb652e9b607b6918bd26b77a2bae67c5ed76a9d5cc29af2368b064",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.178, DE 27 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, NO VALOR DE R$ 700.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 700.000,00 (setecentos mil reais), necessário para reforço da seguinte dotação:\nÓrgão: 09000 - Secretaria Municipal de Obras e Serviços Públicos Unidade Orçamentária: 09001 - Secretaria Municipal de Obras e Serviços Públicos 1545200492.260 - Energia e Luz na Cidade 3390.39.00.00 17510000 Outros Serviços de Terceiros - P. Jurídica R$ 700.000,00 TOTAL......................................................................................\nR$ 700.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura ao Crédito será utilizado o recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa, de acordo com o artigo 43, § 1º, inciso III, da Lei Federal nº 4.320, de 17 de março de 1964, a seguir discriminada:\nÓrgão: 09000 - Secretaria Municipal de Obras e Serviços Públicos Unidade Orçamentária: 09001 - Secretaria Municipal de Obras e Serviços Públicos 1545200492.260 - Energia e Luz na Cidade 3390.30.00.00 17510000 Material de Consumo R$ 700.000,00 TOTAL......................................................................................\nR$ 700.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 27 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.178, de 27 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06177",
+   "short": "Lei 6177/2023",
+   "title": "Lei nº 6.177, de 27 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1191",
+   "first_law": "lei-2023-06177",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1191/lei_6.177.pdf",
+     "sha256": "c805ad22e1bc0840f5452c9e2a88a5c5fd3e66cec796e933d7c13c13a71364f5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.177, DE 27 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR NO VALOR DE R$ 100.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 100.000,00 (cem mil reais), necessário para reforço da seguinte dotação:\nÓrgão: 04000 - Secretaria Municipal de Administração Unidade Orçamentária: 04001 - Secretaria Municipal de Administração 0412200032.070 - Manutenção das Atividades da SEMAD 3190.94.00.00 15000000 Indenizações e Restituições Trabalhistas R$ 100.000,00 TOTAL......................................................................................\nR$ 100.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura ao Crédito será utilizado o recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa, de acordo com o artigo 43, § 1º, inciso III, da Lei Federal nº 4.320, de 17 de março de 1964, a seguir discriminada:\nÓrgão: 04000 - Secretaria Municipal de Administração Unidade Orçamentária: 04001 - Secretaria Municipal de Administração 0412200032.070 - Manutenção das Atividades da SEMAD 3390.39.00.00 15000000 Outros Serviços de Terceiros - P. Jurídica R$ 100.000,00 TOTAL......................................................................................\nR$ 100.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 27 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.177, de 27 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06176",
+   "short": "Lei 6176/2023",
+   "title": "Lei nº 6.176, de 27 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1190",
+   "first_law": "lei-2023-06176",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1190/lei_6.176.pdf",
+     "sha256": "e8761da6217612f604ec1f11cc2cedf0f0b4b58fb458ab4820fc4552d042126b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.176, DE 27 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 400.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 400.000,00 (quatrocentos mil reais), a seguir discriminada:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1012200712.111 - Manutenção das Atividades da Saúde 3390.46.00.00 27030000 Auxílio-Alimentação R$ 400.000,00 TOTAL......................................................................................\nR$ 400.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 27 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.176, de 27 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06175",
+   "short": "Lei 6175/2023",
+   "title": "Lei nº 6.175, de 27 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1189",
+   "first_law": "lei-2023-06175",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1189/lei_6.175.pdf",
+     "sha256": "0dda5dfff588c7ac2e0b298b796c2d14503e545308ba326b2d3fc97ba996fea7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.175, DE 27 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR NO VALOR DE R$ 1.914.400,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 1.914.400,00 (um milhão, novecentos e quatorze mil e quatrocentos reais) necessário para reforço das seguintes dotações:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1012200712.111 - Manutenção das Atividades da Saúde 3191.13.00.00 15000200 Obrigações Patronais R$ 58.000,00 3390.46.00.00 15000200 Auxílio-Alimentação R$ 33.000,00 3390.49.00.00 15000200 Auxílio-Transporte R$ 3.400,00 1012200712.288 - Manutenção do Setor de Transporte 3191.13.00.00 15000200 Obrigações Patronais R$ 7.500,00 3390.46.00.00 15000200 Auxílio-Alimentação R$ 6.000,00 3390.49.00.00 15000200 Auxílio-Transporte R$ 900,00 1030100712.112 - Manutenção da Folha do ACS 3390.49.00.00 16000010 Auxílio-Transporte R$ 3.100,00 1030100712.113 - Manutenção das Atividades da Saúde Básica 3191.13.00.00 15000020 Obrigações Patronais R$ 100.000,00 3390.49.00.00 15000200 Auxílio-Transporte R$ 7.100,00 1030200712.123 - Acompanhamento da Saúde Mental 3190.13.00.00 15000020 Obrigações Patronais R$ 4.000,00 3390.49.00.00 15000200 Auxílio-Transporte R$ 400,00 1030200712.126 - Manutenção das Atividades do Hospital Regional e UTI 3190.11.00.00 15000200 Vencimentos e Vantagens Fixas - P. Civil R$ 1.058.700,00 3190.11.00.00 25000200 Vencimentos e Vantagens Fixas - P. Civil R$ 600.000,00 1030200712.271 - Central de Regulação 3191.13.00.00 15000200 Obrigações Patronais R$ 8.300,00 3390.46.00.00 15000200 Auxílio-Alimentação R$ 3.500,00 3390.49.00.00 15000200 Auxílio-Transporte R$ 300,00 1030300712.289 - Manutenção da Assistência Farmacêutica 3191.13.00.00 15000200 Obrigações Patronais R$ 1.800,00 3390.49.00.00 15000200 Auxílio-Transporte R$ 300,00 1030500712.135 - Manutenção da Vigilância em Saúde 3191.13.00.00 15000200 Obrigações Patronais R$ 7.600,00 3390.46.00.00 15000200 Auxílio-Alimentação R$ 10.500,00 TOTAL......................................................................................\nR$ 1.914.400,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura ao Crédito será utilizado o recurso proveniente da anulação parcial das dotações orçamentárias consignadas no vigente Orçamento-Programa, de acordo com o artigo 43, § 1º, inciso III, da Lei Federal nº 4.320, de 17 de março de 1964, a seguir discriminadas:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1012200712.111 - Manutenção das Atividades da Saúde 3190.11.00.00 15000200 Vencimentos e Vantagens Fixas - P. Civil R$ 94.400,00 1012200712.288 - Manutenção do Setor de Transporte 3190.13.00.00 15000200 Obrigações Patronais R$ 14.400,00 1030100712.112 - Manutenção da Folha do ACS 3190.11.00.00 16000010 Vencimentos e Vantagens Fixas - P. Civil R$ 3.100,00 1030100712.113 - Manutenção das Atividades da Saúde Básica 3190.04.00.00 15000020 Contratação por Tempo Determinado R$ 100.000,00 3390.08.00.00 15000200 Outros Benef. Assist. do Servidor e do Militar R$ 7.100,00 1030200712.123 - Acompanhamento da Saúde Mental 3190.11.00.00 15000200 Vencimentos e Vantagens Fixas - P. Civil R$ 4.400,00 1030200712.126 - Manutenção das Atividades do Hospital Regional e UTI 3190.04.00.00 15000020 Contratação por Tempo Determinado R$ 608.700,00 3190.13.00.00 15000200 Obrigações Patronais R$ 100.000,00 3191.13.00.00 15000200 Obrigações Patronais R$ 200.000,00 3390.46.00.00 25000200 Auxílio-Alimentação R$ 600.000,00 3390.49.00.00 15000200 Auxílio-Transporte R$ 150.000,00 1030200712.271 - Central de Regulação 3190.13.00.00 15000200 Obrigações Patronais R$ 12.100,00 1030300712.289 - Manutenção da Assistência Farmacêutica 3190.13.00.00 15000200 Obrigações Patronais R$ 2.100,00 1030500712.135 - Manutenção da Vigilância em Saúde 3190.13.00.00 15000200 Obrigações Patronais R$ 18.100,00 TOTAL......................................................................................\nR$ 1.914.400,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 27 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.175, de 27 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06174",
+   "short": "Lei 6174/2023",
+   "title": "Lei nº 6.174, de 27 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1188",
+   "first_law": "lei-2023-06174",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1188/lei_6.174.pdf",
+     "sha256": "f6072b2f8f2e73cd6cd92ba043750ee10808e60cc19c096fbc3c3be4ea69e96f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.174, DE 27 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA TRANSPOSIÇÃO NO VALOR DE R$ 1.367.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a Transpor, no vigente Orçamento-Programa, a importância de R$ 1.367.000,00 (um milhão e trezentos e sessenta e sete mil reais), a seguir discriminadas:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030200712.126 - Manutenção das Atividades do Hospital Regional e UTI 3190.11.00.00 15000200 Vencimentos e Vantagens Fixas - P. Civil R$ 621.300,00 1030200712.133 - Centro de Referência em Saúde do Trabalhador - CEREST 3190.11.00.00 15000200 Vencimentos e Vantagens Fixas - P. Civil R$ 33.000,00 3191.13.00.00 15000200 Obrigações Patronais R$ 5.100,00 3390.46.00.00 15000200 Auxílio-Alimentação R$ 4.000,00 1030200712.223 - Centro Especializado em Reabilitação 3190.11.00.00 15000200 Vencimentos e Vantagens Fixas - P. Civil R$ 256.400,00 3191.13.00.00 15000200 Obrigações Patronais R$ 153.000,00 3390.46.00.00 15000200 Auxílio-Alimentação R$ 5.500,00 3390.49.00.00 15000200 Auxílio-Transporte R$ 5.900,00 1030200712.225 - Manutenção do Programa Melhor em Casa 3190.11.00.00 15000200 Vencimentos e Vantagens Fixas - P. Civil R$ 147.000,00 3191.13.00.00 15000200 Obrigações Patronais R$ 10.300,00 3390.46.00.00 15000200 Auxílio-Alimentação R$ 10.000,00 3390.49.00.00 15000200 Auxílio-Transporte R$ 700,00 1030300712.289 - Manutenção da Assistência Farmacêutica 3190.11.00.00 15000200 Vencimentos e Vantagens Fixas - P. Civil R$ 38.300,00 1030500712.264 - Manutenção das Atividades da Saúde DST/AIDS 3190.11.00.00 15000200 Vencimentos e Vantagens Fixas - P. Civil R$ 46.000,00 3190.13.00.00 15000200 Obrigações Patronais R$ 26.800,00 3390.46.00.00 15000200 Auxílio-Alimentação R$ 2.100,00 3390.49.00.00 15000200 Auxílio-Transporte R$ 1.600,00 TOTAL..................................................................................\nR$ 1.367.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura a Transposição previsto no artigo 1o será utilizado o recurso proveniente da anulação parcial das dotações orçamentárias consignada no vigente Orçamento-Programa a seguir discriminadas:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1012200712.111 - Manutenção das Atividades da Saúde 3190.11.00.00 15000200 Vencimentos e Vantagens Fixas - P. Civil R$ 32.800,00 3190.13.00.00 15000200 Obrigações Patronais R$ 30.000,00 1012200712.288 - Manutenção do Setor de Transporte 3190.11.00.00 15000200 Vencimentos e Vantagens Fixas - P. Civil R$ 75.000,00 1030200712.123 - Acompanhamento da Saúde Mental 3190.11.00.00 15000200 Vencimentos e Vantagens Fixas - P. Civil R$ 95.000,00 1030200712.271 - Central de Regulação 3190.11.00.00 15000200 Vencimentos e Vantagens Fixas - P. Civil R$ 35.000,00 3190.13.00.00 15000200 Obrigações Patronais R$ 7.600,00 1030200712.279 - UPA - Unidade de Pronto Atendimento 24 Horas 3190.11.00.00 15000200 Vencimentos e Vantagens Fixas - P. Civil R$ 750.000,00 3190.13.00.00 15000200 Obrigações Patronais R$ 18.600,00 3191.13.00.00 15000200 Obrigações Patronais R$ 60.000,00 3390.46.00.00 15000200 Auxílio-Alimentação R$ 33.000,00 1030500712.135 - Manutenção da Vigilância em Saúde 3190.11.00.00 15000200 Vencimentos e Vantagens Fixas - P. Civil R$ 230.000,00 TOTAL..................................................................................\nR$ 1.367.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 27 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.174, de 27 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06173",
+   "short": "Lei 6173/2023",
+   "title": "Lei nº 6.173, de 27 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1187",
+   "first_law": "lei-2023-06173",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1187/lei_6.173.pdf",
+     "sha256": "b5ed3c8876ec1df0dcb2f510b9ef3c8263eba7fa5de6312ac6cb01225dfdb906",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.173, DE 27 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA TRANSPOSIÇÃO NO VALOR DE R$ 343.600,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a Transpor, no vigente Orçamento-Programa, a importância de R$ 343.600,00 (trezentos e quarenta e três mil e seiscentos reais), a seguir discriminadas:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030100712.113 - Manutenção das Atividades da Saúde Básica 3191.13.00.00 16000010 Obrigações Patronais R$ 120.000,00 1030200712.223 - Centro Especializado em Reabilitação 3190.11.00.00 16000030 Vencimentos e Vantagens Fixas - P. Civil R$ 223.600,00 TOTAL..................................................................................\nR$ 343.600,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura a Transposição previsto no artigo 1o será utilizado o recurso proveniente da anulação parcial das dotações orçamentárias consignada no vigente Orçamento-Programa a seguir discriminadas:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030100712.112 - Manutenção da Folha do ACS 3190.11.00.00 16000010 Vencimentos e Vantagens Fixas - P. Civil R$ 120.000,00 1030200712.126 - Manutenção das Atividades do Hospital Regional e UTI 3390.39.00.00 16000030 Outros Serviços de Terceiros - P. Jurídica R$ 223.600,00 TOTAL..................................................................................\nR$ 343.600,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 27 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.173, de 27 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06172",
+   "short": "Lei 6172/2023",
+   "title": "Lei nº 6.172, de 27 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1186",
+   "first_law": "lei-2023-06172",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1186/lei_6.172.pdf",
+     "sha256": "5b41a2a11f3a2ad2f290021c6b28192962d692433dbce54c8dfd75c7b5858c93",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.172, DE 27 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR EXCESSO DE ARRECADAÇÃO, NO VALOR DE R$ 445.173,99 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 445.173,99 (quatrocentos e quarenta e cinco mil, cento e setenta e três reais e noventa e nove centavos) necessário para reforço da seguinte dotação:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1012200711.203 - Repasse de Recursos a Entidades 3350.43.00.00 16210000 Subvenções Sociais R$ 445.173,99 TOTAL..................................................................................\nR$ 445.173,99\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do excesso de arrecadação, de acordo com o artigo 43, § 1o, inciso II, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\nReceita Receita 1.3.2.1.01.0.1.15.00.00.00.00 Fonte: 16210000 R$ 445.173,99\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 27 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.172, de 27 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06171",
+   "short": "Lei 6171/2023",
+   "title": "Lei nº 6.171, de 27 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1185",
+   "first_law": "lei-2023-06171",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1185/lei_6.171.pdf",
+     "sha256": "0ddbce51f8c09332aa5fbc3f570f9276565e05318ea3ba685c5b1c2585d85be7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.171, DE 27 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR NO VALOR DE R$ 1.510.626,01 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 1.510.626,01 (um milhão, quinhentos e dez mil, seiscentos e vinte e seis reais e um centavo) necessário para reforço da seguinte dotação:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1012200711.203 - Repasse de Recursos a Entidades 3350.43.00.00 16210000 Subvenções Sociais R$ 1.510.626,01 TOTAL..................................................................................\nR$ 1.510.626,01\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do Governo do Estado de Rondônia/Secretaria de Estado da Saúde - SESAU, por meio da Portaria nº 2148, de 26 de maio de 2023, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 27 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.171, de 27 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06170",
+   "short": "Lei 6170/2023",
+   "title": "Lei nº 6.170, de 27 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1184",
+   "first_law": "lei-2023-06170",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1184/lei_6.170.pdf",
+     "sha256": "7f367ea0554c6ddec1ced5bc153be4de832d562b77c0bbaa474f1313614439c9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.170, DE 27 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA TRANSPOSIÇÃO NO VALOR DE R$ 1.470.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a Transpor, no vigente Orçamento-Programa, a importância de R$ 1.470.000,00 (um milhão e quatrocentos e setenta mil reais), a seguir discriminada:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1012200711.203 - Repasse de Recursos a Entidades 3350.43.00.00 26210000 Subvenções Sociais R$ 1.470.000,00 TOTAL..................................................................................\nR$ 1.470.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura a Transposição previsto no artigo 1o será utilizado o recurso proveniente da anulação parcial das dotações orçamentárias consignada no vigente Orçamento-Programa a seguir discriminada:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030200712.126 - Manutenção das Atividades do Hospital Regional e UTI 3390.48.00.00 26210000 Outros Auxílios Financeiros a Pessoas Físicas R$ 1.470.000,00 TOTAL..................................................................................\nR$ 1.470.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 27 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.170, de 27 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06169",
+   "short": "Lei 6169/2023",
+   "title": "Lei nº 6.169, de 27 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1183",
+   "first_law": "lei-2023-06169",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1183/lei_6.169.pdf",
+     "sha256": "0a69aa1e0a8366fd3d6baf649ce02f68ac18f687a263786bf115eca26a6abc54",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.169, DE 27 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL NO VALOR DE R$ 2.059.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Especial na importância de R$ 2.059.000,00 (dois milhões e cinquenta e nove mil reais), necessário para a seguinte dotação:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07001 - Setor de Educação Infantil 1236500732.294 - Manutenção da Educação Infantil - Profissionais do Magistério 3190.11.00.00 15000100 Vencimentos e Vantagens Fixas - P. Civil R$ 1.600.000,00 3190.13.00.00 15000100 Obrigações Patronais R$ 1.000,00 3191.13.00.00 15000100 Obrigações Patronais R$ 345.000,00 3390.46.00.00 15000100 Auxílio-Alimentação R$ 95.000,00 3390.49.00.00 15000100 Auxílio-Transporte R$ 18.000,00 TOTAL......................................................................................\nR$ 2.059.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura ao Crédito serão utilizados os recursos provenientes das anulações parciais das dotações orçamentárias consignadas no vigente Orçamento-Programa, de acordo com o artigo 43, § 1º, inciso III, da Lei Federal nº 4.320, de 17 de março de 1964, a seguir discriminadas:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07001 - Setor de Educação Infantil 1236500731.174 - Aquisição de Equipamentos e Materiais para Escolas de Educação Infantil 3390.30.00.00 15000100 Material de Consumo R$ 63.000,00 1236500732.273 - Apoio à Educação Infantil 3390.08.00.00 15000100 Outros Benef. Assist. do Servidor e do Militar R$ 30.000,00 1236500732.280 - Terceirização dos Serviços de Limpeza e Outros Serviços de Apoio-Educação Infantil 3390.39.00.00 15000100 Outros Serviços de Terceiros - P. Jurídica R$ 820.000,00 1236500732.281 - Apoio Financeiro às Escolas Municipais de Educação Infantil 4490.52.00.00 15000100 Equipamentos e Material Permanente R$ 7.000,00 Unidade Orçamentária: 07003 - Setor de Ensino Fundamental 1212200732.282 - Manutenção das Atividades Administrativas 3190.13.00.00 15000100 Obrigações Patronais R$ 20.000,00 3191.13.00.00 15000100 Obrigações Patronais R$ 120.000,00 3390.08.00.00 15000100 Outros Benef. Assist. do Servidor e do Militar R$ 7.000,00 3390.32.00.00 15000100 Material, Bem ou Serv. para Dist. Gratuíta R$ 10.000,00 3390.33.00.00 15000100 Passagens e Despesas com Locomoção R$ 80.072,51 3390.39.00.00 15000100 Outros Serviços de Terceiros - P. Jurídica R$ 115.000,00 3390.46.00.00 15000100 Auxílio-Alimentação R$ 150.000,00 3390.49.00.00 15000100 Auxílio-Transporte R$ 20.000,00 1212200732.291 - Manutenção das Atividades do Núcleo de Atendimento Multiprofissional-NAM 3190.13.00.00 15000100 Obrigações Patronais R$ 20.000,00 3390.08.00.00 15000100 Outros Benef. Assist. do Servidor e do Militar R$ 8.000,00 3390.14.00.00 15000100 Diárias - P. Civil R$ 8.000,00 3390.30.00.00 15000100 Material de Consumo R$ 12.000,00 3390.33.00.00 15000100 Passagens e Despesas com Locomoção R$ 8.000,00 3390.46.00.00 15000100 Auxílio-Alimentação R$ 70.000,00 3390.49.00.00 15000100 Auxílio-Transporte R$ 18.000,00 4490.52.00.00 15000100 Equipamentos e Material Permanente R$ 17.323,03 1236100731.157 - Ampliação, Instalações, Reforma e Outras Melhorias em Escolas de Ensino Fundamental 4490.51.00.00 15000100 Obras e Instalações R$ 265.604,46 1236100731.171 - Aquisição de Equipamentos e Materiais para Escolas de Ensino Fundamental 3390.30.00.00 15000100 Material de Consumo R$ 190.000,00 TOTAL......................................................................................\nR$ 2.059.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Inclui a Ação \"Manutenção da Educação Infantil - Profissionais do Magistério\" no Programa \"Educação de Qualidade para Todos\" da Secretaria Municipal de Educação e nos Anexos das Leis nº 5.662/2021 - Plano Plurianual 2022/2025, nº 5.963/2022 - Lei de Diretrizes Orçamentárias e nº 5.964/2022 - Revisão do PPA 2023.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 27 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.169, de 27 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06168",
+   "short": "Lei 6168/2023",
+   "title": "Lei nº 6.168, de 27 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1182",
+   "first_law": "lei-2023-06168",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1182/lei_6.168.pdf",
+     "sha256": "de9967fc75ad8ee27a4d00527d9745ad334dec6d1981d59e3d54dc4eeed5febf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.168, DE 27 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 125.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 125.000,00 (cento e vinte e cinco mil reais) necessário para reforço da seguinte dotação:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030200712.123 - Acompanhamento da Saúde Mental 4490.52.00.00 26590100 Equipamentos e Material Permanente R$ 125.000,00 TOTAL..................................................................................\nR$ 125.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 27 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.168, de 27 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06167",
+   "short": "Lei 6167/2023",
+   "title": "Lei nº 6.167, de 27 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1180",
+   "first_law": "lei-2023-06167",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1180/lei_6.167.pdf",
+     "sha256": "8195767e91424901cec162145478143c13e9eddd01ec32129fabef9a4c3144a1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.167, DE 27 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR NO VALOR DE R$ 488.180,19 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 488.180,19 (quatrocentos e oitenta e oito mil, cento e oitenta reais e dezenove centavos), necessário para reforço da seguinte dotação:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1012200712.296 - Assistência Financeira Complementar - Piso Salarial dos Profissionais da Enfermagem 3190.16.00.00 16050000 Outras Despesas Variáveis - Pessoal Civil R$ 488.180,19 TOTAL..................................................................................\nR$ 488.180,19\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do Governo Federal/Ministério da Saúde, por meio da Portaria nº 1.677, de 26 de outubro de 2023, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 27 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.167, de 27 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06166",
+   "short": "Lei 6166/2023",
+   "title": "Lei nº 6.166, de 27 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1179",
+   "first_law": "lei-2023-06166",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1179/lei_6.166.pdf",
+     "sha256": "0d12b67a8b38ae5bf59af3e34ca455b8960ad9afc462a81995e48150b1b80f8e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.166, DE 27 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 25.220,20 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 25.220,20 (vinte e cinco mil, duzentos e vinte reais e vinte centavos), necessário para reforço da seguinte dotação:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030000712.126 - Manutenção da Atividades do Hospital Regional e UTI 3390.30.00.00 26320000 Material de Consumo R$ 25.220,20 TOTAL..................................................................................\nR$ 25.220,20\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 27 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.166, de 27 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06165",
+   "short": "Lei 6165/2023",
+   "title": "Lei nº 6.165, de 27 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1178",
+   "first_law": "lei-2023-06165",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1178/lei_6.165.pdf",
+     "sha256": "c0e8fda24db4280cafeaa87838754ab6a665e4c98d08d0801d371b408adc32aa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.165, DE 27 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR EXCESSO DE ARRECADAÇÃO, NO VALOR DE R$ 34.985,19 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 34.985,19 (trinta e quatro mil, novecentos e oitenta e cinco reais e dezenove centavos), necessário para reforço da seguinte dotação:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030000712.126 - Manutenção da Atividades do Hospital Regional e UTI 3390.30.00.00 16320000 Material de Consumo R$ 34.985,19 TOTAL..................................................................................\nR$ 34.985,19\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do excesso de arrecadação, de acordo com o artigo 43, § 1o, inciso II, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\nReceita Receita 1.3.2.1.01.0.1.15.00.00.00.00 Fonte: 16320000 R$ 34.985,19\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 27 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.165, de 27 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06164",
+   "short": "Lei 6164/2023",
+   "title": "Lei nº 6.164, de 27 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1177",
+   "first_law": "lei-2023-06164",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1177/lei_6.164.pdf",
+     "sha256": "1d4a49437667001b38da1058450a6bcc24f2ebecaeac62415203dc635e87fbd4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.164, DE 27 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 50.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 50.000,00 (cinquenta mil reais), necessário para reforço da seguinte dotação:\nÓrgão: 21000 - Fundo Municipal de Assistência Social Unidade Orçamentária: 21001 - FUMAS 0824400722.241 - Gestão da Prestação dos Serviços Eventuais 3390.32.00.00 27030000 Material, Bem ou Serv. para Distribuição Gratuita R$ 50.000,00 TOTAL......................................................................................\nR$ 50.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 27 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.164, de 27 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06163",
+   "short": "Lei 6163/2023",
+   "title": "Lei nº 6.163, de 27 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1176",
+   "first_law": "lei-2023-06163",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1176/lei_6.163.pdf",
+     "sha256": "f1f9be5f3dfc0e4420e78faea2b91f4801e82181244a74cb8fd01c923b75aff4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.163, DE 27 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA TRANSPOSIÇÃO NO VALOR DE R$ 29.952,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a Transpor, no vigente Orçamento-Programa, a importância de R$ 29.952,00 (vinte e nove mil e novecentos e cinquenta e dois reais), a seguir discriminada:\nÓrgão: 20000 - Fundação Cultural de Vilhena Unidade Orçamentária: 20001 - Fundação Cultural de Vilhena 1339200342.143 - Manutenção das Atividades Culturais 4490.52.00.00 65000000 Equipamentos e Material Permanente R$ 29.952,00 TOTAL..................................................................................\nR$ 29.952,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para dar cobertura a Transposição prevista no artigo 1º será utilizado o recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa a seguir discriminada:\nÓrgão: 20000 - Fundação Cultural de Vilhena Unidade Orçamentária: 20001 - Fundação Cultural de Vilhena 1339200341.211 - Natal Feliz 3390.39.00.00 15000000 Outros Serviços de Terceiros - P. Jurídica R$ 29.952,00 TOTAL......................................................................................\nR$ 29.952,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 27 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.163, de 27 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06162",
+   "short": "Lei 6162/2023",
+   "title": "Lei nº 6.162, de 27 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1175",
+   "first_law": "lei-2023-06162",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1175/lei_6.162.pdf",
+     "sha256": "8ebb269a57092aa175b3d1efb2ff9401a741525f3b97722e90ae47368a77b5ec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.162, DE 27 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR NO VALOR DE R$ 100.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 100.000,00 (cem mil reais), necessário para reforço da seguinte dotação:\nÓrgão: 20000 - Fundação Cultural de Vilhena Unidade Orçamentária: 20001 - Fundação Cultural de Vilhena 1339200342.143 - Manutenção das Atividades Culturais 4490.52.00.00 17010000 Equipamentos e Material Permanente R$ 100.000,00 TOTAL..................................................................................\nR$ 100.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do Governo do Estado de Rondônia/Secretaria da Juventude, Cultura, Esporte e Lazer, por meio do Termo de Convênio nº 204/SEJUCEL/PGE/2023, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 27 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.162, de 27 de novembro de 2023; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06161",
+   "short": "Lei 6161/2023",
+   "title": "Lei nº 6.161, de 27 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1174",
+   "first_law": "lei-2023-06161",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1174/lei_6.161.pdf",
+     "sha256": "8ed92d10ebcb24f186fb350c996d556f67b9134fd370cbebfe74dc3ea3abbb9d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.161, DE 27 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 32.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 32.000,00 (trinta e dois mil reais), necessário para reforço da seguinte dotação:\nÓrgão: 21000 - Fundo Municipal de Assistência Social Unidade Orçamentária: 21001 - FUMAS 0812200032.190 - Manutenção das Atividades do FUMAS 3390.39.00.00 25000000 Ouros Serviços de Terceiros - P. Jurídica R$ 15.000,00 3390.47.00.00 25000000 Obrigações Tributária e Contributivas R$ 5.000,00 0824400722.241 - Gestão da Prestação dos Serviços Eventuais 3390.32.00.00 25000000 Material, Bem ou Serv. para Distribuição Gratuita R$ 12.000,00 TOTAL......................................................................................\nR$ 32.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 27 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.161, de 27 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06160",
+   "short": "Lei 6160/2023",
+   "title": "Lei nº 6.160, de 27 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1173",
+   "first_law": "lei-2023-06160",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1173/lei_6.160.pdf",
+     "sha256": "76b8dd65fd5924f8f42fdbae660004eceb1671fa1792e858db2e76c6806bf074",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.160, DE 27 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 300.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 300.000,00 (trezentos mil reais), necessário para reforço da seguinte dotação:\nÓrgão: 19000 - Secretaria Municipal de Agricultura Unidade Orçamentária: 19001 - Secretaria Municipal de Agricultura 2060800272.238 - Apoio ao Setor de Agropecuária 3390.30.00.00 27030000 Material de Consumo R$ 300.000,00 TOTAL..................................................................................\nR$ 300.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 27 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.160, de 27 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06159",
+   "short": "Lei 6159/2023",
+   "title": "Lei nº 6.159, de 27 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1172",
+   "first_law": "lei-2023-06159",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-27",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1172/lei_6.159.pdf",
+     "sha256": "069788686e24b5d717eec7cb5b4da55b544f53dbaa610409f53bc1d28782b9e1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.159, DE 27 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 270.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 270.000,00 (duzentos e setenta mil reais), necessário para reforço das seguintes dotações:\nÓrgão: 15000 - Serviço Autônomo de Águas e Esgotos Unidade Orçamentária: 15001 - Serviço Autônomo de Águas e Esgotos 1712200032.144 - Manutenção das Atividades da Coordenação do SAAE 3190.13.00.00 25010000 Obrigações Patronais R$ 50.000,00 3190.94.00.00 25010000 Indenizações e Restituições Trabalhistas R$ 150.000,00 3191.13.00.00 25010000 Obrigações Patronais R$ 20.000,00 1712200440.004 - Contribuição para o PIS/PASEP 3390.47.00.00 25010000 Obrigações Tributárias e Contributivas R$ 50.000,00 TOTAL......................................................................................\nR$ 270.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 27 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.159, de 27 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06157",
+   "short": "Lei 6157/2023",
+   "title": "Lei nº 6.157, de 8 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1170",
+   "first_law": "lei-2023-06157",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-08",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1170/lei_6.157.pdf",
+     "sha256": "021748eb1dc2fd856e471aeb07c069355ef55387eeb35907ae44c84a58920a96",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.157, DE 8 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR EXCESSO DE ARRECADAÇÃO, NO VALOR DE R$ 1.220.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 1.220.000,00 (um milhão e duzentos e vinte mil reais), necessário para reforço das seguintes dotações:\nÓrgão: 15000 - Serviço Autônomo de Águas e Esgotos Unidade Orçamentária: 15001 - Serviço Autônomo de Águas e Esgotos 1751200362.249 - Captação e Distribuição de Água Potável à Comunidade 3390.39.00.00 15010000 Outros Serviços de Terceiros - P. Jurídica R$ 370.000,00 1751200372.248 - Coleta, Seleção e Destinação dos Resíduos Sólidos 3390.39.00.00 15010000 Outros Serviços de Terceiros - P. Jurídica R$ 850.000,00 TOTAL..................................................................................\nR$ 1.220.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do excesso de arrecadação, de acordo com o artigo 43, § 1o, inciso II, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\nReceitas Receita 1.6.1.1.98.0.1.02.00.00.00.00 Fonte: 15010000 R$ 420.000,00 Receita 1.6.1.1.98.0.3.01.00.00.00.00 Fonte: 15010000 R$ 800.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 8 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.157, de 8 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06156",
+   "short": "Lei 6156/2023",
+   "title": "Lei nº 6.156, de 8 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1169",
+   "first_law": "lei-2023-06156",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-08",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1169/lei_6.156.pdf",
+     "sha256": "eeef4baf95018190e55c3d56a7d47da2c3df0e58514a2556530152bff0678c5a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.156, DE 8 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 335.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 335.000,00 (trezentos e trinta e cinco mil reais), necessário para reforço das seguintes dotações:\nÓrgão: 15000 - Serviço Autônomo de Águas e Esgotos Unidade Orçamentária: 15001 - Serviço Autônomo de Águas e Esgotos 1712200032.144- Manutenção das Atividades da Coordenação do SAAE 3390.14.00.00 25010000 Diárias - P. Civil R$ 15.000,00 3390.30.00.00 25010000 Material de Consumo R$ 60.000,00 3390.39.00.00 25010000 Outros Serviços de Terceiros - P. Jurídica R$ 150.000,00 4490.52.00.00 25010000 Equipamentos e Material Permanente R$ 70.000,00 171280032.145- Capacitação de Recursos Humanos 3390.39.00.00 25010000 Outros Serviços de Terceiros - P. Jurídica R$ 10.000,00 1751200362.249 - Captação e Distribuição de Água Potável à Comunidade 3390.30.00.00 25010000 Material de Consumo R$ 30.000,00 TOTAL.................................................................................. R$ 335.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 8 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.156, de 8 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06155",
+   "short": "Lei 6155/2023",
+   "title": "Lei nº 6.155, de 8 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1168",
+   "first_law": "lei-2023-06155",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-08",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1168/lei_6.155.pdf",
+     "sha256": "8d35112a37767e004a5e8f4956576ea5a6bb42e6dc770705c39d83975dd6cabf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.155, DE 8 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR NO VALOR DE R$ 50.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 50.000,00 (cinquenta mil reais), necessário para reforço da seguinte dotação:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07003 - Setor de Ensino Fundamental 1212200732.282 - Manutenção das Atividades Administrativas 3190.11.00.00 15000100 Vencimentos e Vantagens Fixas - P. Civil R$ 50.000,00 TOTAL......................................................................................\nR$ 50.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura ao Crédito será utilizado o recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa, de acordo com o artigo 43, § 1º, inciso III, da Lei Federal nº 4.320, de 17 de março de 1964, a seguir discriminada:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07003 - Setor de Ensino Fundamental 1212200732.282 - Manutenção das Atividades Administrativas 3390.39.00.00 15000100 Outros Serviços de Terceiros - P. Jurídica R$ 50.000,00 TOTAL......................................................................................\nR$ 50.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 8 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.155, de 8 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06154",
+   "short": "Lei 6154/2023",
+   "title": "Lei nº 6.154, de 8 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1167",
+   "first_law": "lei-2023-06154",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-08",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1167/lei_6.154.pdf",
+     "sha256": "b06e4ceb6bff1ad4a78eadb3ec80b8cebc776ef4bdf05d857d97f47da4133547",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.154, DE 8 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR NO VALOR DE R$ 664.089,81 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 664.089,81 (seiscentos e sessenta e quatro mil, oitenta e nove reais e oitenta e um centavo), necessário para reforço da seguinte dotação:\nÓrgão: 09000 - Secretaria Municipal de Obras e Serviços Públicos Unidade Orçamentária: 09001 - Secretaria Municipal de Obras e Serviços Públicos 1545100492.261 - Realização de Obras e Serviços de Infraestrutura 4490.51.00.00 17990000 Obras e Instalações R$ 664.089,81 TOTAL..................................................................................\nR$ 664.089,81\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do Termo de Ajustamento de Conduta - TAC, referente aos autos 0000409-57.2014.8.220014, 0001837-11.2013.8.22.0014 e 7000973-43.2016.8.22.0014, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 8 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.154, de 8 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06153",
+   "short": "Lei 6153/2023",
+   "title": "Lei nº 6.153, de 8 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1166",
+   "first_law": "lei-2023-06153",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-08",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1166/lei_6.153.pdf",
+     "sha256": "ad880856b692fcc7f414a1bda6df93a62b5db0a6d06eb6ca76dd7b78cf04df74",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.153, DE 8 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 65.732,98 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 65.732,98 (sessenta e cinco mil, setecentos e trinta e dois reais e noventa e oito centavos), necessário para reforço da seguinte dotação:\nÓrgão: 09000 - Secretaria Municipal de Obras e Serviços Públicos Unidade Orçamentária: 09001 - Secretaria Municipal de Obras e Serviços Públicos 1545100492.261 - Realização de Obras e Serviços de Infraestrutura 4490.51.00.00 75000000 Obras e Instalações R$ 65.732,98 TOTAL..................................................................................\nR$ 65.732,98\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 8 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.153, de 8 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06152",
+   "short": "Lei 6152/2023",
+   "title": "Lei nº 6.152, de 8 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1165",
+   "first_law": "lei-2023-06152",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-08",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1165/lei_6.152.pdf",
+     "sha256": "c371eaec63307d63c0597ad75f9a86b196a812439163dec09504cf435fdf0dcc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.152, DE 8 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL NO VALOR DE R$ 620.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Especial na importância de R$ 620.000,00 (seiscentos e vinte mil reais) necessário para a seguinte dotação:\nÓrgão: 08000 - Secretaria Municipal de Esportes Unidade Orçamentária: 08001- Secretaria Municipal de Esportes 2781200091.217 - Construção de Quadras e Pista de Skate 4490.51.00.00 17000100 Obras e Instalações R$ 573.000,00 4490.51.00.00 65000000 Obras e Instalações R$ 47.000,00 TOTAL......................................................................................\nR$ 620.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do Governo Federal, por meio do Contrato de Repasse nº 931142/2022/MCIDADANIA/CAIXA, para dar cobertura ao Crédito no valor de R$ 573.000,00 (quinhentos e setenta e três mil reais).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Para dar cobertura ao Crédito será utilizado o recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa, de acordo com o artigo 43, § 1º, inciso III, da Lei Federal nº 4.320, de 17 de março de 1964, a seguir discriminada:\nÓrgão: 08000 - Secretaria Municipal de Esportes Unidade Orçamentária: 08001- Secretaria Municipal de Esportes 2781200092.083 - Manutenção das Atividades Esportivas 3390.30.00.00 15000000 Material de Consumo R$ 47.000,00 TOTAL......................................................................................\nR$ 47.000,00\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Inclui a Ação \"Construção de Quadras e Pista de Skate\" no Programa \"Esporte é Vida\" da Secretaria Municipal de Esportes e nos Anexos das Leis no 5.662/2021 - Plano Plurianual 2022/2025, no 5.963/2022 - Lei de Diretrizes Orçamentárias e nº 5.964/2022 - Revisão do PPA 2023.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5o",
+       "kind": "article",
+       "text": "Art. 5o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 8 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.152, de 8 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06151",
+   "short": "Lei 6151/2023",
+   "title": "Lei nº 6.151, de 8 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1164",
+   "first_law": "lei-2023-06151",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-08",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1164/lei_6.151.pdf",
+     "sha256": "24937926914cbf8c0d910bb858a204cd4b5fbdedb88c026dd9ee6ef9b6c95b02",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.151, DE 8 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL ESPECIAL NO VALOR DE R$ 747.345,70 NO VIGENTE ORÇAMENTO-PROGRAMA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Especial na importância de R$ 747.345,70 (setecentos e quarenta e sete mil, trezentos e quarenta e cinco reais e setenta centavos), necessário para a seguinte dotação:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07005 - Setor de Convênios e Recursos Próprios 1236500732.298 - Terceirização de Serviços de Limpeza e Outros Serviços de Apoio - Educação Infantil 3390.39.00.00 15690000 Outros Serviços de Terceiros - P. Jurídica R$ 747.345,70 TOTAL......................................................................................\nR$ 747.345,70\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do Governo Federal/Ministério da Educação, por meio das Portarias nº 153, de 29 de dezembro de 2022 e nº 14, de 28 de março de 2023, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Inclui a Ação \"Terceirização de Serviços de Limpeza e Outros Serviços de Apoio - Educação Infantil\" no Programa \"Educação de Qualidade para Todos\" da Secretaria Municipal de Educação e nos Anexos das Leis nº 5.662/2021 - Plano Plurianual 2022/2025, nº 5.963/2022 - Lei de Diretrizes Orçamentárias e nº 5.964/2022 - Revisão do PPA 2023.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4o",
+       "kind": "article",
+       "text": "Art. 4o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 8 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.151, de 8 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06150",
+   "short": "Lei 6150/2023",
+   "title": "Lei nº 6.150, de 8 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1163",
+   "first_law": "lei-2023-06150",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-08",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1163/lei_6.150.pdf",
+     "sha256": "900e07c60a31793fe1721af6e06838be50d0f10804fe7e6cbd1edd2187f6d825",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.150, DE 8 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 97.316,63 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 97.316,63 (noventa e sete mil, trezentos e dezesseis reais e sessenta e três centavos), necessário para reforço da seguinte dotação:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07005 - Setor de Convênios e Recursos Próprios 1236100732.014- Aquisição de Gêneros Alimentícios para a Merenda Escolar 3390.30.00.00 25520000 Material de Consumo R$ 97.316,63 TOTAL......................................................................................\nR$ 97.316,63\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 8 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.150, de 8 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06149",
+   "short": "Lei 6149/2023",
+   "title": "Lei nº 6.149, de 6 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1162",
+   "first_law": "lei-2023-06149",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-06",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1162/lei_6.149.pdf",
+     "sha256": "1eebbfe611e703ac9e48c9dd6c047661cf1205ad0919015a8753084c8af1257a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.149, DE 6 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR EXCESSO DE ARRECADAÇÃO, NO VALOR DE R$ 1.586.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 1.586.000,00 (um milhão e quinhentos e oitenta e seis mil reais), necessário para reforço da seguinte dotação:\nÓrgão: 15000 - Serviço Autônomo de Águas e Esgotos Unidade Orçamentária: 15001 - Serviço Autônomo de Águas e Esgotos 1712200032.144 - Manutenção das Atividades da Coordenação do SAAE 3390.30.00.00 15010000 Material de Consumo R$ 1.586.000,00 TOTAL..................................................................................\nR$ 1.586.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do excesso de arrecadação, de acordo com o artigo 43, § 1o, inciso II, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\nReceitas Receita 1.3.2.1.01.0.1.99.00.00.00.00 Fonte: 15010000 Receita 1.6.1.1.98.0.1.02.00.00.00.00 Fonte: 15010000 Receita 1.6.1.1.98.0.3.01.00.00.00.00 Fonte: 15010000\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 6 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.149, de 6 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06148",
+   "short": "Lei 6148/2023",
+   "title": "Lei nº 6.148, de 6 de novembro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1161",
+   "first_law": "lei-2023-06148",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-11-06",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1161/lei_6.148.pdf",
+     "sha256": "917992af4a160154553718768399e624e0cbb3297a62f221ecbce54d9e3040ad",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.148, DE 6 DE NOVEMBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR NO VALOR DE R$ 2.000.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 2.000.000,00 (dois milhões de reais), necessário para reforço da seguinte dotação:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1012200711.203 - Repasse de Recursos a Entidades 3350.43.00.00 17060100 Subvenções Sociais R$ 2.000.000,00 TOTAL..................................................................................\nR$ 2.000.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do Governo Federal, por meio de Emenda Parlamentar Especial nº 202392240001, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 6 de novembro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.148, de 6 de novembro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06146",
+   "short": "Lei 6146/2023",
+   "title": "Lei nº 6.146, de 18 de outubro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1159",
+   "first_law": "lei-2023-06146",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-18",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1159/lei_6.146.pdf",
+     "sha256": "aad166fc07753af62687aa7c4e6aa9a34d4bfda5bf5f0a1a35745f4c71de38a6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.146, DE 18 DE OUTUBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA TRANSPOSIÇÃO NO VALOR DE R$ 1.206.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a Transpor, no vigente Orçamento-Programa, a importância de R$ 1.206.000,00 (um milhão e duzentos e seis mil reais), a seguir discriminada:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07003 - Setor de Ensino Fundamental 1236100732.075 - Apoio ao Ensino Fundamental 3190.11.00.00 15000100 Vencimentos e Vantagens Fixas - P. Civil R$ 770.000,00 3190.13.00.00 15000100 Obrigações Patronais R$ 50.000,00 3191.13.00.00 15000100 Obrigações Patronais R$ 195.000,00 3390.46.00.00 15000100 Auxílio-Alimentação R$ 161.000,00 3390.49.00.00 15000100 Auxílio-Transporte R$ 30.000,00 TOTAL......................................................................................\nR$ 1.206.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura a Transposição previsto no artigo 1o serão utilizados os recursos provenientes das anulações parciais/totais das dotações orçamentárias consignada no vigente Orçamento-Programa a seguir discriminadas:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07001 - Setor de Educação Infantil 1236500731.002 - Ampliações, Instalações, Reformas e Outras Melhorias em Escolas de Educação Infantil 4490.51.00.00 15000100 Obras e Instalações R$ 340.001,25 1236500732.008 - Capacitação de Profissionais da Educação Infantil 3390.14.00.00 15000100 Diárias - P. Civil R$ 10.000,00 3390.30.00.00 15000100 Material de Consumo R$ 10.000,00 3390.39.00.00 15000100 Outros Serviços de Terceiros - P. Jurídica R$ 40.000,00 Unidade Orçamentária: 07002 - Setor de Educação Especial 1236700732.290 - Apoio à Educação Especial 3390.30.00.00 15000100 Material de Consumo R$ 40.000,00 3390.39.00.00 15000100 Outros Serviços de Terceiros - P. Jurídica R$ 54.400,00 4490.52.00.00 15000100 Equipamentos e Material Permanente R$ 36.799,42 Unidade Orçamentária: 07003 - Setor de Ensino Fundamental 1212200732.282 - Manutenção das Atividades Administrativas 3390.30.00.00 15000100 Material de Consumo R$ 100.000,00 4490.52.00.00 15000100 Equipamentos e Material Permanente R$ 40.699,02 1236100731.171 - Aquisição de Equipamentos e Materiais para Escolas de Ensino Fundamental 3390.30.00.00 15000100 Material de Consumo R$ 317.300,31 1236100732.015 - Capacitação de Profissionais da Educação - Ensino Fundamental 3390.30.00.00 15000100 Material de Consumo R$ 20.000,00 3390.39.00.00 15000100 Outros Serviços de Terceiros - P. Jurídica R$ 196.800,00 TOTAL......................................................................................\nR$ 1.206.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 18 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.146, de 18 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06145",
+   "short": "Lei 6145/2023",
+   "title": "Lei nº 6.145, de 18 de outubro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1158",
+   "first_law": "lei-2023-06145",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-18",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1158/lei_6.145.pdf",
+     "sha256": "7a5ffb4b7ed1ecb236d72be10a8b6dd2693f276141dbdbf4a5d6d36c414f5758",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.145, DE 18 DE OUTUBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 802.999,24 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 802.999,24 (oitocentos e dois mil, novecentos e noventa e nove reais e vinte e quatro centavos), necessário para reforço da seguinte dotação:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07001 - Setor de Educação Infantil 1236500732.273 - Apoio à Educação Infantil 3190.11.00.00 25000100 Vencimentos e Vantagens Fixas - P. Civil R$ 521.999,24 3191.13.00.00 25000100 Obrigações Patronais R$ 124.000,00 3390.46.00.00 25000100 Auxílio-Alimentação R$ 132.000,00 3390.49.00.00 25000100 Auxílio-Transporte R$ 25.000,00 TOTAL......................................................................................\nR$ 802.999,24\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 18 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.145, de 18 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06144",
+   "short": "Lei 6144/2023",
+   "title": "Lei nº 6.144, de 18 de outubro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1157",
+   "first_law": "lei-2023-06144",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-18",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1157/lei_6.144.pdf",
+     "sha256": "a4651f87e1e401ec49c7401746d2b68e6a940e2206043eb1072f568ba7979d9c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.144, DE 18 DE OUTUBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 1.210.087,29 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 1.210.087,29 (um milhão, duzentos e dez mil, oitenta e sete reais e vinte e nove centavos), necessário para reforço da seguinte dotação:\nÓrgão: 07000 - Secretaria Municipal de Educação Unidade Orçamentária: 07005 - Setor de Convênios e Recursos Próprios 1236100732.021- Manutenção do Transporte Escolar - Outros Recursos 3390.39.00.00 25500000 Outros Serviços de Terceiros - P. Jurídica R$ 1.210.087,29 TOTAL......................................................................................\nR$ 1.210.087,29\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 18 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.144, de 18 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06143",
+   "short": "Lei 6143/2023",
+   "title": "Lei nº 6.143, de 18 de outubro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1156",
+   "first_law": "lei-2023-06143",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-18",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1156/lei_6.143.pdf",
+     "sha256": "b44222f1133ef8175dfc7809d92a6d3cd35b7e5c834e6be7c0438e632b073cba",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.143, DE 18 DE OUTUBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR NO VALOR DE R$ 1.445.197,05 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 1.445.197,05 (um milhão, quatrocentos e quarenta e cinco mil, cento e noventa e sete reais e cinco centavos) necessário para reforço da seguinte dotação:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1012200712.296 - Assistência Financeira Complementar - Piso Salarial dos Profissionais da Enfermagem 3190.16.00.00 16050000 Outras Despesas Variáveis - Pessoal Civil R$ 1.445.197,05 TOTAL..................................................................................\nR$ 1.445.197,05\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes do Governo Federal/Ministério da Saúde, por meio da Portaria nº 1.355, de 27 de setembro de 2023, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 18 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.143, de 18 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06142",
+   "short": "Lei 6142/2023",
+   "title": "Lei nº 6.142, de 18 de outubro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1155",
+   "first_law": "lei-2023-06142",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-18",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1155/lei_6.142.pdf",
+     "sha256": "bef95c46671b549f2a69cc1ca71bac3c421cddf5bd9bef1edf182a01471a963f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.142, DE 18 DE OUTUBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA TRANSFERÊNCIA NO VALOR DE R$ 11.274,52 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a Transferir, no vigente Orçamento-Programa, a importância de R$ 11.274,52 (onze mil, duzentos e setenta e quatro reais e cinquenta e dois centavos), a seguir discriminada:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030200712.126 - Manutenção das Atividades do Hospital Regional e UTI 4490.52.00.00 15000200 Equipamentos e Material Permanente R$ 11.274,52 TOTAL..................................................................................\nR$ 11.274,52\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura a Transferência previsto no artigo 1o será utilizado o recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa a seguir discriminada:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030200712.126 - Manutenção das Atividades do Hospital Regional e UTI 3390.30.00.00 15000200 Material de Consumo R$ 11.274,52 TOTAL..................................................................................\nR$ 11.274,52\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 18 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.142, de 18 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06141",
+   "short": "Lei 6141/2023",
+   "title": "Lei nº 6.141, de 18 de outubro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1154",
+   "first_law": "lei-2023-06141",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-18",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1154/lei_6.141.pdf",
+     "sha256": "a58f5599791e098deda2ab1353ea0f54a9c95ef132f7249d8c4c0101581fbb77",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.141, DE 18 DE OUTUBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR, POR SUPERÁVIT FINANCEIRO, NO VALOR DE R$ 1.200.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 1.200.000,00 (um milhão e duzentos mil reais), necessário para reforço da seguinte dotação:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1030100712.113 - Manutenção das Atividades da Saúde Básica 3190.11.00.00 26000010 Vencimentos e Vantagens Fixas - P. Civil R$ 1.200.000,00 TOTAL..................................................................................\nR$ 1.200.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Serão utilizados os recursos provenientes de Superávit Financeiro, de acordo com o artigo 43, § 1o, inciso I, da Lei Federal no 4.320, de 17 de março de 1964, para dar cobertura ao Crédito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 18 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.141, de 18 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06136",
+   "short": "Lei 6136/2023",
+   "title": "Lei nº 6.136, de 11 de outubro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1146",
+   "first_law": "lei-2023-06136",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-11",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1146/lei_6.136.pdf",
+     "sha256": "5910cc1f5616ac25cc7c80a94621313c550450931d890b7d44a326ccfe012880",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.136, DE 11 DE OUTUBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA ABERTURA DE CRÉDITO ADICIONAL SUPLEMENTAR NO VALOR DE R$ 320.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a abrir, no vigente Orçamento-Programa, um Crédito Adicional Suplementar na importância de R$ 320.000,00 (trezentos e vinte mil reais), necessário para reforço da seguinte dotação:\nÓrgão: 01 - Poder Legislativo Unidade Orçamentária: 001 - Câmara Municipal 01.031.0001.2.001 - Manutenção das Atividades do Legislativo 3.1.90.11.00.00 15000000 Vencimentos e Vantagens Fixas - Pessoal Civil 240.000,00 3.3.90.14.00.00 15000000 Diárias - Pessoal Civil R$ 80.000,00 TOTAL ................................................................................................................\nR$ 320.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura ao Crédito será utilizado o recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa, de acordo com o artigo 43, § 1º, inciso III, da Lei Federal nº 4.320, de 17 de março de 1964, a seguir discriminada:\nÓrgão: 01 - Poder Legislativo Unidade Orçamentária: 001 - Câmara Municipal 01.031.0001.2.001 - Manutenção das Atividades do Legislativo 3.1.90.13.00.00 15000000 Obrigações Patronais R$ 100.000,00 3.3.90.33.00.00 15000000 Passagens e Despesas com Locomoção 20.000,00 3.3.90.46.00.00 15000000 Auxílio-alimentação R$ 200.000,00 TOTAL ................................................................................................................\nR$ 320.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 11 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.136, de 11 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-06135",
+   "short": "Lei 6135/2023",
+   "title": "Lei nº 6.135, de 11 de outubro de 2023",
+   "url": "https://sapl.vilhena.ro.leg.br/norma/1145",
+   "first_law": "lei-2023-06135",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-11",
+     "source_url": "https://sapl.vilhena.ro.leg.br/media/sapl/public/normajuridica/2023/1145/lei_6.135.pdf",
+     "sha256": "fb2550aef52e795771dfda83e46d37c0be7f21aa51c5c59423e7064338cf1fa1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI No 6.135, DE 11 DE OUTUBRO DE 2023 DISPÕE SOBRE AUTORIZAÇÃO PARA TRANSPOSIÇÃO NO VALOR DE R$ 200.000,00 NO VIGENTE ORÇAMENTO-PROGRAMA.\nO PREFEITO DO MUNICÍPIO DE VILHENA, Estado de Rondônia, no exercício regular de seu cargo e no uso das atribuições que lhe confere o artigo 73 combinado com o inciso VI do artigo 96 da Lei Orgânica do Município, FAZ SABER, que a Câmara Municipal de Vilhena aprovou e ele sanciona e promulga a presente L E I:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1o",
+       "kind": "article",
+       "text": "Art. 1o Autoriza o Poder Executivo a Transpor, no vigente Orçamento-Programa, a importância de R$ 200.000,00 (duzentos mil reais), a seguir discriminada:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1012200440.004 - Contribuição para o PIS/PASEP 3390.47.00.00 15000000 Obrigações Tributárias e Contributivas R$ 200.000,00 TOTAL..................................................................................\nR$ 200.000,00\n"
+      },
+      "art-0002": {
+       "label": "Art. 2o",
+       "kind": "article",
+       "text": "Art. 2o Para dar cobertura a Transposição previsto no artigo 1o será utilizado o recurso proveniente da anulação parcial da dotação orçamentária consignada no vigente Orçamento-Programa a seguir discriminada:\nÓrgão: 14000 - Secretaria Municipal de Saúde Unidade Orçamentária: 14001 - Fundo Municipal de Saúde 1012200712.111 - Manutenção das Atividades da Saúde 3390.30.00.00 15000200 Material de Consumo R$ 200.000,00 TOTAL..................................................................................\nR$ 200.000,00\n"
+      },
+      "art-0003": {
+       "label": "Art. 3o",
+       "kind": "article",
+       "text": "Art. 3o Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, Paço Municipal.\nVilhena (RO), 11 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 6.135, de 11 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
