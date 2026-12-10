@@ -26,7 +26,7 @@ Each law is dated by the publication date SAPL records for it (else by its own d
 
 ## How it is built
 
-Lexifina reads the sources listed here and records each act's dated versions, and the laws that made each change, in one corpus file. `tools/build.py` writes this repository from that file, and the same corpus always gives the same commit hashes; `REPRODUCE.md` gives the details and the checks. A model (Claude) wrote Lexifina's code; it wrote no legal text, and no model runs when the history is built.
+Lexifina reads the sources listed here and records each act's dated versions, and the laws that made each change, in one corpus file. `tools/build.py` writes this repository from that file, and the same corpus always gives the same commit hashes; `REPRODUCE.md` gives the details and the checks. A model wrote Lexifina's code; it wrote no legal text, and no model runs when the history is built.
 
 Each law's PDF is read from its heading to the closing line that ends in its date (signatures after it are left out); lines repeated at the top or bottom of two or more pages and page numbers are left out; lines are joined into paragraphs, one file per Art.
 
